@@ -1,0 +1,26 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:stonecutter_small_sulfur_bricks"
+        },
+        "tags": [
+            "stonecutter"
+        ],
+        "priority": 1,
+        "ingredients": [
+            {
+                "item": "minecraft:sulfur"
+            }
+        ],
+        "unlock": [
+            {
+                "item": "minecraft:sulfur"
+            }
+        ],
+        "result": {
+            "item": "terra:small_sulfur_bricks",
+            "count": 1
+        }
+    }
+}

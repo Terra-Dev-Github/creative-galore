@@ -1,0 +1,639 @@
+{
+    "format_version": "1.21.60",
+    "minecraft:crafting_items_catalog": {
+        "categories": [
+            {
+                "category_name": "construction",
+                "groups": [
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.planks"
+                        },
+                        "items": [
+                            // tiled planks (bamboo mosaic already exists)
+                            "terra:tiled_oak_planks",
+                            "terra:tiled_spruce_planks",
+                            "terra:tiled_birch_planks",
+                            "terra:tiled_jungle_planks",
+                            "terra:tiled_acacia_planks",
+                            "terra:tiled_dark_oak_planks",
+                            "terra:tiled_mangrove_planks",
+                            "terra:tiled_cherry_planks",
+                            "terra:tiled_pale_oak_planks",
+                            "terra:tiled_crimson_planks",
+                            "terra:tiled_warped_planks",
+                            // large planks
+                            "terra:large_oak_planks",
+                            "terra:large_spruce_planks",
+                            "terra:large_birch_planks",
+                            "terra:large_jungle_planks",
+                            "terra:large_acacia_planks",
+                            "terra:large_dark_oak_planks",
+                            "terra:large_mangrove_planks",
+                            "terra:large_cherry_planks",
+                            "terra:large_pale_oak_planks",
+                            "terra:large_bamboo_planks",
+                            "terra:large_crimson_planks",
+                            "terra:large_warped_planks",
+                            // mossy planks
+                            "terra:mossy_oak_planks",
+                            "terra:mossy_spruce_planks",
+                            "terra:mossy_birch_planks",
+                            "terra:mossy_jungle_planks",
+                            "terra:mossy_acacia_planks",
+                            "terra:mossy_dark_oak_planks",
+                            "terra:mossy_mangrove_planks",
+                            "terra:mossy_cherry_planks",
+                            "terra:mossy_pale_oak_planks",
+                            "terra:mossy_bamboo_planks",
+                            "terra:mossy_crimson_planks",
+                            "terra:mossy_warped_planks"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.walls"
+                        },
+                        "items": [
+                            "terra:mixed_stonebrick_wall",
+                            "terra:granite_brick_wall",
+                            "terra:polished_granite_brick_wall",
+                            "terra:diorite_brick_wall",
+                            "terra:polished_diorite_brick_wall",
+                            "terra:andesite_brick_wall",
+                            "terra:polished_andesite_brick_wall",
+                            "terra:schist_brick_wall",
+                            "terra:polished_schist_brick_wall",
+                            "terra:limestone_brick_wall",
+                            "terra:polished_limestone_brick_wall",
+                            "terra:dripstone_brick_wall",
+                            "terra:polished_dripstone_brick_wall",
+                            "terra:bone_brick_wall",
+                            "terra:polished_bone_brick_wall",
+                            "terra:small_cinnabar_brick_wall",
+                            "terra:small_sulfur_brick_wall"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.bars"
+                        },
+                        "items": [
+                            "terra:iron_railing_item"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.slabs"
+                        },
+                        "items": [
+                            // normal slabs
+                            "terra:mossy_oak_plank_slab",
+                            // "terra:large_oak_plank_slab",
+                            "terra:tiled_oak_plank_slab",
+                            "terra:mossy_spruce_plank_slab",
+                            // "terra:large_spruce_plank_slab",
+                            "terra:tiled_spruce_plank_slab",
+                            "terra:mossy_birch_plank_slab",
+                            // "terra:large_burch_plank_slab",
+                            "terra:tiled_birch_plank_slab",
+                            "terra:mossy_jungle_plank_slab",
+                            // "terra:large_jungle_plank_slab",
+                            "terra:tiled_jungle_plank_slab",
+                            "terra:mossy_acacia_plank_slab",
+                            // "terra:large_acacia_plank_slab",
+                            "terra:tiled_acacia_plank_slab",
+                            "terra:mossy_dark_oak_plank_slab",
+                            // "terra:large_dark_oak_plank_slab",
+                            "terra:tiled_dark_oak_plank_slab",
+                            "terra:mossy_mangrove_plank_slab",
+                            // "terra:large_mangrove_plank_slab",
+                            "terra:tiled_mangrove_plank_slab",
+                            "terra:mossy_cherry_plank_slab",
+                            // "terra:large_cherry_plank_slab",
+                            "terra:tiled_cherry_plank_slab",
+                            "terra:mossy_bamboo_plank_slab",
+                            // "terra:large_bamboo_plank_slab",
+                            "terra:mossy_pale_oak_plank_slab",
+                            // "terra:large_pale_oak_plank_slab",
+                            "terra:tiled_pale_oak_plank_slab",
+                            "terra:mixed_stonebrick_slab",
+                            "terra:mossy_sandstone_brick_slab",
+                            "terra:mossy_red_sandstone_brick_slab",
+                            "terra:granite_brick_slab",
+                            "terra:mossy_granite_brick_slab",
+                            "terra:polished_granite_brick_slab",
+                            "terra:mossy_polished_granite_brick_slab",
+                            "terra:diorite_brick_slab",
+                            "terra:mossy_diorite_brick_slab",
+                            "terra:polished_diorite_brick_slab",
+                            "terra:mossy_polished_diorite_brick_slab",
+                            "terra:cut_polished_diorite_slab",
+                            "terra:andesite_brick_slab",
+                            "terra:mossy_andesite_brick_slab",
+                            "terra:polished_andesite_brick_slab",
+                            "terra:mossy_polished_andesite_brick_slab",
+                            "terra:schist_brick_slab",
+                            "terra:mossy_schist_brick_slab",
+                            "terra:polished_schist_brick_slab",
+                            "terra:mossy_polished_schist_brick_slab",
+                            "terra:limestone_brick_slab",
+                            "terra:mossy_limestone_brick_slab",
+                            "terra:polished_limestone_brick_slab",
+                            "terra:mossy_polished_limestone_brick_slab",
+                            // "terra:dripstone_slab",
+                            "terra:dripstone_brick_slab",
+                            "terra:mossy_dripstone_brick_slab",
+                            "terra:polished_dripstone_slab",
+                            "terra:polished_dripstone_brick_slab",
+                            "terra:mossy_polished_dripstone_brick_slab",
+                            "terra:aged_brick_slab",
+                            "terra:weathered_brick_slab",
+                            "terra:mossy_nether_brick_slab",
+                            "terra:mossy_red_nether_brick_slab",
+                            "terra:mossy_end_brick_slab",
+                            // "terra:quartz_brick_slab",
+                            "terra:mossy_quartz_brick_slab",
+                            "terra:mossy_crimson_plank_slab",
+                            // "terra:large_crimson_plank_slab",
+                            "terra:tiled_crimson_plank_slab",
+                            "terra:mossy_warped_plank_slab",
+                            // "terra:large_warped_plank_slab",
+                            "terra:tiled_warped_plank_slab",
+                            "terra:mossy_polished_blackstone_brick_slab",
+                            "terra:mossy_resin_brick_slab",
+                            "terra:bone_brick_slab",
+                            "terra:mossy_bone_brick_slab",
+                            "terra:tiled_bone_brick_slab",
+                            "terra:polished_bone_slab",
+                            "terra:polished_bone_brick_slab",
+                            "terra:mossy_polished_bone_brick_slab",
+                            "terra:small_cinnabar_brick_slab",
+                            "terra:mossy_small_cinnabar_brick_slab",
+                            "terra:mossy_polished_cinnabar_brick_slab",
+                            "terra:small_sulfur_brick_slab",
+                            "terra:mossy_small_sulfur_brick_slab",
+                            "terra:mossy_polished_cinnabar_brick_slab",
+                            // then the whole others go here, in order of group sorting
+                            // terracotta shingles
+                            "terra:white_terracotta_shingle_slab",
+                            "terra:light_gray_terracotta_shingle_slab",
+                            "terra:gray_terracotta_shingle_slab",
+                            "terra:black_terracotta_shingle_slab",
+                            "terra:brown_terracotta_shingle_slab",
+                            "terra:red_terracotta_shingle_slab",
+                            "terra:orange_terracotta_shingle_slab",
+                            "terra:yellow_terracotta_shingle_slab",
+                            "terra:lime_terracotta_shingle_slab",
+                            "terra:green_terracotta_shingle_slab",
+                            "terra:cyan_terracotta_shingle_slab",
+                            "terra:light_blue_terracotta_shingle_slab",
+                            "terra:blue_terracotta_shingle_slab",
+                            "terra:purple_terracotta_shingle_slab",
+                            "terra:magenta_terracotta_shingle_slab",
+                            "terra:pink_terracotta_shingle",
+                            // stucco
+                            "terra:white_stucco_slab",
+                            "terra:light_gray_stucco_slab",
+                            "terra:gray_stucco_slab",
+                            "terra:black_stucco_slab",
+                            "terra:brown_stucco_slab",
+                            "terra:red_stucco_slab",
+                            "terra:orange_stucco_slab",
+                            "terra:yellow_stucco_slab",
+                            "terra:lime_stucco_slab",
+                            "terra:green_stucco_slab",
+                            "terra:cyan_stucco_slab",
+                            "terra:light_blue_stucco_slab",
+                            "terra:blue_stucco_slab",
+                            "terra:purple_stucco_slab",
+                            "terra:magenta_stucco_slab",
+                            "terra:pink_stucco"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.stoneBrick"
+                        },
+                        "items": [
+                            "terra:mixed_stone_bricks",
+                            "terra:mossy_mixed_stone_bricks",
+                            "terra:cracked_mixed_stone_bricks",
+                            "terra:granite_bricks",
+                            "terra:mossy_granite_bricks",
+                            "terra:cracked_granite_bricks",
+                            "terra:polished_granite_bricks",
+                            "terra:mossy_polished_granite_bricks",
+                            "terra:cracked_polished_granite_bricks",
+                            "terra:diorite_bricks",
+                            "terra:mossy_diorite_bricks",
+                            "terra:cracked_diorite_bricks",
+                            "terra:polished_diorite_bricks",
+                            "terra:mossy_polished_diorite_bricks",
+                            "terra:cracked_polished_diorite_bricks",
+                            "terra:cut_polished_diorite",
+                            "terra:andesite_bricks",
+                            "terra:mossy_andesite_bricks",
+                            "terra:cracked_andesite_bricks",
+                            "terra:polished_andesite_bricks",
+                            "terra:mossy_polished_andesite_bricks",
+                            "terra:cracked_polished_andesite_bricks",
+                            "terra:schist_bricks",
+                            "terra:mossy_schist_bricks",
+                            "terra:cracked_schist_bricks",
+                            "terra:polished_schist_bricks",
+                            "terra:mossy_polished_schist_bricks",
+                            "terra:cracked_polished_schist_bricks",
+                            "terra:limestone_bricks",
+                            "terra:mossy_limestone_bricks",
+                            "terra:cracked_limestone_bricks",
+                            "terra:polished_limestone_bricks",
+                            "terra:mossy_polished_limestone_bricks",
+                            "terra:cracked_polished_limestone_bricks",
+                            "terra:dripstone_bricks",
+                            "terra:mossy_dripstone_bricks",
+                            "terra:cracked_dripstone_bricks",
+                            "terra:polished_dripstone_bricks",
+                            "terra:mossy_polished_dripstone_bricks",
+                            "terra:cracked_polished_dripstone_bricks",
+                            "terra:mossy_nether_bricks",
+                            "terra:mossy_red_nether_bricks",
+                            "terra:cracked_red_nether_bricks",
+                            "terra:mossy_end_bricks",
+                            "terra:cracked_end_bricks",
+                            "terra:mossy_quartz_bricks",
+                            "terra:cracked_quartz_bricks",
+                            "terra:mossy_polished_blackstone_bricks",
+                            "terra:mossy_resin_bricks",
+                            "terra:cracked_resin_bricks",
+                            "terra:bone_bricks",
+                            "terra:mossy_bone_bricks",
+                            "terra:cracked_bone_bricks",
+                            "terra:tiled_bone_bricks",
+                            "terra:polished_bone",
+                            "terra:polished_bone_bricks",
+                            "terra:mossy_polished_bone_bricks",
+                            "terra:cracked_polished_bone_bricks",
+                            "terra:chiseled_bone",
+                            "terra:bone_pillar",
+                            "terra:small_cinnabar_bricks",
+                            "terra:mossy_small_cinnabar_bricks",
+                            "terra:cracked_small_cinnabar_bricks",
+                            "terra:mossy_polished_cinnabar_bricks",
+                            "terra:cracked_polished_cinnabar_bricks",
+                            "terra:small_sulfur_bricks",
+                            "terra:mossy_small_sulfur_bricks",
+                            "terra:cracked_small_sulfur_bricks",
+                            "terra:mossy_polished_cinnabar_bricks",
+                            "terra:cracked_polished_cinnabar_bricks"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.sandstone"
+                        },
+                        "items": [
+                            "terra:sandstone_bricks",
+                            "terra:mossy_sandstone_bricks",
+                            "terra:cracked_sandstone_bricks",
+                            "terra:red_sandstone_bricks",
+                            "terra:mossy_red_sandstone_bricks",
+                            "terra:cracked_red_sandstone_bricks"
+                        ]
+                    },
+                    // custom groups on this category start here
+                    {
+                        "group_identifier": {
+                            "icon": "terra:white_stucco",
+                            "name": "terra:itemGroup.name.stucco"
+                        },
+                        "items": [
+                            "terra:white_stucco",
+                            "terra:light_gray_stucco",
+                            "terra:gray_stucco",
+                            "terra:black_stucco",
+                            "terra:brown_stucco",
+                            "terra:red_stucco",
+                            "terra:orange_stucco",
+                            "terra:yellow_stucco",
+                            "terra:lime_stucco",
+                            "terra:green_stucco",
+                            "terra:cyan_stucco",
+                            "terra:light_blue_stucco",
+                            "terra:blue_stucco",
+                            "terra:purple_stucco",
+                            "terra:magenta_stucco",
+                            "terra:pink_stucco"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:carved_oak_planks",
+                            "name": "terra:itemGroup.name.chiseledPlanks"
+                        },
+                        "items": [
+                            // carved planks
+                            "terra:carved_oak_planks",
+                            "terra:carved_spruce_planks",
+                            "terra:carved_birch_planks",
+                            "terra:carved_jungle_planks",
+                            "terra:carved_acacia_planks",
+                            "terra:carved_dark_oak_planks",
+                            "terra:carved_mangrove_planks",
+                            "terra:carved_cherry_planks",
+                            "terra:carved_pale_oak_planks",
+                            "terra:carved_bamboo_planks",
+                            "terra:carved_crimson_planks",
+                            "terra:carved_warped_planks",
+                            // chiseled planks
+                            "terra:chiseled_oak_planks",
+                            "terra:chiseled_spruce_planks",
+                            "terra:chiseled_birch_planks",
+                            "terra:chiseled_jungle_planks",
+                            "terra:chiseled_acacia_planks",
+                            "terra:chiseled_dark_oak_planks",
+                            "terra:chiseled_mangrove_planks",
+                            "terra:chiseled_cherry_planks",
+                            "terra:chiseled_pale_oak_planks",
+                            "terra:chiseled_bamboo_planks",
+                            "terra:chiseled_crimson_planks",
+                            "terra:chiseled_warped_planks",
+                            // banded crate
+                            "terra:banded_oak_crate",
+                            "terra:banded_spruce_crate",
+                            "terra:banded_birch_crate",
+                            "terra:banded_jungle_crate",
+                            "terra:banded_acacia_crate",
+                            "terra:banded_dark_oak_crate",
+                            "terra:banded_mangrove_crate",
+                            "terra:banded_cherry_crate",
+                            "terra:banded_pale_oak_crate",
+                            "terra:banded_bamboo_crate",
+                            "terra:banded_crimson_crate",
+                            "terra:banded_warped_crate",
+                            // x-crate ("planks crate")
+                            "terra:oak_planks_crate",
+                            "terra:spruce_planks_crate",
+                            "terra:birch_planks_crate",
+                            "terra:jungle_planks_crate",
+                            "terra:acacia_planks_crate",
+                            "terra:dark_oak_planks_crate",
+                            "terra:mangrove_planks_crate",
+                            "terra:cherry_planks_crate",
+                            "terra:pale_oak_planks_crate",
+                            "terra:bamboo_planks_crate",
+                            "terra:crimson_planks_crate",
+                            "terra:warped_planks_crate"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:oak_table",
+                            "name": "terra:itemGroup.name.tables"
+                        },
+                        "items": [
+                            "terra:oak_table",
+                            "terra:spruce_table",
+                            "terra:birch_table",
+                            "terra:jungle_table",
+                            "terra:acacia_table",
+                            "terra:dark_oak_table",
+                            "terra:mangrove_table",
+                            "terra:cherry_table",
+                            "terra:pale_oak_table",
+                            "terra:bamboo_table",
+                            "terra:crimson_table",
+                            "terra:warped_table"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:oak_bench",
+                            "name": "terra:itemGroup.name.benches"
+                        },
+                        "items": [
+                            "terra:oak_bench",
+                            "terra:spruce_bench",
+                            "terra:birch_bench",
+                            "terra:jungle_bench",
+                            "terra:acacia_bench",
+                            "terra:dark_oak_bench",
+                            "terra:mangrove_bench",
+                            "terra:cherry_bench",
+                            "terra:pale_oak_bench",
+                            "terra:bamboo_bench",
+                            "terra:crimson_bench",
+                            "terra:warped_bench"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:oak_shutter",
+                            "name": "terra:itemGroup.name.shutters"
+                        },
+                        "items": [
+                            "terra:oak_shutter",
+                            "terra:small_oak_shutter",
+                            "terra:spruce_shutter",
+                            "terra:small_spruce_shutter",
+                            "terra:birch_shutter",
+                            "terra:small_birch_shutter",
+                            "terra:jungle_shutter",
+                            "terra:small_jungle_shutter",
+                            "terra:acacia_shutter",
+                            "terra:small_acacia_shutter",
+                            "terra:dark_oak_shutter",
+                            "terra:small_dark_oak_shutter",
+                            "terra:mangrove_shutter",
+                            "terra:small_mangrove_shutter",
+                            "terra:cherry_shutter",
+                            "terra:small_cherry_shutter",
+                            "terra:pale_oak_shutter",
+                            "terra:small_pale_oak_shutter",
+                            "terra:bamboo_shutter",
+                            "terra:small_bamboo_shutter",
+                            "terra:crimson_shutter",
+                            "terra:small_crimson_shutter",
+                            "terra:warped_shutter",
+                            "terra:small_warped_shutter"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:white_curtain",
+                            "name": "terra:itemGroup.name.curtains"
+                        },
+                        "items": [
+                            "terra:white_curtain",
+                            "terra:light_gray_curtain",
+                            "terra:gray_curtain",
+                            "terra:black_curtain",
+                            "terra:brown_curtain",
+                            "terra:red_curtain",
+                            "terra:orange_curtain",
+                            "terra:yellow_curtain",
+                            "terra:lime_curtain",
+                            "terra:green_curtain",
+                            "terra:cyan_curtain",
+                            "terra:light_blue_curtain",
+                            "terra:blue_curtain",
+                            "terra:purple_curtain",
+                            "terra:magenta_curtain",
+                            "terra:pink_curtain"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:white_stool",
+                            "name": "terra:itemGroup.name.stools"
+                        },
+                        "items": [
+                            "terra:white_stool",
+                            "terra:light_gray_stool",
+                            "terra:gray_stool",
+                            "terra:black_stool",
+                            "terra:brown_stool",
+                            "terra:red_stool",
+                            "terra:orange_stool",
+                            "terra:yellow_stool",
+                            "terra:lime_stool",
+                            "terra:green_stool",
+                            "terra:cyan_stool",
+                            "terra:light_blue_stool",
+                            "terra:blue_stool",
+                            "terra:purple_stool",
+                            "terra:magenta_stool",
+                            "terra:pink_stool"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:mixed_brick_indent",
+                            "name": "terra:itemGroup.name.brickIndents"
+                        },
+                        "items": [
+                            "terra:brick_indent",
+                            "terra:mixed_brick_indent",
+                            "terra:granite_brick_indent",
+                            "terra:diorite_brick_indent",
+                            "terra:andesite_brick_indent",
+                            "terra:small_cinnabar_brick_indent",
+                            "terra:small_sulfur_brick_indent",
+                            "terra:schist_brick_indent",
+                            "terra:limestone_brick_indent",
+                            "terra:sandstone_brick_indent",
+                            "terra:red_sandstone_brick_indent",
+                            "terra:dripstone_brick_indent",
+                            "terra:bone_brick_indent",
+                            "terra:primarine_dark_brick_indent",
+                            "terra:resin_brick_indent",
+                            "terra:nether_brick_indent",
+                            "terra:red_nether_brick_indent"
+                        ]
+                    },
+                    {
+                        "items:" [
+                            "terra:aged_bricks",
+                            "terra:weathered_bricks",
+                            "terra:smooth_diorite",
+                            "terra:diorite_pillar",
+                            "terra:shoji",
+                            "terra:shoji_pillar",
+                            "terra:shoji_panel_item"
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_name": "items",
+                "groups": [
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.lanterns"
+                        },
+                        "items": [
+                            "terra:large_lantern_item",
+                            "terra:large_soul_lantern_item",
+                            "terra:large_copper_lantern_item",
+                            "terra:large_copper_lantern_exposed_item",
+                            "terra:large_copper_lantern_weathered_item",
+                            "terra:large_copper_lantern_oxidized_item",
+                            "terra:large_copper_lantern_waxed_item",
+                            "terra:large_copper_lantern_exposed_waxed_item",
+                            "terra:large_copper_lantern_weathered_waxed_item",
+                            "terra:large_copper_lantern_oxidized_waxed_item",
+                            "terra:large_phantom_lantern_item",
+                            "terra:large_amethyst_lantern_item",
+                            "terra:large_honeycomb_lantern_item",
+                            "terra:large_quartz_lantern_item"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.candles"
+                        },
+                        "items": [
+                            "terra:candle_sconce_item",
+                            "terra:white_candle_sconce_item",
+                            "terra:orange_candle_sconce_item",
+                            "terra:magenta_candle_sconce_item",
+                            "terra:light_blue_candle_sconce_item",
+                            "terra:yellow_candle_sconce_item",
+                            "terra:lime_candle_sconce_item",
+                            "terra:pink_candle_sconce_item",
+                            "terra:gray_candle_sconce_item",
+                            "terra:light_gray_candle_sconce_item",
+                            "terra:cyan_candle_sconce_item",
+                            "terra:purple_candle_sconce_item",
+                            "terra:blue_candle_sconce_item",
+                            "terra:brown_candle_sconce_item",
+                            "terra:green_candle_sconce_item",
+                            "terra:red_candle_sconce_item",
+                            "terra:black_candle_sconce_item"
+                        ]
+                    },
+                    // custom groups on this category start here
+                    {
+                        "group_identifier": {
+                            "icon": "terra:torch_sconce_item",
+                            "name": "terra:itemGroup.name.sconces"
+                        },
+                        "items": [
+                            "terra:torch_sconce_item",
+                            "terra:soul_torch_sconce_item",
+                            "terra:copper_torch_sconce_exposed_item",
+                            "terra:copper_torch_sconce_weathered_item",
+                            "terra:copper_torch_sconce_oxidized_item",
+                            "terra:copper_torch_sconce_waxed_item",
+                            "terra:copper_torch_sconce_exposed_waxed_item",
+                            "terra:copper_torch_sconce_weathered_waxed_item",
+                            "terra:copper_torch_sconce_oxidized_waxed_item",
+                            "terra:phantom_torch_sconce_item",
+                            "terra:amethyst_torch_sconce_item",
+                            "terra:honeycomb_torch_sconce_item",
+                            "terra:quartz_torch_sconce_item"
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_name": "nature",
+                "groups": [
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.stone"
+                        },
+                        "items": [
+                            "terra:polished_stone",
+                            "terra:schist",
+                            "terra:polished_schist",
+                            "terra:limestone",
+                            "terra:polished_limestone",
+                            "terra:polished_dripstone"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

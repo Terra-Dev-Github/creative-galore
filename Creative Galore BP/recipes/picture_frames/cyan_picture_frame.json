@@ -1,0 +1,33 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:cyan_picture_frame"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SSS",
+            "SWS",
+            "SSS"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:stick"
+            },
+            "W": {
+                "item": "minecraft:wool:9"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:cyan_wool"
+            }
+        ],
+        "result": {
+            "item": "terra:cyan_picture_frame",
+            "count": 1
+        }
+    }
+}

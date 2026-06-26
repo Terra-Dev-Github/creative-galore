@@ -1,12 +1,11 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:green_curtain",
             "menu_category": {
-                "group": "itemGroup.name.none",
                 "category": "construction"
             },
             "traits": {
@@ -70,7 +69,7 @@
             },
             // according to map item data on the mc wiki
             "minecraft:map_color": "#667F33",
-            "minecraft:loot": "loot_tables/blocks/green_curtain.json",
+            "minecraft:loot": "loot_tables/blocks/curtains/green_curtain.json",
             "minecraft:geometry": "geometry.curtain",
             "minecraft:material_instances": {
                 "*": {
@@ -80,14 +79,8 @@
                     "ambient_occlusion": true
                 }
             },
-            "minecraft:flammable": {
-                "destroy_chance_modifier": 60,
-                "catch_chance_modifier": 30
-            },
             // adds block functionality
-            "minecraft:custom_components": [
-                "terra:curtain_properties"
-            ]
+            "terra:curtain_properties": {}
         },
         "permutations": [
             // for rotation

@@ -1,0 +1,61 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:gray_carpet_quilted",
+            "menu_category": {
+                "group": "minecraft:itemGroup.name.woolCarpet",
+                "category": "construction"
+            }
+        },
+        "components": {
+            "tag:wool": {},
+            "minecraft:collision_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    1,
+                    16
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    1,
+                    16
+                ]
+            },
+            "minecraft:geometry": "geometry.carpet",
+            // hardness: 0.1
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.15
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.1
+            },
+            "minecraft:flammable": {
+                "catch_chance_modifier": 30,
+                "destroy_chance_modifier": 60
+            },
+            // according to map item data on the mc wiki
+            "minecraft:map_color": "#4C4C4C",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "wool_quilted_gray",
+                    "render_method": "opaque"
+                }
+            }
+        }
+    }
+}

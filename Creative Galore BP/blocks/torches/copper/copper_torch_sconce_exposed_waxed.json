@@ -1,0 +1,291 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:copper_torch_sconce_exposed_waxed",
+            "menu_category": {
+                "category": "none" // placed with an item
+            },
+            "traits": {
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                        "minecraft:block_face"
+                    ]
+                }
+            },
+            "states": {
+                // copper states (they change order on the other files to adjust to the script)
+                "terra:age_bit": [
+                    1,
+                    2,
+                    3,
+                    0
+                ],
+                "terra:wax_bit": [
+                    1,
+                    0
+                ]
+            }
+        },
+        "permutations": [
+            // side placement rotation
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            3,
+                            3,
+                            -2
+                        ],
+                        "size": [
+                            5,
+                            10,
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            3,
+                            3,
+                            -2
+                        ],
+                        "size": [
+                            5,
+                            10,
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            3,
+                            3,
+                            -2
+                        ],
+                        "size": [
+                            5,
+                            10,
+                            4
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            3,
+                            3,
+                            -2
+                        ],
+                        "size": [
+                            5,
+                            10,
+                            4
+                        ]
+                    }
+                }
+            },
+            // copper manager drops
+            {
+                "condition": "q.block_state('terra:age_bit') == 0 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 1 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_exposed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 2 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_weathered.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 3 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_oxidized.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 0 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 1 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_exposed_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 2 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_weathered_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 3 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/torches/copper/copper_torch_sconce_oxidized_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') != 3 && q.block_state('terra:wax_bit') != 1",
+                "components": {
+                    "terra:copper_aging": {}, // custom component
+                    "terra:copper_manager": {} // custom component
+                }
+            },
+            // appearance
+            {
+                "condition": "q.block_state('terra:age_bit') == 0",
+                "components": {
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "copper_torch_sconce",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 1",
+                "components": {
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "exposed_copper_torch_sconce",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 2",
+                "components": {
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "weathered_copper_torch_sconce",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 3",
+                "components": {
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "oxidized_copper_torch_sconce",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            }
+        ],
+        "components": {
+            "minecraft:geometry": {
+                "identifier": "geometry.torch_sconce",
+                "bone_visibility": { // enables and disables bones according to the block states
+                    "torch_wall": "q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west'",
+                    "torch": "q.block_state('minecraft:block_face') == 'up' || q.block_state('minecraft:block_face') == 'down'"
+                }
+            },
+            // hardness: 0
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.05
+            },
+            "minecraft:destructible_by_explosion": true,
+            // no map colors!!
+            "minecraft:light_emission": 14,
+            "minecraft:light_dampening": 0,
+            "minecraft:placement_filter": {
+                "conditions": [
+                    {
+                        "allowed_faces": [
+                            "up",
+                            "side"
+                        ]
+                    }
+                ]
+            },
+            "terra:copper_aging": {}, // custom component
+            "terra:copper_manager": {}, // custom component
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "copper_torch_sconce",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                }
+            },
+            "minecraft:collision_box": false,
+            "minecraft:selection_box": {
+                "origin": [
+                    -1.5,
+                    0,
+                    -1.5
+                ],
+                "size": [
+                    3,
+                    9.75,
+                    3
+                ]
+            }
+        }
+    }
+}

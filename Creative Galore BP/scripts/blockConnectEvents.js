@@ -1,15 +1,47 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 
-// :: NOTES ::
-// * all scripts are the same when it comes to onPlace and onPlayerDestroy
-// ** it runs the event under those conditions instead of constantly ticking (which lowers performance dramatically)
+// define an array of block types to exclude from connections
+const excludeBlocksArray = [
+    'minecraft:air',
+    'minecraft:snow_layer',
+    'minecraft:wooden_door',
+    'minecraft:iron_door',
+    'minecraft:acacia_door',
+    'minecraft:birch_door',
+    'minecraft:crimson_door',
+    'minecraft:dark_oak_door',
+    'minecraft:jungle_door',
+    'minecraft:oak_door',
+    'minecraft:spruce_door',
+    'minecraft:warped_door',
+    'minecraft:mangrove_door',
+    'minecraft:cherry_door',
+    'minecraft:bamboo_door',
+    'minecraft:iron_trapdoor',
+    'minecraft:acacia_trapdoor',
+    'minecraft:birch_trapdoor',
+    'minecraft:crimson_trapdoor',
+    'minecraft:dark_oak_trapdoor',
+    'minecraft:jungle_trapdoor',
+    'minecraft:oak_trapdoor',
+    'minecraft:spruce_trapdoor',
+    'minecraft:warped_trapdoor',
+    'minecraft:mangrove_trapdoor',
+    'minecraft:cherry_trapdoor',
+    'minecraft:bamboo_trapdoor',
+    'minecraft:trapdoor',
+    // custom excluded blocks from other add-ons
+    'terra:poplar_trapdoor',
+    'terra:lab_trapdoor'
+    // add other block types you want to exclude
+];
 
 // import necessary modules from Minecraft server API
-import { world } from '@minecraft/server';
+import { system } from '@minecraft/server';
 
-// subscribe to the 'worldInitialize' event to register custom components
-world.beforeEvents.worldInitialize.subscribe(eventData => {
+// subscribe to the 'startup' event to register custom components
+system.beforeEvents.startup.subscribe(eventData => {
     // register a custom component named terra:side_self_connect for blocks that only connect to themselves in a horizontal plane
     eventData.blockComponentRegistry.registerCustomComponent('terra:side_self_connect', {
         onTick: (e) => {
@@ -36,6 +68,8 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             else block.setPermutation(block.permutation.withState('terra:east_connect', 0));
         }
     });
+
+    /*
     // register a custom component named terra:double_connect for block pairs that connect in a horizontal plane, based on their direction
     eventData.blockComponentRegistry.registerCustomComponent('terra:double_connect', {
         onTick: (e) => {
@@ -93,6 +127,8 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             };
         }
     });
+    */
+
     // register a custom component named terra:lateral_connect for multiple blocks that connect in a horizontal plane, based on their direction
     eventData.blockComponentRegistry.registerCustomComponent('terra:lateral_connect', {
         onTick: (e) => {
@@ -164,47 +200,12 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             const south = block.south();
             const west = block.west();
 
-            // define an array of block types to exclude from connections
-            const excludeBlocksArray = [
-                'minecraft:air',
-                'minecraft:snow_layer',
-                'minecraft:wooden_door',
-                'minecraft:iron_door',
-                'minecraft:acacia_door',
-                'minecraft:birch_door',
-                'minecraft:crimson_door',
-                'minecraft:dark_oak_door',
-                'minecraft:jungle_door',
-                'minecraft:oak_door',
-                'minecraft:spruce_door',
-                'minecraft:warped_door',
-                'minecraft:mangrove_door',
-                'minecraft:cherry_door',
-                'minecraft:bamboo_door',
-                'minecraft:iron_trapdoor',
-                'minecraft:acacia_trapdoor',
-                'minecraft:birch_trapdoor',
-                'minecraft:crimson_trapdoor',
-                'minecraft:dark_oak_trapdoor',
-                'minecraft:jungle_trapdoor',
-                'minecraft:oak_trapdoor',
-                'minecraft:spruce_trapdoor',
-                'minecraft:warped_trapdoor',
-                'minecraft:mangrove_trapdoor',
-                'minecraft:cherry_trapdoor',
-                'minecraft:bamboo_trapdoor',
-                'minecraft:trapdoor',
-                // custom excluded blocks from other add-ons
-                'terra:poplar_trapdoor',
-                'terra:lab_trapdoor'
-                // add other block types you want to exclude
-            ];
-
             // check if the adjacent block is not in the excludeBlocksArray
             const northConnects = !excludeBlocksArray.includes(north?.typeId);
             const eastConnects = !excludeBlocksArray.includes(east?.typeId);
             const southConnects = !excludeBlocksArray.includes(south?.typeId);
             const westConnects = !excludeBlocksArray.includes(west?.typeId);
+            const aboveConnects = !excludeBlocksArray.includes(aboveBlock?.typeId);
 
             // define an array of blocks that aren't completely solid, but can change their states and therefore the type of connection above
             const conditionedBlocksArray = [
@@ -228,7 +229,7 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             ];
 
             // check if the above block has certain conditions based on these arrays
-            const fullAboveBlock = !conditionedBlocksArray.includes(aboveBlock?.typeId);
+            const fullAboveBlock = conditionedBlocksArray.includes(aboveBlock?.typeId);
 
             // update block states based on the presence of adjacent blocks
             block.setPermutation(block.permutation.withState('terra:north', northConnects ? 1 : 0));
@@ -236,14 +237,9 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             block.setPermutation(block.permutation.withState('terra:east', eastConnects ? 1 : 0));
             block.setPermutation(block.permutation.withState('terra:west', westConnects ? 1 : 0));
 
-            // if above block isn't conditioned, toggle upper pieces
-            if (aboveBlock.typeId !== 'minecraft:air' && !aboveBlock.hasTag('terra:conditioned_hollow')) {
-                block.setPermutation(block.permutation.withState('terra:upper_pieces', fullAboveBlock ? 1 : 0));
-            } else block.setPermutation(block.permutation.withState('terra:upper_pieces', 0));
-
-            // if above block is conditioned and has upper pieces, toggle the former
-            if (aboveBlock.typeId !== 'minecraft:air' && aboveBlock.hasTag('terra:conditioned_hollow')) {
-                block.setPermutation(block.permutation.withState('terra:upper_pieces', aboveBlock.permutation.withState('terra:upper_pieces', 0) ? 1 : 0));
+            // toggle upper pieces
+            if (aboveBlock.typeId !== 'minecraft:air' && (!fullAboveBlock || (fullAboveBlock && aboveConnects))) {
+                block.setPermutation(block.permutation.withState('terra:upper_pieces', aboveConnects ? 1 : 0));
             } else block.setPermutation(block.permutation.withState('terra:upper_pieces', 0));
         }
     });
@@ -258,42 +254,6 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
             const east = block.east();
             const south = block.south();
             const west = block.west();
-
-            // Define an array of block types to exclude from connections
-            const excludeBlocksArray = [
-                'minecraft:air',
-                'minecraft:snow_layer',
-                'minecraft:wooden_door',
-                'minecraft:iron_door',
-                'minecraft:acacia_door',
-                'minecraft:birch_door',
-                'minecraft:crimson_door',
-                'minecraft:dark_oak_door',
-                'minecraft:jungle_door',
-                'minecraft:oak_door',
-                'minecraft:spruce_door',
-                'minecraft:warped_door',
-                'minecraft:mangrove_door',
-                'minecraft:cherry_door',
-                'minecraft:bamboo_door',
-                'minecraft:iron_trapdoor',
-                'minecraft:acacia_trapdoor',
-                'minecraft:birch_trapdoor',
-                'minecraft:crimson_trapdoor',
-                'minecraft:dark_oak_trapdoor',
-                'minecraft:jungle_trapdoor',
-                'minecraft:oak_trapdoor',
-                'minecraft:spruce_trapdoor',
-                'minecraft:warped_trapdoor',
-                'minecraft:mangrove_trapdoor',
-                'minecraft:cherry_trapdoor',
-                'minecraft:bamboo_trapdoor',
-                'minecraft:trapdoor',
-                // custom excluded blocks from other add-ons
-                'terra:poplar_trapdoor',
-                'terra:lab_trapdoor'
-                // Add other block types you want to exclude
-            ];
 
             // Check if the adjacent block is not in the excludeBlocksArray
             const northConnects = !excludeBlocksArray.includes(north?.typeId);

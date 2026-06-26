@@ -1,0 +1,33 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:gray_picture_frame"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SSS",
+            "SWS",
+            "SSS"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:stick"
+            },
+            "W": {
+                "item": "minecraft:wool:7"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:gray_wool"
+            }
+        ],
+        "result": {
+            "item": "terra:gray_picture_frame",
+            "count": 1
+        }
+    }
+}

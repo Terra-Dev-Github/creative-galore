@@ -1,4 +1,4 @@
-// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+	// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
     "num_mip_levels": 4,
@@ -9,6 +9,255 @@
         "empty": {
             "textures": [
                 "textures/blocks/empty"
+            ]
+        },
+        // testing
+        "stair_default": {
+            "textures": [
+                "textures/blocks/stair_default"
+            ]
+        },
+        "stair_n": {
+            "textures": [
+                "textures/blocks/stair_n"
+            ]
+        },
+        "stair_s": {
+            "textures": [
+                "textures/blocks/stair_s"
+            ]
+        },
+        "stair_e": {
+            "textures": [
+                "textures/blocks/stair_e"
+            ]
+        },
+        "stair_w": {
+            "textures": [
+                "textures/blocks/stair_w"
+            ]
+        },
+        "stair_ne_inner": {
+            "textures": [
+                "textures/blocks/stair_ne_inner"
+            ]
+        },
+        "stair_ne_outer": {
+            "textures": [
+                "textures/blocks/stair_ne_outer"
+            ]
+        },
+        "stair_nw_inner": {
+            "textures": [
+                "textures/blocks/stair_nw_inner"
+            ]
+        },
+        "stair_nw_outer": {
+            "textures": [
+                "textures/blocks/stair_nw_outer"
+            ]
+        },
+        "stair_se_inner": {
+            "textures": [
+                "textures/blocks/stair_se_inner"
+            ]
+        },
+        "stair_se_outer": {
+            "textures": [
+                "textures/blocks/stair_se_outer"
+            ]
+        },
+        "stair_sw_inner": {
+            "textures": [
+                "textures/blocks/stair_sw_inner"
+            ]
+        },
+        "stair_sw_outer": {
+            "textures": [
+                "textures/blocks/stair_sw_outer"
+            ]
+        },
+        // Candle Sconces (i just need to define these from vanilla for it to work properly)
+        "candle_sconce_base": {
+            "textures": [
+                "textures/blocks/candle_sconce_base"
+            ]
+        },
+        "black_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/black_candle_lit"
+            ]
+        },
+        "blue_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/blue_candle_lit"
+            ]
+        },
+        "brown_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/brown_candle_lit"
+            ]
+        },
+        "candle_lit": {
+            "textures": [
+                "textures/blocks/candles/candle_lit"
+            ]
+        },
+        "cyan_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/cyan_candle_lit"
+            ]
+        },
+        "gray_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/gray_candle_lit"
+            ]
+        },
+        "green_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/green_candle_lit"
+            ]
+        },
+        "light_blue_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/light_blue_candle_lit"
+            ]
+        },
+        "light_gray_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/light_gray_candle_lit"
+            ]
+        },
+        "lime_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/lime_candle_lit"
+            ]
+        },
+        "magenta_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/magenta_candle_lit"
+            ]
+        },
+        "orange_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/orange_candle_lit"
+            ]
+        },
+        "pink_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/pink_candle_lit"
+            ]
+        },
+        "purple_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/purple_candle_lit"
+            ]
+        },
+        "red_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/red_candle_lit"
+            ]
+        },
+        "white_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/white_candle_lit"
+            ]
+        },
+        "yellow_candle_lit": {
+            "textures": [
+                "textures/blocks/candles/yellow_candle_lit"
+            ]
+        },
+        // Picture Frames
+        "frame_colored_black": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_black"
+            ]
+        },
+        "frame_colored_blue": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_blue"
+            ]
+        },
+        "frame_colored_brown": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_brown"
+            ]
+        },
+        "frame_colored_cyan": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_cyan"
+            ]
+        },
+        "frame_colored_gray": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_gray"
+            ]
+        },
+        "frame_colored_green": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_green"
+            ]
+        },
+        "frame_colored_light_blue": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_light_blue"
+            ]
+        },
+        "frame_colored_light_gray": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_light_gray"
+            ]
+        },
+        "frame_colored_lime": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_lime"
+            ]
+        },
+        "frame_colored_magenta": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_magenta"
+            ]
+        },
+        "frame_colored_orange": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_orange"
+            ]
+        },
+        "frame_colored_pink": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_pink"
+            ]
+        },
+        "frame_colored_purple": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_purple"
+            ]
+        },
+        "frame_colored_red": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_red"
+            ]
+        },
+        "frame_colored_white": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_white"
+            ]
+        },
+        "frame_colored_yellow": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_yellow"
+            ]
+        },
+        // Shoji (Paper Wall)
+        "shoji_pillar_side": {
+            "textures": [
+                "textures/blocks/shoji_pillar_side"
+            ]
+        },
+        "shoji": {
+            "textures": [
+                "textures/blocks/shoji"
             ]
         },
         // Stone
@@ -32,6 +281,11 @@
                 "textures/blocks/bone_pillar_top"
             ]
         },
+        "cinnabar_bricks_small": {
+            "textures": [
+                "textures/blocks/cinnabar_bricks_small"
+            ]
+        },
         "chiseled_bone": {
             "textures": [
                 "textures/blocks/chiseled_bone"
@@ -40,6 +294,111 @@
         "chiseled_diorite": {
             "textures": [
                 "textures/blocks/chiseled_diorite"
+            ]
+        },
+        "cracked_bone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_bone_bricks"
+            ]
+        },
+        "cracked_cinnabar_bricks_small": {
+            "textures": [
+                "textures/blocks/cracked_cinnabar_bricks_small"
+            ]
+        },
+        "cracked_end_bricks": {
+            "textures": [
+                "textures/blocks/cracked_end_bricks"
+            ]
+        },
+        "cracked_dripstone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_dripstone_bricks"
+            ]
+        },
+        "cracked_limestone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_limestone_bricks"
+            ]
+        },
+        "cracked_polished_bone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_polished_bone_bricks"
+            ]
+        },
+        "cracked_polished_cinnabar_bricks": {
+            "textures": [
+                "textures/blocks/cracked_polished_cinnabar_bricks"
+            ]
+        },
+        "cracked_polished_dripstone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_polished_dripstone_bricks"
+            ]
+        },
+        "cracked_polished_limestone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_polished_limestone_bricks"
+            ]
+        },
+        "cracked_polished_schist_bricks": {
+            "textures": [
+                "textures/blocks/cracked_polished_schist_bricks"
+            ]
+        },
+        "cracked_polished_sulfur_bricks": {
+            "textures": [
+                "textures/blocks/cracked_polished_sulfur_bricks"
+            ]
+        },
+        "cracked_quartz_bricks": {
+            "textures": [
+                "textures/blocks/cracked_quartz_bricks"
+            ]
+        },
+        "cracked_red_nether_bricks": {
+            "textures": [
+                "textures/blocks/cracked_red_nether_bricks"
+            ]
+        },
+        "cracked_red_sandstone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_red_sandstone_bricks"
+            ]
+        },
+        "cracked_resin_bricks": {
+            "textures": [
+                "textures/blocks/cracked_resin_bricks"
+            ]
+        },
+        "cracked_sandstone_bricks": {
+            "textures": [
+                "textures/blocks/cracked_sandstone_bricks"
+            ]
+        },
+        "cracked_schist_bricks": {
+            "textures": [
+                "textures/blocks/cracked_schist_bricks"
+            ]
+        },
+        "cracked_sulfur_bricks_small": {
+            "textures": [
+                "textures/blocks/cracked_sulfur_bricks_small"
+            ]
+        },
+        "cracked_smooth_stonebrick": {
+            "textures": [
+                "textures/blocks/cracked_smooth_stonebrick"
+            ]
+        },
+        "cracked_stonebrick_mixed": {
+            "textures": [
+                "textures/blocks/cracked_stonebrick_mixed"
+            ]
+        },
+        "cracked_tuff_bricks": {
+            "textures": [
+                "textures/blocks/cracked_tuff_bricks"
             ]
         },
         "cut_polished_diorite": {
@@ -102,6 +461,11 @@
                 "textures/blocks/mossy_bricks"
             ]
         },
+        "mossy_cinnabar_bricks_small": {
+            "textures": [
+                "textures/blocks/mossy_cinnabar_bricks_small"
+            ]
+        },
         "mossy_end_bricks": {
             "textures": [
                 "textures/blocks/mossy_end_bricks"
@@ -132,6 +496,11 @@
                 "textures/blocks/mossy_polished_bone_bricks"
             ]
         },
+        "mossy_polished_cinnabar_bricks": {
+            "textures": [
+                "textures/blocks/mossy_polished_cinnabar_bricks"
+            ]
+        },
         "mossy_polished_dripstone_bricks": {
             "textures": [
                 "textures/blocks/mossy_polished_dripstone_bricks"
@@ -145,6 +514,11 @@
         "mossy_polished_schist_bricks": {
             "textures": [
                 "textures/blocks/mossy_polished_schist_bricks"
+            ]
+        },
+        "mossy_polished_sulfur_bricks": {
+            "textures": [
+                "textures/blocks/mossy_polished_sulfur_bricks"
             ]
         },
         "mossy_quartz_bricks": {
@@ -185,6 +559,11 @@
         "mossy_stonebrick_mixed": {
             "textures": [
                 "textures/blocks/mossy_stonebrick_mixed"
+            ]
+        },
+        "mossy_sulfur_bricks_small": {
+            "textures": [
+                "textures/blocks/mossy_sulfur_bricks_small"
             ]
         },
         "mossy_tuff_bricks": {
@@ -282,6 +661,16 @@
                 "textures/blocks/smooth_stonebrick"
             ]
         },
+        "stone_andesite_cracked_smooth_bricks_small": {
+            "textures": [
+                "textures/blocks/stone_andesite_cracked_smooth_bricks_small"
+            ]
+        },
+        "stone_andesite_cracked_smooth_bricks": {
+            "textures": [
+                "textures/blocks/stone_andesite_cracked_smooth_bricks"
+            ]
+        },
         "stone_andesite_mossy_smooth_bricks_small": {
             "textures": [
                 "textures/blocks/stone_andesite_mossy_smooth_bricks_small"
@@ -302,6 +691,16 @@
                 "textures/blocks/stone_andesite_smooth_bricks"
             ]
         },
+        "stone_diorite_cracked_smooth_bricks": {
+            "textures": [
+                "textures/blocks/stone_diorite_cracked_smooth_bricks"
+            ]
+        },
+        "stone_diorite_cracked_smooth_bricks_small": {
+            "textures": [
+                "textures/blocks/stone_diorite_cracked_smooth_bricks_small"
+            ]
+        },
         "stone_diorite_mossy_smooth_bricks": {
             "textures": [
                 "textures/blocks/stone_diorite_mossy_smooth_bricks"
@@ -320,6 +719,16 @@
         "stone_diorite_smooth_bricks": {
             "textures": [
                 "textures/blocks/stone_diorite_smooth_bricks"
+            ]
+        },
+        "stone_granite_cracked_smooth_bricks": {
+            "textures": [
+                "textures/blocks/stone_granite_cracked_smooth_bricks"
+            ]
+        },
+        "stone_granite_cracked_smooth_bricks_small": {
+            "textures": [
+                "textures/blocks/stone_granite_cracked_smooth_bricks_small"
             ]
         },
         "stone_granite_mossy_smooth_bricks": {
@@ -345,6 +754,11 @@
         "stonebrick_mixed": {
             "textures": [
                 "textures/blocks/stonebrick_mixed"
+            ]
+        },
+        "sulfur_bricks_small": {
+            "textures": [
+                "textures/blocks/sulfur_bricks_small"
             ]
         },
         "tiled_bone_bricks": {
@@ -401,6 +815,36 @@
         "brick_indent_top": {
             "textures": [
                 "textures/blocks/brick_indents/brick_indent_top"
+            ]
+        },
+        "small_cinnabar_brick_indent_side": {
+            "textures": [
+                "textures/blocks/brick_indents/small_cinnabar_brick_indent_side"
+            ]
+        },
+        "small_cinnabar_brick_indent_side2": {
+            "textures": [
+                "textures/blocks/brick_indents/small_cinnabar_brick_indent_side2"
+            ]
+        },
+        "small_cinnabar_brick_indent_top": {
+            "textures": [
+                "textures/blocks/brick_indents/small_cinnabar_brick_indent_top"
+            ]
+        },
+        "small_sulfur_brick_indent_side": {
+            "textures": [
+                "textures/blocks/brick_indents/small_sulfur_brick_indent_side"
+            ]
+        },
+        "small_sulfur_brick_indent_side2": {
+            "textures": [
+                "textures/blocks/brick_indents/small_sulfur_brick_indent_side2"
+            ]
+        },
+        "small_sulfur_brick_indent_top": {
+            "textures": [
+                "textures/blocks/brick_indents/small_sulfur_brick_indent_top"
             ]
         },
         "diorite_brick_indent_side": {
@@ -1119,7 +1563,7 @@
                 "textures/blocks/wood_chiseled/warped_shutter"
             ]
         },
-        // Lanterns
+        // Large Lanterns
         "large_amethyst_lantern_side_off": {
             "textures": [
                 "textures/blocks/lanterns/large_amethyst_lantern_side_off"
@@ -1128,6 +1572,26 @@
         "large_amethyst_lantern_side": {
             "textures": [
                 "textures/blocks/lanterns/large_amethyst_lantern_side"
+            ]
+        },
+        "large_copper_lantern_side_off": {
+            "textures": [
+                "textures/blocks/lanterns/large_copper_lantern_side_off"
+            ]
+        },
+        "large_copper_lantern_side": {
+            "textures": [
+                "textures/blocks/lanterns/large_copper_lantern_side"
+            ]
+        },
+        "large_exposed_copper_lantern_side_off": {
+            "textures": [
+                "textures/blocks/lanterns/large_exposed_copper_lantern_side_off"
+            ]
+        },
+        "large_exposed_copper_lantern_side": {
+            "textures": [
+                "textures/blocks/lanterns/large_exposed_copper_lantern_side"
             ]
         },
         "large_honeycomb_lantern_side_off": {
@@ -1160,6 +1624,16 @@
                 "textures/blocks/lanterns/large_lantern_top"
             ]
         },
+        "large_oxidized_copper_lantern_side_off": {
+            "textures": [
+                "textures/blocks/lanterns/large_oxidized_copper_lantern_side_off"
+            ]
+        },
+        "large_oxidized_copper_lantern_side": {
+            "textures": [
+                "textures/blocks/lanterns/large_oxidized_copper_lantern_side"
+            ]
+        },
         "large_phantom_lantern_side_off": {
             "textures": [
                 "textures/blocks/lanterns/large_phantom_lantern_side_off"
@@ -1188,6 +1662,16 @@
         "large_soul_lantern_side": {
             "textures": [
                 "textures/blocks/lanterns/large_soul_lantern_side"
+            ]
+        },
+        "large_weathered_copper_lantern_side_off": {
+            "textures": [
+                "textures/blocks/lanterns/large_weathered_copper_lantern_side_off"
+            ]
+        },
+        "large_weathered_copper_lantern_side": {
+            "textures": [
+                "textures/blocks/lanterns/large_weathered_copper_lantern_side"
             ]
         },
         // Stools
@@ -1356,7 +1840,7 @@
                 "textures/blocks/stools/yellow_stool_top"
             ]
         },
-        // Chiseled Wood
+        // Table
         "acacia_table_side": {
             "textures": [
                 "textures/blocks/tables/acacia_table_side"
@@ -2091,15 +2575,30 @@
                 "textures/blocks/terracotta_shingles/yellow_terracotta_shingle"
             ]
         },
-        // Torches (& Torch Sconces)
+        // Torch Sconces
         "amethyst_torch_sconce": {
             "textures": [
                 "textures/blocks/torches/amethyst_torch_sconce"
             ]
         },
+        "copper_torch_sconce": {
+            "textures": [
+                "textures/blocks/torches/copper_torch_sconce"
+            ]
+        },
+        "exposed_copper_torch_sconce": {
+            "textures": [
+                "textures/blocks/torches/exposed_copper_torch_sconce"
+            ]
+        },
         "honeycomb_torch_sconce": {
             "textures": [
                 "textures/blocks/torches/honeycomb_torch_sconce"
+            ]
+        },
+        "oxidized_copper_torch_sconce": {
+            "textures": [
+                "textures/blocks/torches/oxidized_copper_torch_sconce"
             ]
         },
         "phantom_torch_sconce": {
@@ -2120,6 +2619,92 @@
         "torch_sconce": {
             "textures": [
                 "textures/blocks/torches/torch_sconce"
+            ]
+        },
+        "weathered_copper_torch_sconce": {
+            "textures": [
+                "textures/blocks/torches/weathered_copper_torch_sconce"
+            ]
+        },
+        // Quilted Wool
+        "wool_quilted_black": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_black"
+            ]
+        },
+        "wool_quilted_blue": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_blue"
+            ]
+        },
+        "wool_quilted_brown": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_brown"
+            ]
+        },
+        "wool_quilted_cyan": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_cyan"
+            ]
+        },
+        "wool_quilted_gray": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_gray"
+            ]
+        },
+        "wool_quilted_green": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_green"
+            ]
+        },
+        "wool_quilted_light_blue": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_light_blue"
+            ]
+        },
+        "wool_quilted_light_gray": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_silver"
+            ]
+        },
+        "wool_quilted_lime": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_lime"
+            ]
+        },
+        "wool_quilted_magenta": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_magenta"
+            ]
+        },
+        "wool_quilted_orange": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_orange"
+            ]
+        },
+        "wool_quilted_pink": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_pink"
+            ]
+        },
+        "wool_quilted_purple": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_purple"
+            ]
+        },
+        "wool_quilted_red": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_red"
+            ]
+        },
+        "wool_quilted_white": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_white"
+            ]
+        },
+        "wool_quilted_yellow": {
+            "textures": [
+                "textures/blocks/quilted_wool/wool_quilted_yellow"
             ]
         }
     }

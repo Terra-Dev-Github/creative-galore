@@ -1,13 +1,13 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:small_mangrove_shutter",
             "menu_category": {
                 "category": "construction",
-                "group": "itemGroup.name.glassPane"
+                "group": "minecraft:itemGroup.name.glassPane"
             },
             "traits": {
                 "minecraft:placement_direction": {
@@ -90,9 +90,7 @@
             // according to map item data on the mc wiki
             "minecraft:map_color": "#993333",
             "minecraft:loot": "loot_tables/blocks/shutters/small_mangrove_shutter.json",
-            "minecraft:custom_components": [
-                "terra:on_shutter_interact"
-            ],
+            "terra:on_shutter_interact": {},
             "minecraft:collision_box": {
                 "origin": [
                     -8,

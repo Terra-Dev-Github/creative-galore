@@ -1,0 +1,517 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:large_copper_lantern",
+            "menu_category": {
+                "category": "none" // placed with an item
+            },
+            "traits": {
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                        "minecraft:block_face"
+                    ]
+                }
+            },
+            "states": {
+                "terra:toggled": [ // does it have the light turned on??
+                    false, // nah
+                    true // yea
+                ],
+                // copper states (they change order on the other files to adjust to the script)
+                "terra:age_bit": [
+                    0,
+                    1,
+                    2,
+                    3
+                ],
+                "terra:wax_bit": [
+                    0,
+                    1
+                ]
+            }
+        },
+        "permutations": [
+            // lights
+            {
+                "condition": "!q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 0",
+                "components": {
+                    "minecraft:light_emission": 0,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_copper_lantern_side_off",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "up": {
+                            "texture": "copper_block",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "down": {
+                            "texture": "copper_block",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 0",
+                "components": {
+                    "minecraft:light_emission": 15,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_copper_lantern_side",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "up": {
+                            "texture": "copper_block",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "down": {
+                            "texture": "copper_block",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 1",
+                "components": {
+                    "minecraft:light_emission": 0,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_exposed_copper_lantern_side_off",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "up": {
+                            "texture": "exposed_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "down": {
+                            "texture": "exposed_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 1",
+                "components": {
+                    "minecraft:light_emission": 12,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_exposed_copper_lantern_side",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "up": {
+                            "texture": "exposed_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "down": {
+                            "texture": "exposed_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 2",
+                "components": {
+                    "minecraft:light_emission": 0,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_weathered_copper_lantern_side_off",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "up": {
+                            "texture": "weathered_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "down": {
+                            "texture": "weathered_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 2",
+                "components": {
+                    "minecraft:light_emission": 8,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_weathered_copper_lantern_side",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "up": {
+                            "texture": "weathered_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "down": {
+                            "texture": "weathered_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 3",
+                "components": {
+                    "minecraft:light_emission": 0,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_oxidized_copper_lantern_side_off",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "up": {
+                            "texture": "oxidized_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "down": {
+                            "texture": "oxidized_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:toggled') && q.block_state('terra:age_bit') == 3",
+                "components": {
+                    "minecraft:light_emission": 4,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "large_oxidized_copper_lantern_side",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "up": {
+                            "texture": "oxidized_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "down": {
+                            "texture": "oxidized_copper",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            // placement
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up'",
+                "components": {
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            12,
+                            12
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            11,
+                            12
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'down'",
+                "components": {
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            12,
+                            12
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            11,
+                            12
+                        ]
+                    }
+                }
+            },
+            // side placement rotation
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            // copper manager drops & other things
+            {
+                "condition": "q.block_state('terra:age_bit') == 0 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#D87F33",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 1 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#876B62",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_exposed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 2 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#3A8E8C",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_weathered.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 3 && q.block_state('terra:wax_bit') == 0",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#167E86",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_oxidized.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 0 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#D87F33",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 1 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#876B62",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_exposed_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 2 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#3A8E8C",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_weathered_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') == 3 && q.block_state('terra:wax_bit') == 1",
+                "components": {
+                    // according to map item data on the mc wiki
+                    "minecraft:map_color": "#167E86",
+                    "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_oxidized_waxed.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:age_bit') != 3 && q.block_state('terra:wax_bit') != 1",
+                "components": {
+                    "terra:copper_aging": {}, // custom component
+                    "terra:copper_manager": {} // custom component
+                }
+            }
+        ],
+        "components": {
+            "tag:metal": {},
+            "tag:terra:copper": {}, // needed for the copper manager
+            "tag:minecraft:is_pickaxe_item_destructible": {},
+            "minecraft:geometry": {
+                "identifier": "geometry.lantern_large",
+                "bone_visibility": { // enables and disables bones according to the block states
+                    "side": "q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west'",
+                    "chain": "query.block_state('minecraft:block_face') == 'up'"
+                }
+            },
+            // hardness: 5
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 25
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 6
+            },
+            // according to map item data on the mc wiki
+            "minecraft:map_color": "#167E86",
+            "minecraft:light_emission": 0,
+            "minecraft:light_dampening": 0,
+            "minecraft:placement_filter": {
+                "conditions": [
+                    {
+                        "allowed_faces": [
+                            "up",
+                            "down",
+                            "side"
+                        ]
+                    }
+                ]
+            },
+            "terra:copper_aging": {}, // custom component
+            "terra:copper_manager": {}, // custom component
+            "terra:light_interact_events": {}, // custom component
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "large_copper_lantern_side",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                },
+                "up": {
+                    "texture": "copper_block",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                },
+                "down": {
+                    "texture": "copper_block",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                }
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    15,
+                    16
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    15,
+                    16
+                ]
+            }
+        }
+    }
+}

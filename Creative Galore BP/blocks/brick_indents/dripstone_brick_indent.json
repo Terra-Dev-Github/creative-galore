@@ -1,13 +1,13 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:dripstone_brick_indent",
             "menu_category": {
                 "category": "construction",
-                "group": "itemGroup.name.stoneBrick"
+                "group": "minecraft:itemGroup.name.stoneBrick"
             },
             "traits": {
                 "minecraft:placement_direction": {

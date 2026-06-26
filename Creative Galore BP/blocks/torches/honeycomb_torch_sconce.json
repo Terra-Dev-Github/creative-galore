@@ -1,13 +1,12 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:honeycomb_torch_sconce",
             "menu_category": {
-                "category": "none",
-                "group": "itemGroup.name.none" // placed with an item
+                "category": "none" // placed with an item
             },
             "traits": {
                 "minecraft:placement_position": {

@@ -1,0 +1,36 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:large_copper_lantern_weathered_from_waxed"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "###",
+            "#x#",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:copper_ingot"
+            },
+            "x": {
+                "item": "terra:copper_torch_sconce_weathered_waxed_item"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:copper_ingot"
+            },
+            {
+                "item": "terra:copper_torch_sconce_weathered_waxed_item"
+            }
+        ],
+        "result": {
+            "item": "terra:large_copper_lantern_weathered_item",
+            "count": 1
+        }
+    }
+}

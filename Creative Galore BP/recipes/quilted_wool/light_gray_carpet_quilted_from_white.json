@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:light_gray__carpet_quilted_from_white"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "group": "carpet",
+    "pattern": [
+      "###",
+      "#X#",
+      "###"
+    ],
+    "key": {
+      "#": {
+        "item": "terra:white_carpet_quilted"
+      },
+      "X": {
+        "item": "minecraft:light_gray_dye"
+      }
+    },
+	"unlock": [
+      {
+        "item": "terra:white_carpet_quilted"
+	  },
+	  {
+		"item": "minecraft:light_gray_dye"
+      }
+    ],
+    "result": {
+      "item": "terra:light_gray_carpet_quilted",
+      "count": 8
+    }
+  }
+}

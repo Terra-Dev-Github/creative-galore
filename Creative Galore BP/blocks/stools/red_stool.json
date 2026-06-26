@@ -1,14 +1,14 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:red_stool",
             "menu_category": {
                 "category": "construction",
                 // couldn't think of any other
-                "group": "itemGroup.name.stairs"
+                "group": "minecraft:itemGroup.name.stairs"
             }
         },
         "components": {
@@ -64,10 +64,12 @@
                     12
                 ]
             },
+            "minecraft:flammable": {
+                "destroy_chance_modifier": 60,
+                "catch_chance_modifier": 30
+            },
             // adds block functionality
-            "minecraft:custom_components": [
-                "terra:block_sitting"
-            ]
+            "terra:block_sitting": {}
         }
     }
 }

@@ -1,6 +1,6 @@
-import { world } from '@minecraft/server';
+import { system } from '@minecraft/server';
 
-world.beforeEvents.worldInitialize.subscribe(eventData => {
+system.beforeEvents.startup.subscribe(eventData => {
     eventData.blockComponentRegistry.registerCustomComponent('terra:block_sitting', {
         onPlayerInteract: (e) => {
             const { block, player, dimension } = e;

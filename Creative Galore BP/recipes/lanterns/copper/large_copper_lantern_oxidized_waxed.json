@@ -1,0 +1,31 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:large_copper_lantern_oxidized_waxed"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:honeycomb"
+            },
+            {
+                "item": "terra:large_copper_lantern_oxidized_item"
+            }
+        ],
+        "unlock": [
+            {
+                "item": "minecraft:honeycomb"
+            },
+            {
+                "item": "terra:large_copper_lantern_oxidized_item"
+            }
+        ],
+        "result": {
+            "item": "terra:large_copper_lantern_oxidized_waxed_item",
+            "count": 1
+        }
+    }
+}

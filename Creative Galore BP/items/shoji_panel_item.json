@@ -1,0 +1,26 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.20.30",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:shoji_panel_item",
+            "menu_category": {
+                // "group": "itemGroup.name.glassPane",
+                "category": "construction"
+            }
+        },
+        "components": {
+            "minecraft:block_placer": {
+                "block": "terra:shoji_panel"
+            },
+            "minecraft:icon": {
+                "texture": "shoji_panel"
+            },
+            "minecraft:hand_equipped": false,
+            "minecraft:display_name": {
+                "value": "tile.terra:shoji_panel.name"
+            }
+        }
+    }
+}

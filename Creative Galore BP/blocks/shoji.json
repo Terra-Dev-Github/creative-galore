@@ -1,0 +1,32 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:shoji",
+            "menu_category": {
+                // "group": "minecraft:itemGroup.name.stoneBrick",
+                "category": "construction"
+            }
+        },
+        "components": {
+            "minecraft:geometry": "minecraft:geometry.full_block",
+            // hardness: 0.4
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.6
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.4
+            },
+            // according to map item data on the mc wiki
+            // "minecraft:map_color": "#F7E9A3",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "shoji",
+                    "render_method": "opaque"
+                }
+            }
+        }
+    }
+}

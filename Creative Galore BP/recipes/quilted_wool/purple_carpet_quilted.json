@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:purple_carpet_quilted"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "group": "carpet",
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "terra:purple_wool_quilted"
+      }
+    },
+	"unlock": [
+      {
+        "item": "terra:purple_wool_quilted"
+      }
+    ],
+    "result": {
+      "item": "terra:purple_carpet_quilted",
+      "count": 3
+    }
+  }
+}

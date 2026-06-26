@@ -1,12 +1,12 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:light_gray_terracotta_shingle",
             "menu_category": {
-                "group": "itemGroup.name.stainedClay",
+                "group": "minecraft:itemGroup.name.stainedClay",
                 "category": "construction"
             }
         },

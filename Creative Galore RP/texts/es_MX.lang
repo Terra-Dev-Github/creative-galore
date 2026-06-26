@@ -1,15 +1,32 @@
 ## This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 ## Do not distribute without permission.
 pack.name=Creatividad sin Fin - Recursos
-pack.description=Un pack a corta escala de construcción, decoración y creatividad. | © 2025, TERRA
+pack.description=Un pack a corta escala de construcción, decoración y creatividad. | © 2026, TERRA
+
+terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [BETA_01]
 
 ## MX - ES
+## Celeste > Azul claro
+## Desgastado > Erosionado
 ## Escarlata > Carmesí(es)
+## Pared > Muro
+
+## *Estas traducciones vienen de Java, algunas no son aplicadas aún*
+## Grabado > Cincelado
+## Rotos > Desgastados
 
 entity.terra:player_sit.name=Asiento
 item.spawn_egg.entity.terra:player_sit.name=Generador de asiento
 
 tile.terra:large_amethyst_lantern.name=Lámpara de amatista
+tile.terra:large_copper_lantern_exposed_waxed.name=Lámpara de cobre expuesto encerado
+tile.terra:large_copper_lantern_exposed.name=Lámpara de cobre expuesto
+tile.terra:large_copper_lantern_oxidized_waxed.name=Lámpara de cobre oxidado encerado
+tile.terra:large_copper_lantern_oxidized.name=Lámpara de cobre oxidado
+tile.terra:large_copper_lantern_waxed.name=Lámpara de cobre encerado
+tile.terra:large_copper_lantern_weathered_waxed.name=Lámpara de cobre desgastado encerado
+tile.terra:large_copper_lantern_weathered.name=Lámpara de cobre desgastado
+tile.terra:large_copper_lantern.name=Lámpara de cobre
 tile.terra:large_honeycomb_lantern.name=Lámpara de panal
 tile.terra:large_phantom_lantern.name=Lámpara de fantasma
 tile.terra:large_quartz_lantern.name=Lámpara de cuarzo
@@ -17,6 +34,14 @@ tile.terra:large_lantern.name=Lámpara
 tile.terra:large_soul_lantern.name=Lámpara de alma
 
 tile.terra:amethyst_torch_sconce.name=Aplique de antorcha de amatista
+tile.terra:copper_torch_sconce_exposed_waxed.name=Aplique de antorcha de cobre expuesto encerado
+tile.terra:copper_torch_sconce_exposed.name=Aplique de antorcha de cobre expuesto
+tile.terra:copper_torch_sconce_oxidized_waxed.name=Aplique de antorcha de cobre oxidado encerado
+tile.terra:copper_torch_sconce_oxidized.name=Aplique de antorcha de cobre oxidado
+tile.terra:copper_torch_sconce_waxed.name=Aplique de antorcha de cobre encerado
+tile.terra:copper_torch_sconce_weathered_waxed.name=Aplique de antorcha de cobre desgastado encerado
+tile.terra:copper_torch_sconce_weathered.name=Aplique de antorcha de cobre desgastado
+tile.terra:copper_torch_sconce.name=Aplique de antorcha de cobre
 tile.terra:honeycomb_torch_sconce.name=Aplique de amatista de panal
 tile.terra:phantom_torch_sconce.name=Aplique de antorcha de fantasma
 tile.terra:quartz_torch_sconce.name=Aplique de antorcha de cuarzo
@@ -30,6 +55,16 @@ tile.stonebrick.default.name=Ladrillos de piedra pulida
 tile.stonebrick.mossy.name=Ladrillos de piedra pulida musgosa
 tile.stonebrick.smooth.name=Ladrillos de piedra pulida
 tile.stone_slab.smoothStoneBrick.name=Losa de ladrillos de piedra pulida
+tile.sulfur_bricks.name=Ladrillos de azufre pulido
+tile.sulfur_brick_slab.name=Losa de ladrillos de azufre pulido
+tile.sulfur_brick_double_slab.name=Losa doble de ladrillos de azufre pulido
+tile.sulfur_brick_stairs.name=Escaleras de ladrillos de azufre pulido
+tile.sulfur_brick_wall.name=Pared de ladrillos de azufre pulido
+tile.cinnabar_bricks.name=Ladrillos de cinabrio pulido
+tile.cinnabar_brick_slab.name=Losa de ladrillos de cinabrio pulido
+tile.cinnabar_brick_double_slab.name=Losa doble de ladrillos de cinabrio pulido
+tile.cinnabar_brick_stairs.name=Escaleras de ladrillos de cinabrio pulido
+tile.cinnabar_brick_wall.name=Pared de ladrillos de cinabrio pulido
 
 tile.terra:aged_brick_slab.name=Losa de ladrillos viejos
 tile.terra:aged_bricks.name=Ladrillos viejos
@@ -89,6 +124,13 @@ tile.terra:schist_brick_slab.name=Losa de ladrillos de esquisto
 tile.terra:schist_bricks.name=Ladrillos de esquisto
 tile.terra:schist_slab.name=Losa de esquisto
 tile.terra:schist.name=Esquisto
+tile.terra:shoji_panel.name=Panel de shōji
+tile.terra:shoji_pillar.name=Pilar de shōji
+tile.terra:shoji.name=Shōji
+tile.terra:small_cinnabar_brick_slab.name=Losa de ladrillos de cinabro
+tile.terra:small_cinnabar_bricks.name=Ladrillos de cinabro
+tile.terra:small_sulfur_brick_slab.name=Losa de ladrillos de azufre
+tile.terra:small_sulfur_bricks.name=Ladrillos de azufre
 tile.terra:smooth_diorite_slab.name=Losa de diorita lisa
 tile.terra:smooth_diorite.name=Diorita lisa
 tile.terra:smooth_stone_bricks.name=Ladrillos de piedra lisa
@@ -97,6 +139,34 @@ tile.terra:tiled_bone_brick_slab.name=Losa de mosaico de ladrillos de hueso
 tile.terra:tiled_bone_bricks.name=Mosaico de ladrillos de hueso
 tile.terra:weathered_brick_slab.name=Losa de ladrillos degradados
 tile.terra:weathered_bricks.name=Ladrillos degradados
+
+tile.terra:cracked_andesite_bricks.name=Ladrillos de andesita rotos
+tile.terra:cracked_bone_bricks.name=Ladrillos de hueso rotos
+tile.terra:cracked_diorite_bricks.name=Ladrillos de diorita rotos
+tile.terra:cracked_dripstone_bricks.name=Ladrillos de espeleotema rotos
+tile.terra:cracked_end_bricks.name=Ladrillos de piedra del End rotos
+tile.terra:cracked_granite_bricks.name=Ladrillos de granito rotos
+tile.terra:cracked_limestone_bricks.name=Ladrillos de caliza rotos
+tile.terra:cracked_mixed_stone_bricks.name=Ladrillos de piedra mixta rotos
+tile.terra:cracked_polished_andesite_bricks.name=Ladrillos de andesita pulida rotos
+tile.terra:cracked_polished_bone_bricks.name=Ladrillos de hueso pulido rotos
+tile.terra:cracked_polished_cinnabar_bricks.name=Ladrillos de cinabrio pulido rotos
+tile.terra:cracked_polished_diorite_bricks.name=Ladrillos de diorita pulida rotos
+tile.terra:cracked_polished_dripstone_bricks.name=Ladrillos de espeleotema pulida rotos
+tile.terra:cracked_polished_granite_bricks.name=Ladrillos de granito pulido rotos
+tile.terra:cracked_polished_limestone_bricks.name=Ladrillos de caliza pulida rotos
+tile.terra:cracked_polished_schist_bricks.name=Ladrillos de esquisto pulido rotos
+tile.terra:cracked_polished_sulfur_bricks.name=Ladrillos de azufre pulido rotos
+tile.terra:cracked_quartz_bricks.name=Ladrillos de cuarzo rotos
+tile.terra:cracked_red_nether_bricks.name=Ladrillos del Inframundo rojos rotos
+tile.terra:cracked_red_sandstone_bricks.name=Ladrillos de arenisca roja rotos
+tile.terra:cracked_resin_bricks.name=Ladrillos de resina rotos
+tile.terra:cracked_sandstone_bricks.name=Ladrillos de arenisca rotos
+tile.terra:cracked_schist_bricks.name=Ladrillos de esquisto rotos
+tile.terra:cracked_small_cinnabar_bricks.name=Ladrillos de cinabrio rotos
+tile.terra:cracked_small_sulfur_bricks.name=Ladrillos de azufre rotos
+tile.terra:cracked_smooth_stone_bricks.name=Ladrillos de piedra lisa rotos
+tile.terra:cracked_tuff_bricks.name=Ladrillos de toba volcánica rotos
 
 tile.terra:mossy_andesite_brick_slab.name=Losa de ladrillos de andesita musgosa
 tile.terra:mossy_andesite_bricks.name=Ladrillos de andesita musgosa
@@ -124,6 +194,8 @@ tile.terra:mossy_polished_blackstone_brick_slab.name=Losa de ladrillos de piedra
 tile.terra:mossy_polished_blackstone_bricks.name=Ladrillos de piedra negra pulida musgosa
 tile.terra:mossy_polished_bone_brick_slab.name=Losa de ladrillos de hueso pulido musgoso
 tile.terra:mossy_polished_bone_bricks.name=Ladrillos de hueso pulido musgoso
+tile.terra:mossy_polished_cinnabar_brick_slab.name=Losa de ladrillos de cinabrio pulido musgoso
+tile.terra:mossy_polished_cinnabar_bricks.name=Ladrillos de cinabrio pulido musgoso
 tile.terra:mossy_polished_diorite_brick_slab.name=Losa de ladrillos de diorita pulida musgosa
 tile.terra:mossy_polished_diorite_bricks.name=Ladrillos de diorita pulida musgosa
 tile.terra:mossy_polished_dripstone_brick_slab.name=Losa de ladrillos de espeleotema pulida musgosa
@@ -134,6 +206,8 @@ tile.terra:mossy_polished_limestone_brick_slab.name=Losa de ladrillos de caliza 
 tile.terra:mossy_polished_limestone_bricks.name=Ladrillos de caliza pulida musgosa
 tile.terra:mossy_polished_schist_brick_slab.name=Losa de ladrillos de esquisto pulido musgoso
 tile.terra:mossy_polished_schist_bricks.name=Ladrillos de esquisto pulido musgoso
+tile.terra:mossy_polished_sulfur_brick_slab.name=Losa de ladrillos de azufre pulido musgoso
+tile.terra:mossy_polished_sulfur_bricks.name=Ladrillos de azufre pulido musgoso
 tile.terra:mossy_quartz_brick_slab.name=Losa de ladrillos de cuarzo musgoso
 tile.terra:mossy_quartz_bricks.name=Ladrillos de cuarzo musgoso
 tile.terra:mossy_red_nether_brick_slab.name=Losa de ladrillos del Inframundo rojos musgosos
@@ -146,6 +220,10 @@ tile.terra:mossy_sandstone_brick_slab.name=Losa de ladrillos de arenisca musgosa
 tile.terra:mossy_sandstone_bricks.name=Ladrillos de arenisca musgosa
 tile.terra:mossy_schist_brick_slab.name=Losa de ladrillos de esquisto musgoso
 tile.terra:mossy_schist_bricks.name=Ladrillos de esquisto musgoso
+tile.terra:mossy_small_cinnabar_brick_slab.name=Losa de ladrillos de cinabrio musgoso
+tile.terra:mossy_small_cinnabar_bricks.name=Ladrillos de cinabrio musgoso
+tile.terra:mossy_small_sulfur_brick_small.name=Losa de ladrillos de azufre musgoso
+tile.terra:mossy_small_sulfur_bricks.name=Ladrillos de azufre musgoso
 tile.terra:mossy_smooth_stonebrick_slab.name=Losa de ladrillos de piedra lisa musgosa
 tile.terra:mossy_smooth_stone_bricks.name=Ladrillos de piedra lisa musgosa
 tile.terra:mossy_tuff_brick_slab.name=Losa de ladrillos de toba volcánica musgosa
@@ -166,22 +244,26 @@ tile.terra:red_sandstone_brick_indent.name=Sangría de ladrillo de arenisca roja
 tile.terra:resin_brick_indent.name=Sangría de ladrillo de resina
 tile.terra:sandstone_brick_indent.name=Sangría de ladrillo de arenisca
 tile.terra:schist_brick_indent.name=Sangría de ladrillo de esquisto
+tile.terra:small_cinnabar_brick_indent.name=Sangría de ladrillo de cinabrio
+tile.terra:small_sulfur_brick_indent.name=Sangría de ladrillo de azufre
 
-tile.terra:andesite_brick_wall.name=Muro de ladrillos de andesita
-tile.terra:bone_brick_wall.name=Muro de ladrillos de hueso
-tile.terra:diorite_brick_wall.name=Muro de ladrillos de diorita
-tile.terra:dripstone_brick_wall.name=Muro de ladrillos de espeleotema
-tile.terra:granite_brick_wall.name=Muro de ladrillos de granito
-tile.terra:limestone_brick_wall.name=Muro de ladrillos de resina
-tile.terra:mixed_stonebrick_wall.name=Muro de ladrillos de piedra mixta
-tile.terra:polished_andesite_brick_wall.name=Muro de ladrillos de andesita pulida
-tile.terra:polished_bone_brick_wall.name=Muro de ladrillos de hueso pulido
-tile.terra:polished_diorite_brick_wall.name=Muro de ladrillos de diorita pulida
-tile.terra:polished_dripstone_brick_wall.name=Muro de ladrillos de espeleotema pulida
-tile.terra:polished_granite_brick_wall.name=Muro de ladrillos de granito pulido
-tile.terra:polished_limestone_brick_wall.name=Muro de ladrillos de caliza pulida
-tile.terra:polished_schist_brick_wall.name=Muro de ladrillos de esquisto pulido
-tile.terra:schist_brick_wall.name=Muro de ladrillos de esquisto
+tile.terra:andesite_brick_wall.name=Pared de ladrillos de andesita
+tile.terra:bone_brick_wall.name=Pared de ladrillos de hueso
+tile.terra:diorite_brick_wall.name=Pared de ladrillos de diorita
+tile.terra:dripstone_brick_wall.name=Pared de ladrillos de espeleotema
+tile.terra:granite_brick_wall.name=Pared de ladrillos de granito
+tile.terra:limestone_brick_wall.name=Pared de ladrillos de resina
+tile.terra:mixed_stonebrick_wall.name=Pared de ladrillos de piedra mixta
+tile.terra:polished_andesite_brick_wall.name=Pared de ladrillos de andesita pulida
+tile.terra:polished_bone_brick_wall.name=Pared de ladrillos de hueso pulido
+tile.terra:polished_diorite_brick_wall.name=Pared de ladrillos de diorita pulida
+tile.terra:polished_dripstone_brick_wall.name=Pared de ladrillos de espeleotema pulida
+tile.terra:polished_granite_brick_wall.name=Pared de ladrillos de granito pulido
+tile.terra:polished_limestone_brick_wall.name=Pared de ladrillos de caliza pulida
+tile.terra:polished_schist_brick_wall.name=Pared de ladrillos de esquisto pulido
+tile.terra:schist_brick_wall.name=Pared de ladrillos de esquisto
+tile.terra:small_cinnabar_brick_wall.name=Pared de ladrillos de cinabrio
+tile.terra:small_sulfur_brick_wall.name=Pared de ladrillos de azufre
 
 tile.terra:acacia_planks_crate.name=Caja de tablones de acacia
 tile.terra:bamboo_planks_crate.name=Caja de tablones de bambú
@@ -364,6 +446,23 @@ tile.terra:small_pale_oak_shutter.name=Persianas chicas de roble pálido
 tile.terra:small_spruce_shutter.name=Persianas chicas de abeto
 tile.terra:small_warped_shutter.name=Persianas chicas deformadas
 
+tile.terra:black_picture_frame.name=Marco para foto negra
+tile.terra:blue_picture_frame.name=Marco para foto azul
+tile.terra:brown_picture_frame.name=Marco para foto marrón
+tile.terra:cyan_picture_frame.name=Marco para foto cian
+tile.terra:gray_picture_frame.name=Marco para foto gris
+tile.terra:green_picture_frame.name=Marco para foto verde
+tile.terra:light_blue_picture_frame.name=Marco para foto azul claro
+tile.terra:light_gray_picture_frame.name=Marco para foto gris claro
+tile.terra:lime_picture_frame.name=Marco para foto verde lima
+tile.terra:magenta_picture_frame.name=Marco para foto magenta
+tile.terra:orange_picture_frame.name=Marco para foto naranja
+tile.terra:pink_picture_frame.name=Marco para foto rosa
+tile.terra:purple_picture_frame.name=Marco para foto morada
+tile.terra:red_picture_frame.name=Marco para foto roja
+tile.terra:white_picture_frame.name=Marco para foto blanca
+tile.terra:yellow_picture_frame.name=Marco para foto amarilla
+
 tile.terra:black_curtain.name=Cortina negra
 tile.terra:blue_curtain.name=Cortina azul
 tile.terra:brown_curtain.name=Cortina marrón
@@ -380,6 +479,39 @@ tile.terra:purple_curtain.name=Cortina morada
 tile.terra:red_curtain.name=Cortina roja
 tile.terra:white_curtain.name=Cortina blanca
 tile.terra:yellow_curtain.name=Cortina amarilla
+
+tile.terra:black_wool_quilted.name=Lana acolchada negra
+tile.terra:black_carpet_quilted.name=Alfombra acolchada negra
+tile.terra:blue_wool_quilted.name=Lana acolchada azul
+tile.terra:blue_carpet_quilted.name=Alfombra acolchada azul
+tile.terra:brown_wool_quilted.name=Lana acolchada marrón
+tile.terra:brown_carpet_quilted.name=Alfombra acolchada marrón
+tile.terra:cyan_wool_quilted.name=Lana acolchada cian
+tile.terra:cyan_carpet_quilted.name=Alfombra acolchada cian
+tile.terra:gray_wool_quilted.name=Lana acolchada gris
+tile.terra:gray_carpet_quilted.name=Alfombra acolchada gris
+tile.terra:green_wool_quilted.name=Lana acolchada verde
+tile.terra:green_carpet_quilted.name=Alfombra acolchada verde
+tile.terra:light_blue_wool_quilted.name=Lana acolchada celeste
+tile.terra:light_blue_carpet_quilted.name=Alfombra acolchada celeste
+tile.terra:light_gray_wool_quilted.name=Lana acolchada gris claro
+tile.terra:light_gray_carpet_quilted.name=Alfombra acolchada gris claro
+tile.terra:lime_wool_quilted.name=Lana acolchada verde lima
+tile.terra:lime_carpet_quilted.name=Alfombra acolchada verde lima
+tile.terra:magenta_wool_quilted.name=Lana acolchada magenta
+tile.terra:magenta_carpet_quilted.name=Alfombra acolchada magenta
+tile.terra:orange_wool_quilted.name=Lana acolchada naranja
+tile.terra:orange_carpet_quilted.name=Alfombra acolchada naranja
+tile.terra:pink_wool_quilted.name=Lana acolchada rosa
+tile.terra:pink_carpet_quilted.name=Alfombra acolchada rosa
+tile.terra:purple_wool_quilted.name=Lana acolchada morado
+tile.terra:purple_carpet_quilted.name=Alfombra acolchada morado
+tile.terra:red_wool_quilted.name=Lana acolchada roja
+tile.terra:red_carpet_quilted.name=Alfombra acolchada roja
+tile.terra:white_wool_quilted.name=Lana acolchada blanca
+tile.terra:white_carpet_quilted.name=Alfombra acolchada blanca
+tile.terra:yellow_wool_quilted.name=Lana acolchada amarilla
+tile.terra:yellow_carpet_quilted.name=Alfombra acolchada amarilla
 
 tile.terra:black_stucco.name=Estuco negro
 tile.terra:black_stucco_slab.name=Losa de estuco negro

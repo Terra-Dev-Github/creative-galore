@@ -1,0 +1,291 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:candle_sconce",
+            "menu_category": {
+                "category": "none" // placed with an item
+            },
+            "traits": {
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                        "minecraft:block_face"
+                    ]
+                }
+            },
+            "states": {
+                "terra:toggled": [ // does it have the light turned on??
+                    false, // nah
+                    true // yea
+                ],
+                "terra:stackable": [
+                    0, // 1 candle
+                    1, // 2 candles
+                    2, // 3 candles
+                    3 // 4 candles
+                ]
+            }
+        },
+        "permutations": [
+            // lights
+            {
+                "condition": "!q.block_state('terra:toggled')",
+                "components": {
+                    "minecraft:light_emission": 0,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "candle_sconce_base",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        },
+                        "candle": {
+                            "texture": "candle",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": true,
+                            "face_dimming": true
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:toggled')",
+                "components": {
+                    "minecraft:light_emission": 15,
+                    "minecraft:light_dampening": 0,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "candle_sconce_base",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        },
+                        "candle": {
+                            "texture": "candle_lit",
+                            "render_method": "alpha_test",
+                            "ambient_occlusion": false,
+                            "face_dimming": false
+                        }
+                    }
+                }
+            },
+            // placement
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up'",
+                "components": {
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            12,
+                            12
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            11,
+                            12
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'down'",
+                "components": {
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            12,
+                            12
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -6,
+                            0,
+                            -6
+                        ],
+                        "size": [
+                            12,
+                            11,
+                            12
+                        ]
+                    }
+                }
+            },
+            // side placement rotation
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            // stackable count
+            {
+                "condition": "q.block_state('terra:stackable') == 0",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/candle_sconce_1.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:stackable') == 1",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/candle_sconce_2.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:stackable') == 2",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/candle_sconce_3.json"
+                }
+            },
+            {
+                "condition": "q.block_state('terra:stackable') == 3",
+                "components": {
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/candle_sconce_4.json"
+                }
+            }
+        ],
+        "components": {
+            "minecraft:geometry": {
+                "identifier": "geometry.candle_sconce",
+                "bone_visibility": { // enables and disables bones according to the block states
+                    "sconce1": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 0",
+                    "sconce1_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 0",
+                    "sconce1_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 0",
+                    "sconce2": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 1",
+                    "sconce2_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 1",
+                    "sconce2_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 1",
+                    "sconce3": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 2",
+                    "sconce3_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 2",
+                    "sconce3_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 2",
+                    "sconce4": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 3",
+                    // you can only place up to 3 candles on a single wall sconce
+                    "sconce4_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 3"
+                }
+            },
+            // hardness: 0.1
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.15
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.1
+            },
+            // according to map item data on the mc wiki
+            "minecraft:map_color": "#D87F33",
+            "minecraft:light_emission": 0,
+            "minecraft:light_dampening": 0,
+            "minecraft:placement_filter": {
+                "conditions": [
+                    {
+                        "allowed_faces": [
+                            "up",
+                            "down",
+                            "side"
+                        ]
+                    }
+                ]
+            },
+            // custom component
+            "terra:candle_sconce_interact_events": {},
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "candle_sconce_base",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                },
+                "candle": {
+                    "texture": "candle",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                }
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    15,
+                    16
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -8
+                ],
+                "size": [
+                    16,
+                    15,
+                    16
+                ]
+            }
+        }
+    }
+}

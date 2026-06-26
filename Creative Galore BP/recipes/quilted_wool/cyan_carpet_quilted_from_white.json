@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:cyan_carpet_quilted_from_white"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "group": "carpet",
+    "pattern": [
+      "###",
+      "#X#",
+      "###"
+    ],
+    "key": {
+      "#": {
+        "item": "terra:white_carpet_quilted"
+      },
+      "X": {
+        "item": "minecraft:cyan_dye"
+      }
+    },
+	"unlock": [
+      {
+        "item": "terra:white_carpet_quilted"
+	  },
+	  {
+		"item": "minecraft:cyan_dye"
+      }
+    ],
+    "result": {
+      "item": "terra:cyan_carpet_quilted",
+      "count": 8
+    }
+  }
+}

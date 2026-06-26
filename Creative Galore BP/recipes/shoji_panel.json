@@ -1,0 +1,29 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:shoji_panel"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "###",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:shoji"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:shoji"
+            }
+        ],
+        "result": {
+            "item": "terra:shoji_panel",
+            "count": 6
+        }
+    }
+}

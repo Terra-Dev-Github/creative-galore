@@ -7,10 +7,111 @@
                 "textures/blocks/iron_railing"
             ]
         },
-        // Lanterns
+        "shoji_panel": {
+            "textures": [ // extracted from blocks folder
+                "textures/blocks/shoji"
+            ]
+        },
+        // Candle Sconces
+        "black_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/black_candle_sconce"
+            ]
+        },
+        "blue_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/blue_candle_sconce"
+            ]
+        },
+        "brown_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/brown_candle_sconce"
+            ]
+        },
+        "candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/candle_sconce"
+            ]
+        },
+        "cyan_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/cyan_candle_sconce"
+            ]
+        },
+        "gray_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/gray_candle_sconce"
+            ]
+        },
+        "green_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/green_candle_sconce"
+            ]
+        },
+        "light_blue_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/light_blue_candle_sconce"
+            ]
+        },
+        "light_gray_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/light_gray_candle_sconce"
+            ]
+        },
+        "lime_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/lime_candle_sconce"
+            ]
+        },
+        "magenta_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/magenta_candle_sconce"
+            ]
+        },
+        "orange_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/orange_candle_sconce"
+            ]
+        },
+        "pink_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/pink_candle_sconce"
+            ]
+        },
+        "purple_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/purple_candle_sconce"
+            ]
+        },
+        "red_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/red_candle_sconce"
+            ]
+        },
+        "white_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/white_candle_sconce"
+            ]
+        },
+        "yellow_candle_sconce": {
+            "textures": [
+                "textures/items/candle_sconces/yellow_candle_sconce"
+            ]
+        },
+        // Large Lanterns
         "large_amethyst_lantern_item": {
             "textures": [
                 "textures/items/lanterns/large_amethyst_lantern_item"
+            ]
+        },
+        "large_copper_lantern_item": {
+            "textures": [
+                "textures/items/lanterns/large_copper_lantern_item"
+            ]
+        },
+        "large_exposed_copper_lantern_item": {
+            "textures": [
+                "textures/items/lanterns/large_exposed_copper_lantern_item"
             ]
         },
         "large_honeycomb_lantern_item": {
@@ -21,6 +122,11 @@
         "large_lantern_item": {
             "textures": [
                 "textures/items/lanterns/large_lantern_item"
+            ]
+        },
+        "large_oxidized_copper_lantern_item": {
+            "textures": [
+                "textures/items/lanterns/large_oxidized_copper_lantern_item"
             ]
         },
         "large_phantom_lantern_item": {
@@ -38,15 +144,116 @@
                 "textures/items/lanterns/large_soul_lantern_item"
             ]
         },
-        // Torches
+        "large_weathered_copper_lantern_item": {
+            "textures": [
+                "textures/items/lanterns/large_weathered_copper_lantern_item"
+            ]
+        },
+        // Picture Frames (same instances as 'terrain_texture.json')
+        "frame_colored_black": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_black"
+            ]
+        },
+        "frame_colored_blue": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_blue"
+            ]
+        },
+        "frame_colored_brown": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_brown"
+            ]
+        },
+        "frame_colored_cyan": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_cyan"
+            ]
+        },
+        "frame_colored_gray": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_gray"
+            ]
+        },
+        "frame_colored_green": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_green"
+            ]
+        },
+        "frame_colored_light_blue": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_light_blue"
+            ]
+        },
+        "frame_colored_light_gray": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_light_gray"
+            ]
+        },
+        "frame_colored_lime": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_lime"
+            ]
+        },
+        "frame_colored_magenta": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_magenta"
+            ]
+        },
+        "frame_colored_orange": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_orange"
+            ]
+        },
+        "frame_colored_pink": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_pink"
+            ]
+        },
+        "frame_colored_purple": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_purple"
+            ]
+        },
+        "frame_colored_red": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_red"
+            ]
+        },
+        "frame_colored_white": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_white"
+            ]
+        },
+        "frame_colored_yellow": {
+            "textures": [
+                "textures/blocks/picture_frames/frame_colored_yellow"
+            ]
+        },
+        // Torch Sconces
         "amethyst_torch_sconce_item": {
             "textures": [
                 "textures/items/torches/amethyst_torch_sconce_item"
             ]
         },
+        "copper_torch_sconce_item": {
+            "textures": [
+                "textures/items/torches/copper_torch_sconce_item"
+            ]
+        },
+        "exposed_copper_torch_sconce_item": {
+            "textures": [
+                "textures/items/torches/exposed_copper_torch_sconce_item"
+            ]
+        },
         "honeycomb_torch_sconce_item": {
             "textures": [
                 "textures/items/torches/honeycomb_torch_sconce_item"
+            ]
+        },
+        "oxidized_copper_torch_sconce_item": {
+            "textures": [
+                "textures/items/torches/oxidized_copper_torch_sconce_item"
             ]
         },
         "phantom_torch_sconce_item": {
@@ -67,6 +274,11 @@
         "torch_sconce_item": {
             "textures": [
                 "textures/items/torches/torch_sconce_item"
+            ]
+        },
+        "weathered_copper_torch_sconce_item": {
+            "textures": [
+                "textures/items/torches/weathered_copper_torch_sconce_item"
             ]
         }
     }

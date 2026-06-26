@@ -1,0 +1,13 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "terra:furnace_cracked_end_bricks"
+        },
+        "tags": [
+            "furnace"
+        ],
+        "input": "minecraft:end_bricks",
+        "output": "terra:cracked_end_bricks"
+    }
+}

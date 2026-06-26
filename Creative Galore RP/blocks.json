@@ -1,4 +1,4 @@
-// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+	// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
 	"format_version": [
@@ -42,6 +42,105 @@
 		},
 		"sound": "stone"
 	},
+
+"terra:cracked_andesite_bricks": {
+		"textures": "stone_andesite_cracked_smooth_bricks_small",
+		"sound": "stone"
+	},
+	"terra:cracked_bone_bricks": {
+		"textures": "cracked_bone_bricks",
+		"sound": "bone_block"
+	},
+    "terra:cracked_small_cinnabar_bricks": {
+		"textures": "cracked_cinnabar_bricks_small",
+		"sound": "cinnabar"
+	},
+	"terra:cracked_diorite_bricks": {
+		"textures": "stone_diorite_cracked_smooth_bricks_small",
+		"sound": "stone"
+	},
+	"terra:cracked_dripstone_bricks": {
+		"textures": "cracked_dripstone_bricks",
+		"sound": "dripstone_block"
+	},
+	"terra:cracked_end_bricks": {
+		"textures": "cracked_end_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_granite_bricks": {
+		"textures": "stone_granite_cracked_smooth_bricks_small",
+		"sound": "stone"
+	},
+	"terra:cracked_mixed_stone_bricks": {
+		"textures": "cracked_stonebrick_mixed",
+		"sound": "stone"
+	},
+	"terra:cracked_polished_andesite_bricks": {
+		"textures": "stone_andesite_cracked_smooth_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_polished_bone_bricks": {
+		"textures": "cracked_polished_bone_bricks",
+		"sound": "bone_block"
+	},
+    "terra:cracked_polished_cinnabar_bricks": {
+		"textures": "cracked_polished_cinnabar_bricks",
+		"sound": "cinnabar"
+	},
+	"terra:cracked_polished_diorite_bricks": {
+		"textures": "stone_diorite_cracked_smooth_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_polished_dripstone_bricks": {
+		"textures": "cracked_polished_dripstone_bricks",
+		"sound": "dripstone_block"
+	},
+	"terra:cracked_polished_granite_bricks": {
+		"textures": "stone_granite_cracked_smooth_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_polished_limestone_bricks": {
+		"textures": "cracked_polished_limestone_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_polished_schist_bricks": {
+		"textures": "cracked_polished_schist_bricks",
+		"sound": "stone"
+	},
+    "terra:cracked_polished_sulfur_bricks": {
+		"textures": "cracked_polished_sulfur_bricks",
+		"sound": "sulfur"
+	},
+	"terra:cracked_red_nether_bricks": {
+		"textures": "cracked_red_nether_bricks",
+		"sound": "nether_brick"
+	},
+	"terra:cracked_red_sandstone_bricks": {
+		"brightness_gamma": 0.70,
+		"textures": "cracked_red_sandstone_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_resin_bricks": {
+		"textures": "cracked_resin_bricks",
+		"sound": "resin_brick"
+	},
+	"terra:cracked_sandstone_bricks": {
+		"brightness_gamma": 0.70,
+		"textures": "cracked_sandstone_bricks",
+		"sound": "stone"
+	},
+	"terra:cracked_smooth_stone_bricks": {
+		"textures": "cracked_smooth_stonebrick",
+		"sound": "stone"
+	},
+    "terra:cracked_small_sulfur_bricks": {
+		"textures": "cracked_sulfur_bricks_small",
+		"sound": "sulfur"
+	},
+	"terra:cracked_tuff_bricks": {
+		"textures": "cracked_tuff_bricks",
+		"sound": "tuff_bricks"
+	},
 	"terra:cut_polished_diorite_slab": {
 		"textures": "cut_polished_diorite",
 		"sound": "stone"
@@ -78,6 +177,10 @@
 		"textures": "stone_granite_smooth_bricks_small",
 		"sound": "stone"
 	},
+	"terra:iron_railing": {
+		// skipping textures so it doesn't glitch out
+		"sound": "metal"
+	},
 	"terra:limestone_slab": {
 		"textures": "limestone",
 		"sound": "stone"
@@ -109,6 +212,22 @@
 	"terra:mossy_bone_bricks": {
 		"textures": "mossy_bone_bricks",
 		"sound": "bone_block"
+	},
+    "terra:mossy_small_cinnabar_brick_slab": {
+		"textures": "mossy_cinnabar_bricks_small",
+		"sound": "cinnabar"
+	},
+    "terra:mossy_small_cinnabar_bricks": {
+		"textures": "mossy_cinnabar_bricks_small",
+		"sound": "cinnabar"
+	},
+    "terra:mossy_small_sulfur_brick_slab": {
+		"textures": "mossy_sulfur_bricks_small",
+		"sound": "sulfur"
+	},
+    "terra:mossy_small_sulfur_bricks": {
+		"textures": "mossy_sulfur_bricks_small",
+		"sound": "sulfur"
 	},
 	"terra:mossy_brick_slab": {
 		"textures": "mossy_bricks",
@@ -190,6 +309,14 @@
 		"textures": "mossy_polished_bone_bricks",
 		"sound": "bone_block"
 	},
+    "terra:mossy_polished_cinnabar_brick_slab": {
+		"textures": "mossy_polished_cinnabar_bricks",
+		"sound": "cinnabar"
+	},
+    "terra:mossy_polished_cinnabar_bricks": {
+		"textures": "mossy_polished_cinnabar_bricks",
+		"sound": "cinnabar"
+	},
 	"terra:mossy_polished_diorite_brick_slab": {
 		"textures": "stone_diorite_mossy_smooth_bricks",
 		"sound": "stone"
@@ -229,6 +356,14 @@
 	"terra:mossy_polished_schist_bricks": {
 		"textures": "mossy_polished_schist_bricks",
 		"sound": "stone"
+	},
+    "terra:mossy_polished_sulfur_brick_slab": {
+		"textures": "mossy_polished_sulfur_bricks",
+		"sound": "sulfur"
+	},
+    "terra:mossy_polished_sulfur_bricks": {
+		"textures": "mossy_polished_sulfur_bricks",
+		"sound": "sulfur"
 	},
 	"terra:mossy_red_nether_brick_slab": {
 		"textures": "mossy_red_nether_bricks",
@@ -421,6 +556,34 @@
 	"terra:schist": {
 		"textures": "schist",
 		"sound": "stone"
+	},
+	"terra:shoji": {
+		"textures": "shoji",
+		"sound": "bamboo"
+	},
+	"terra:shoji_panel": {
+		// skipping textures so it doesn't glitch out
+		"sound": "bamboo"
+	},
+	"terra:shoji_pillar": {
+		// skipping textures so it doesn't glitch out
+		"sound": "bamboo"
+	},
+    "terra:small_cinnabar_brick_slab": {
+		"textures": "cinnabar_bricks_small",
+		"sound": "cinnabar"
+	},
+    "terra:small_cinnabar_bricks": {
+		"textures": "cinnabar_bricks_small",
+		"sound": "cinnabar"
+	},
+    "terra:small_sulfur_brick_slab": {
+		"textures": "sulfur_bricks_small",
+		"sound": "sulfur"
+	},
+    "terra:small_sulfur_bricks": {
+		"textures": "sulfur_bricks_small",
+		"sound": "sulfur"
 	},
 	"terra:smooth_diorite_slab": {
 		"textures": "smooth_diorite",
@@ -1138,6 +1301,38 @@
 		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
+	"terra:large_copper_lantern_exposed_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern_exposed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern_oxidized_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern_oxidized": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern_weathered_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern_weathered": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
+	"terra:large_copper_lantern": {
+		// skipping textures so it doesn't glitch out
+		"sound": "lantern"
+	},
 	"terra:large_honeycomb_lantern": {
 		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
@@ -1157,6 +1352,196 @@
 	"terra:large_lantern": {
 		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
+	},
+	// Picture Frames
+	"terra:black_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:blue_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:brown_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:cyan_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:gray_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:green_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:light_blue_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:light_gray_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:lime_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:magenta_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:orange_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:pink_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:purple_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:red_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	"terra:white_picture_frame": {
+		// skipping textures so it doesn't glitch out
+		"sound": "cloth"
+	},
+	// Quilted Wool
+	"terra:black_carpet_quilted": {
+		"textures": "wool_quilted_black",
+		"sound": "cloth"
+	},
+	"terra:black_wool_quilted": {
+		"textures": "wool_quilted_black",
+		"sound": "cloth"
+	},
+	"terra:blue_carpet_quilted": {
+		"textures": "wool_quilted_blue",
+		"sound": "cloth"
+	},
+	"terra:blue_wool_quilted": {
+		"textures": "wool_quilted_blue",
+		"sound": "cloth"
+	},
+	"terra:brown_carpet_quilted": {
+		"textures": "wool_quilted_brown",
+		"sound": "cloth"
+	},
+	"terra:brown_wool_quilted": {
+		"textures": "wool_quilted_brown",
+		"sound": "cloth"
+	},
+	"terra:cyan_carpet_quilted": {
+		"textures": "wool_quilted_cyan",
+		"sound": "cloth"
+	},
+	"terra:cyan_wool_quilted": {
+		"textures": "wool_quilted_cyan",
+		"sound": "cloth"
+	},
+	"terra:gray_carpet_quilted": {
+		"textures": "wool_quilted_gray",
+		"sound": "cloth"
+	},
+	"terra:gray_wool_quilted": {
+		"textures": "wool_quilted_gray",
+		"sound": "cloth"
+	},
+	"terra:green_carpet_quilted": {
+		"textures": "wool_quilted_green",
+		"sound": "cloth"
+	},
+	"terra:green_wool_quilted": {
+		"textures": "wool_quilted_green",
+		"sound": "cloth"
+	},
+	"terra:light_blue_carpet_quilted": {
+		"textures": "wool_quilted_light_blue",
+		"sound": "cloth"
+	},
+	"terra:light_blue_wool_quilted": {
+		"textures": "wool_quilted_light_blue",
+		"sound": "cloth"
+	},
+	"terra:light_gray_carpet_quilted": {
+		"textures": "wool_quilted_light_gray",
+		"sound": "cloth"
+	},
+	"terra:light_gray_wool_quilted": {
+		"textures": "wool_quilted_light_gray",
+		"sound": "cloth"
+	},
+	"terra:lime_carpet_quilted": {
+		"textures": "wool_quilted_lime",
+		"sound": "cloth"
+	},
+	"terra:lime_wool_quilted": {
+		"textures": "wool_quilted_lime",
+		"sound": "cloth"
+	},
+	"terra:magenta_carpet_quilted": {
+		"textures": "wool_quilted_magenta",
+		"sound": "cloth"
+	},
+	"terra:magenta_wool_quilted": {
+		"textures": "wool_quilted_magenta",
+		"sound": "cloth"
+	},
+	"terra:orange_carpet_quilted": {
+		"textures": "wool_quilted_orange",
+		"sound": "cloth"
+	},
+	"terra:orange_wool_quilted": {
+		"textures": "wool_quilted_orange",
+		"sound": "cloth"
+	},
+	"terra:pink_carpet_quilted": {
+		"textures": "wool_quilted_pink",
+		"sound": "cloth"
+	},
+	"terra:pink_wool_quilted": {
+		"textures": "wool_quilted_pink",
+		"sound": "cloth"
+	},
+	"terra:purple_carpet_quilted": {
+		"textures": "wool_quilted_purple",
+		"sound": "cloth"
+	},
+	"terra:purple_wool_quilted": {
+		"textures": "wool_quilted_purple",
+		"sound": "cloth"
+	},
+	"terra:red_carpet_quilted": {
+		"textures": "wool_quilted_red",
+		"sound": "cloth"
+	},
+	"terra:red_wool_quilted": {
+		"textures": "wool_quilted_red",
+		"sound": "cloth"
+	},
+	"terra:white_carpet_quilted": {
+		"textures": "wool_quilted_white",
+		"sound": "cloth"
+	},
+	"terra:white_wool_quilted": {
+		"textures": "wool_quilted_white",
+		"sound": "cloth"
+	},
+	"terra:yellow_carpet_quilted": {
+		"textures": "wool_quilted_yellow",
+		"sound": "cloth"
+	},
+	"terra:yellow_wool_quilted": {
+		"textures": "wool_quilted_yellow",
+		"sound": "cloth"
 	},
 	// Shutters
 	"terra:acacia_shutter": {
@@ -1752,6 +2137,38 @@
 		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
+	"terra:copper_torch_sconce_exposed_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce_exposed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce_oxidized_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce_oxidized": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce_weathered_waxed": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce_weathered": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
+	"terra:copper_torch_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "wood"
+	},
 	"terra:honeycomb_torch_sconce": {
 		// skipping textures so it doesn't glitch out
 		"sound": "wood"
@@ -1828,5 +2245,13 @@
 	"terra:schist_brick_wall": {
 		"textures": "schist_bricks",
 		"sound": "stone"
+	},
+    "terra:small_cinnabar_brick_wall": {
+		"textures": "cinnabar_bricks_small",
+		"sound": "cinnabar"
+	},
+    "terra:small_sulfur_brick_wall": {
+		"textures": "sulfur_bricks_small",
+		"sound": "sulfur"
 	}
 }

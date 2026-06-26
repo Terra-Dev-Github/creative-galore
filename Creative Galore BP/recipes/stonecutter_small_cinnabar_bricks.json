@@ -1,0 +1,26 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:stonecutter_small_cinnabar_bricks"
+        },
+        "tags": [
+            "stonecutter"
+        ],
+        "priority": 1,
+        "ingredients": [
+            {
+                "item": "minecraft:cinnabar"
+            }
+        ],
+        "unlock": [
+            {
+                "item": "minecraft:cinnabar"
+            }
+        ],
+        "result": {
+            "item": "terra:small_cinnabar_bricks",
+            "count": 1
+        }
+    }
+}

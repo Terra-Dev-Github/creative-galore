@@ -1,0 +1,13 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "terra:furnace_cracked_andesite_bricks"
+        },
+        "tags": [
+            "furnace"
+        ],
+        "input": "terra:andesite_bricks",
+        "output": "terra:cracked_andesite_bricks"
+    }
+}

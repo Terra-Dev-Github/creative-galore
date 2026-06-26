@@ -1,6 +1,6 @@
 {
     "format_version": "1.20.30",
-    "terra:recipe_shaped": {
+    "minecraft:recipe_shaped": {
         "description": {
             "identifier": "terra:granite_brick_wall"
         },

@@ -1,0 +1,13 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "terra:furnace_cracked_quartz_bricks"
+        },
+        "tags": [
+            "furnace"
+        ],
+        "input": "minecraft:quartz_bricks",
+        "output": "terra:cracked_quartz_bricks"
+    }
+}

@@ -2,10 +2,10 @@
 // Do not distribute without permission.
 
 // Import necessary modules from Minecraft server API
-import { world, ItemStack } from '@minecraft/server';
+import { world, system, ItemStack } from '@minecraft/server';
 
-// Subscribe to the 'worldInitialize' event to register custom components
-world.beforeEvents.worldInitialize.subscribe(eventData => {
+// Subscribe to the 'startup' event to register custom components
+system.beforeEvents.startup.subscribe(eventData => {
     // Register a custom component named terra:on_slab_interact for slab interaction 
     eventData.blockComponentRegistry.registerCustomComponent('terra:on_slab_interact', {
         // Define the behavior when a player interacts with the slab

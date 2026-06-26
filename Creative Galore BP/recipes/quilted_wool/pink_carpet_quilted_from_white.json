@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:pink_carpet_quilted_from_white"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "group": "carpet",
+    "pattern": [
+      "###",
+      "#X#",
+      "###"
+    ],
+    "key": {
+      "#": {
+        "item": "terra:white_carpet_quilted"
+      },
+      "X": {
+        "item": "minecraft:pink_dye"
+      }
+    },
+	"unlock": [
+      {
+        "item": "terra:white_carpet_quilted"
+	  },
+	  {
+		"item": "minecraft:pink_dye"
+      }
+    ],
+    "result": {
+      "item": "terra:pink_carpet_quilted",
+      "count": 8
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:light_blue_carpet_quilted"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "group": "carpet",
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "terra:light_blue_wool_quilted"
+      }
+    },
+	"unlock": [
+      {
+        "item": "terra:light_blue_wool_quilted"
+      }
+    ],
+    "result": {
+      "item": "terra:light_blue_carpet_quilted",
+      "count": 3
+    }
+  }
+}

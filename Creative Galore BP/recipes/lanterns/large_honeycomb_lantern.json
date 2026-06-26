@@ -23,6 +23,9 @@
         "unlock": [
             {
                 "item": "minecraft:iron_ingot"
+            },
+            {
+                "item": "terra:honeycomb_torch_sconce_item"
             }
         ],
         "result": {

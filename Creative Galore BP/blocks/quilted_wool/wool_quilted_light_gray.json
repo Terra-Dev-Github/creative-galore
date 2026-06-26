@@ -1,0 +1,38 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:light_gray_wool_quilted",
+            "menu_category": {
+                "group": "minecraft:itemGroup.name.wool",
+                "category": "construction"
+            }
+        },
+        "components": {
+            "tag:wool": {},
+            "tag:terra:quilted_wool": {}, // needed for some recipes
+            "minecraft:geometry": "minecraft:geometry.full_block",
+            // hardness: 0.8
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 1.2
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.8
+            },
+            "minecraft:flammable": {
+                "catch_chance_modifier": 30,
+                "destroy_chance_modifier": 60
+            },
+            // according to map item data on the mc wiki
+            "minecraft:map_color": "#999999",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "wool_quilted_light_gray",
+                    "render_method": "opaque"
+                }
+            }
+        }
+    }
+}

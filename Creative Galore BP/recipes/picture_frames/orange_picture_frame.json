@@ -1,0 +1,33 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:orange_picture_frame"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SSS",
+            "SWS",
+            "SSS"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:stick"
+            },
+            "W": {
+                "item": "minecraft:wool:1"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:orange_wool"
+            }
+        ],
+        "result": {
+            "item": "terra:orange_picture_frame",
+            "count": 1
+        }
+    }
+}

@@ -1,70 +1,70 @@
 {
-	"format_version": 2,
-	"metadata": {
-		"authors": [
-			"TERRA Team :: README.txt"
-		],
-		"license": "SEE LICENSE IN LICENSE.txt",
-		"url": "https:discord.gg/2pVaeESEDF",
-		"generated_with": {
-			"bridge": [
-				"2.7.42"
-			],
-			"dash": [
-				"0.11.7"
-			]
-		}
-	},
-	"header": {
-		"name": "pack.name",
-		"description": "pack.description",
-		"min_engine_version": [
-			1,
-			21,
-			50
-		],
-		"uuid": "49ad40ca-6257-41c6-a4d5-621cc1251506",
-		"version": [
-			1,
-			1,
-			0
-		]
-	},
-	"modules": [
-		{
-			"type": "data",
-			"uuid": "fa4f8ab0-5662-4038-93f0-7f04625aaa50",
-			"version": [
-				1,
-				0,
-				0
-			]
-		},
-		{
-			"type": "script",
-			"uuid": "3218fb86-ed28-4e6d-b992-b02f418ad522",
-			"version": [
-				1,
-				0,
-				0
-			],
-			"description": "ScriptAPI",
-			"language": "javascript",
-			"entry": "main.js"
-		}
-	],
-	"dependencies": [
-		{
-			"uuid": "0ac3fc4d-8adc-41ad-9c6c-e136c04b17b5",
-			"version": [
-				1,
-				1,
-				0
-			]
-		},
-		{
-			"module_name": "@minecraft/server",
-			"version": "1.16.0"
-		}
-	]
+    "format_version": 2,
+    "metadata": {
+        "authors": [
+            "TERRA Team :: README.txt"
+        ],
+        "license": "SEE LICENSE IN LICENSE.txt",
+        "url": "https:discord.gg/2pVaeESEDF",
+        "generated_with": {
+            "bridge": [
+                "2.7.54"
+            ],
+            "dash": [
+                "0.11.7"
+            ]
+        }
+    },
+    "header": {
+        "name": "pack.name",
+        "description": "pack.description",
+        "min_engine_version": [
+            1,
+            26,
+            30
+        ],
+        "uuid": "49ad40ca-6257-41c6-a4d5-621cc1251506",
+        "version": [
+            1,
+            1,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "fa4f8ab0-5662-4038-93f0-7f04625aaa50",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        },
+        {
+            "type": "script",
+            "uuid": "3218fb86-ed28-4e6d-b992-b02f418ad522",
+            "version": [
+                1,
+                0,
+                0
+            ],
+            "description": "ScriptAPI",
+            "language": "javascript",
+            "entry": "main.js"
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "0ac3fc4d-8adc-41ad-9c6c-e136c04b17b5",
+            "version": [
+                1,
+                1,
+                0
+            ]
+        },
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.3.0"
+        }
+    ]
 }

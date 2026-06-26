@@ -1,0 +1,13 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "terra:furnace_cracked_red_sandstone_bricks"
+        },
+        "tags": [
+            "furnace"
+        ],
+        "input": "terra:red_sandstone_bricks",
+        "output": "terra:cracked_red_sandstone_bricks"
+    }
+}

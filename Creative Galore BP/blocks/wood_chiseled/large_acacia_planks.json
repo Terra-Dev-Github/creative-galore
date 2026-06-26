@@ -1,13 +1,13 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.80",
+    "format_version": "1.21.130",
     "minecraft:block": {
         "description": {
             "identifier": "terra:large_acacia_planks",
             "menu_category": {
                 "category": "construction",
-                "group": "itemGroup.name.planks"
+                "group": "minecraft:itemGroup.name.planks"
             },
             "traits": {
                 "minecraft:placement_position": {
@@ -84,12 +84,12 @@
                 "explosion_resistance": 3
             },
             "minecraft:flammable": {
-                "destroy_chance_modifier": 5,
+                "destroy_chance_modifier": 20,
                 "catch_chance_modifier": 5
             },
             // according to map item data on the mc wiki
             "minecraft:map_color": "#D87F33",
-            "minecraft:loot": "loot_tables/blocks/large_acacia_planks.json"
+            "minecraft:loot": "loot_tables/blocks/wood_chiseled/large_acacia_planks.json"
         }
     }
 }

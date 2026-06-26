@@ -1,0 +1,35 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:shoji"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#P",
+            "P#"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:shoji"
+            },
+            "P": {
+                "tag": "minecraft:planks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:shoji"
+            },
+            {
+                "tag": "minecraft:planks"
+            }
+        ],
+        "result": {
+            "item": "terra:shoji",
+            "count": 4
+        }
+    }
+}

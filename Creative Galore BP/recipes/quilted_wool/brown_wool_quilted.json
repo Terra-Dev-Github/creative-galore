@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:brown_wool_quilted"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "##",
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "minecraft:brown_wool"
+      }
+    },
+	"unlock": [
+      {
+        "item": "minecraft:brown_wool"
+      }
+    ],
+    "result": {
+      "item": "terra:brown_wool_quilted",
+      "count": 4
+    }
+  }
+}

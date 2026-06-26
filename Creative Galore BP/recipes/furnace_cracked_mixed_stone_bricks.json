@@ -1,0 +1,13 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "terra:furnace_cracked_mixed_stone_bricks"
+        },
+        "tags": [
+            "furnace"
+        ],
+        "input": "terra:mixed_stone_bricks",
+        "output": "terra:cracked_mixed_stone_bricks"
+    }
+}

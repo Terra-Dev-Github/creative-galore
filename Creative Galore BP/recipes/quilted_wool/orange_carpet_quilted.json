@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "terra:orange_carpet_quilted"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "group": "carpet",
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "terra:orange_wool_quilted"
+      }
+    },
+	"unlock": [
+      {
+        "item": "terra:orange_wool_quilted"
+      }
+    ],
+    "result": {
+      "item": "terra:orange_carpet_quilted",
+      "count": 3
+    }
+  }
+}
