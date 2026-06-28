@@ -10,6 +10,17 @@ terra.version.beta=TERRA Team's Creative Galore v1.2.0 [BETA_01]
 ## Chiseled > Chiselled
 ## Oxidized > Oxidised
 
+terra:itemGroup.name.chiseledPlanks=Chiseled Planks
+terra:itemGroup.name.tables=Tables
+terra:itemGroup.name.benches=Benches
+terra:itemGroup.name.shutters=Shutters
+terra:itemGroup.name.curtains=Curtains
+terra:itemGroup.name.stools=Stools
+terra:itemGroup.name.brickIndents=Brick Indents
+terra:itemGroup.name.stucco=Stucco
+terra:itemGroup.name.pictureFrames=Picture Frames
+terra:itemGroup.name.sconces=Torch Sconces
+
 entity.terra:player_sit.name=Seat
 item.spawn_egg.entity.terra:player_sit.name=Spawn Seat
 
@@ -27,6 +38,24 @@ tile.terra:large_phantom_lantern.name=Large Phantom Lantern
 tile.terra:large_quartz_lantern.name=Large Quartz Lantern
 tile.terra:large_lantern.name=Large Lantern
 tile.terra:large_soul_lantern.name=Large Soul Lantern
+
+tile.terra:candle_sconce.name=Candle Sconce
+tile.terra:black_candle_sconce.name=Black Candle Sconce
+tile.terra:blue_candle_sconce.name=Blue Candle Sconce
+tile.terra:brown_candle_sconce.name=Brown Candle Sconce
+tile.terra:cyan_candle_sconce.name=Cyan Candle Sconce
+tile.terra:gray_candle_sconce.name=Gray Candle Sconce
+tile.terra:green_candle_sconce.name=Green Candle Sconce
+tile.terra:light_blue_candle_sconce.name=Light Blue Candle Sconce
+tile.terra:light_gray_candle_sconce.name=Light Gray Candle Sconce
+tile.terra:lime_candle_sconce.name=Lime Candle Sconce
+tile.terra:magenta_candle_sconce.name=Magenta Candle Sconce
+tile.terra:orange_candle_sconce.name=Orange Candle Sconce
+tile.terra:pink_candle_sconce.name=Pink Candle Sconce
+tile.terra:purple_candle_sconce.name=Purple Candle Sconce
+tile.terra:red_candle_sconce.name=Red Candle Sconce
+tile.terra:white_candle_sconce.name=White Candle Sconce
+tile.terra:yellow_candle_sconce.name=Yellow Candle Sconce
 
 tile.terra:amethyst_torch_sconce.name=Amethyst Torch Sconce
 tile.terra:copper_torch_sconce_exposed_waxed.name=Waxed Exposed Copper Torch Sconce

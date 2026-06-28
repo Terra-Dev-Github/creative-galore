@@ -1,0 +1,28 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.21.60",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:red_candle_sconce_item",
+            "menu_category": {
+                "category": "items",
+                "group": "minecraft:itemGroup.name.candles"
+            }
+        },
+        "components": {
+            "minecraft:block_placer": {
+                "block": "terra:red_candle_sconce"
+            },
+            "minecraft:icon": {
+                "textures": {
+                    "default": "red_candle_sconce"
+                }
+            },
+            "minecraft:hand_equipped": false,
+            "minecraft:display_name": {
+                "value": "tile.terra:red_candle_sconce.name"
+            }
+        }
+    }
+}

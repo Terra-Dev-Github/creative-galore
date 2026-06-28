@@ -2132,6 +2132,71 @@
 		"textures": "yellow_terracotta_shingle",
 		"sound": "stone"
 	},
+    // Candle Sconces
+	"terra:candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:black_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:blue_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:brown_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:cyan_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:gray_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:green_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:light_blue_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:light_gray_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:lime_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:magenta_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:orange_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:pink_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:purple_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:red_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
+	"terra:white_candle_sconce": {
+		// skipping textures so it doesn't glitch out
+		"sound": "candle"
+	},
 	// Torches
 	"terra:amethyst_torch_sconce": {
 		// skipping textures so it doesn't glitch out

@@ -6,7 +6,8 @@
         "description": {
             "identifier": "terra:yellow_stucco",
             "menu_category": {
-                "category": "construction"
+                "category": "construction",
+                "group": "terra:itemGroup.name.stucco"
             }
         },
         "components": {

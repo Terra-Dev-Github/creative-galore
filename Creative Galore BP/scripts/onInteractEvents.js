@@ -88,7 +88,7 @@ system.beforeEvents.startup.subscribe(eventData => {
             const perm = block.permutation;
             const equipment = player.getComponent('equippable');
             const selectedItem = equipment.getEquipment(`Mainhand`);
-            const faceDirection = perm.getState('minecraft:face_direction');
+            const faceDirection = perm.getState('minecraft:block_face');
             // split the block identifier and use only the part after the colon
             const sconceId = block.typeId.split(':')[1];
             const currentStackableCount = perm.getState("terra:stackable");
@@ -104,10 +104,6 @@ system.beforeEvents.startup.subscribe(eventData => {
             };
             // if the player interacts with the sconce with the matching candle, the stackable count goes up
             if (selectedItem?.typeId === `terra:${sconceId}_item`) {
-                // the count of sconces placed on walls is 3, so we prevent further execution of that
-                if (currentStackableCount === 2 && (faceDirection === 'north' || 'south' || 'east' || 'west')) {
-                    e.cancel = true;
-                };
                 if (currentStackableCount <= 2) {
                     block.setPermutation(perm.withState("terra:stackable", newStackableCount));
                     dimension.playSound('dig.candle', block.center(), { pitch: 1, volume: 0.3, });

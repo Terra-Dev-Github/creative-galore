@@ -1,13 +1,13 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.30",
+    "format_version": "1.21.60",
     "minecraft:item": {
         "description": {
             "identifier": "terra:copper_torch_sconce_oxidized_waxed_item",
             "menu_category": {
                 "category": "items",
-                "group": "itemGroup.name.none"
+                "group": "terra:itemGroup.name.sconces"
             }
         },
         "components": {
@@ -15,7 +15,9 @@
                 "block": "terra:copper_torch_sconce_oxidized_waxed"
             },
             "minecraft:icon": {
-                "texture": "oxidized_copper_torch_sconce_item"
+                "textures": {
+                    "default": "oxidized_copper_torch_sconce_item"
+                }
             },
             "minecraft:hand_equipped": false,
             "minecraft:display_name": {

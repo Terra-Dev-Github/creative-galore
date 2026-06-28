@@ -6,7 +6,8 @@
         "description": {
             "identifier": "terra:gray_curtain",
             "menu_category": {
-                "category": "construction"
+                "category": "construction",
+                "group": "terra:itemGroup.name.curtains"
             },
             "traits": {
                 "minecraft:placement_direction": {

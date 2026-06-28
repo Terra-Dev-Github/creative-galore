@@ -189,19 +189,42 @@
                     "render_method": "alpha_test",
                     "ambient_occlusion": false,
                     "face_dimming": false
+                },
+                "south": {
+                    "texture": "oak_table_top",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
+                },
+                "kickstand": {
+                    "texture": "oak_table_top",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false,
+                    "face_dimming": false
                 }
             },
-            "minecraft:collision_box": false,
-            "minecraft:selection_box": {
+            "minecraft:collision_box": {
                 "origin": [
                     -6,
-                    0,
+                    1,
                     -4
                 ],
                 "size": [
                     12,
-                    14,
-                    8
+                    13,
+                    9
+                ]
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -6,
+                    1,
+                    -4
+                ],
+                "size": [
+                    12,
+                    13,
+                    9
                 ]
             }
         }

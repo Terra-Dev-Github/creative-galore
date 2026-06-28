@@ -16,7 +16,10 @@ const componentName = "terra:intercardinal_orientation";
 /** @type {import("@minecraft/server").BlockCustomComponent} */
 const BlockIntercardinalOrientationComponent = {
     beforeOnPlayerPlace(event, { params }) {
-        const { player } = event;
+        const { player, block } = event;
+        const equipment = player.getComponent('equippable');
+        const selectedItem = equipment.getEquipment(`Mainhand`);
+        const blockItemId = block.typeId.split(':')[1];
         if (!player) return;
 
         // Get the "y_rotation_offset" value defined in the block JSON (default to 0) and add it to the player's Y rotation

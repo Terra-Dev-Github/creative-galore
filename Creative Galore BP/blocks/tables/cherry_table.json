@@ -6,7 +6,8 @@
         "description": {
             "identifier": "terra:cherry_table",
             "menu_category": {
-                "category": "construction"
+                "category": "construction",
+                "group": "terra:itemGroup.name.tables"
             },
             "states": {
                 "terra:north_connect": [

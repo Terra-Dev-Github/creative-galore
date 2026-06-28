@@ -1,12 +1,12 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.20.30",
+    "format_version": "1.21.60",
     "minecraft:item": {
         "description": {
             "identifier": "terra:green_picture_frame_item",
             "menu_category": {
-                // "group": "terra:itemGroup.name.pictureFrames",
+                "group": "terra:itemGroup.name.pictureFrames",
                 "category": "items"
             }
         },
@@ -15,7 +15,9 @@
                 "block": "terra:green_picture_frame"
             },
             "minecraft:icon": {
-                "texture": "frame_colored_green"
+                "textures": {
+                    "default": "frame_colored_green"
+                }
             },
             "minecraft:hand_equipped": false,
             "minecraft:display_name": {

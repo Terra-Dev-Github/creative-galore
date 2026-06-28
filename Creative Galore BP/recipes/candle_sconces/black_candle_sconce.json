@@ -1,0 +1,35 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:black_candle_sconce"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#C#",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:iron_ingot"
+            },
+            "C": {
+                "item": "minecraft:black_candle"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:black_candle"
+            },
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "terra:black_candle_sconce_item",
+            "count": 1
+        }
+    }
+}

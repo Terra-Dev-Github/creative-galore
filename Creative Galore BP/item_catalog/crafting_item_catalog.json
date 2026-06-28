@@ -1,3 +1,5 @@
+// missing groups:
+// terracotta shingles (on stainedClay)
 {
     "format_version": "1.21.60",
     "minecraft:crafting_items_catalog": {
@@ -84,7 +86,7 @@
                     },
                     {
                         "group_identifier": {
-                            "name": "minecraft:itemGroup.name.slabs"
+                            "name": "minecraft:itemGroup.name.slab"
                         },
                         "items": [
                             // normal slabs
@@ -191,7 +193,7 @@
                             "terra:blue_terracotta_shingle_slab",
                             "terra:purple_terracotta_shingle_slab",
                             "terra:magenta_terracotta_shingle_slab",
-                            "terra:pink_terracotta_shingle",
+                            "terra:pink_terracotta_shingle_slab",
                             // stucco
                             "terra:white_stucco_slab",
                             "terra:light_gray_stucco_slab",
@@ -208,7 +210,7 @@
                             "terra:blue_stucco_slab",
                             "terra:purple_stucco_slab",
                             "terra:magenta_stucco_slab",
-                            "terra:pink_stucco"
+                            "terra:pink_stucco_slab"
                         ]
                     },
                     {
@@ -299,6 +301,52 @@
                             "terra:red_sandstone_bricks",
                             "terra:mossy_red_sandstone_bricks",
                             "terra:cracked_red_sandstone_bricks"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.wool"
+                        },
+                        "items": [
+                            "terra:white_wool_quilted",
+                            "terra:light_gray_wool_quilted",
+                            "terra:gray_wool_quilted",
+                            "terra:black_wool_quilted",
+                            "terra:brown_wool_quilted",
+                            "terra:red_wool_quilted",
+                            "terra:orange_wool_quilted",
+                            "terra:yellow_wool_quilted",
+                            "terra:lime_wool_quilted",
+                            "terra:green_wool_quilted",
+                            "terra:cyan_wool_quilted",
+                            "terra:light_blue_wool_quilted",
+                            "terra:blue_wool_quilted",
+                            "terra:purple_wool_quilted",
+                            "terra:magenta_wool_quilted",
+                            "terra:pink_wool_quilted"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.woolCarpet"
+                        },
+                        "items": [
+                            "terra:white_carpet_quilted",
+                            "terra:light_gray_carpet_quilted",
+                            "terra:gray_carpet_quilted",
+                            "terra:black_carpet_quilted",
+                            "terra:brown_carpet_quilted",
+                            "terra:red_carpet_quilted",
+                            "terra:orange_carpet_quilted",
+                            "terra:yellow_carpet_quilted",
+                            "terra:lime_carpet_quilted",
+                            "terra:green_carpet_quilted",
+                            "terra:cyan_carpet_quilted",
+                            "terra:light_blue_carpet_quilted",
+                            "terra:blue_carpet_quilted",
+                            "terra:purple_carpet_quilted",
+                            "terra:magenta_carpet_quilted",
+                            "terra:pink_carpet_quilted"
                         ]
                     },
                     // custom groups on this category start here
@@ -525,14 +573,14 @@
                             "terra:red_sandstone_brick_indent",
                             "terra:dripstone_brick_indent",
                             "terra:bone_brick_indent",
-                            "terra:primarine_dark_brick_indent",
+                            "terra:prismarine_dark_brick_indent",
                             "terra:resin_brick_indent",
                             "terra:nether_brick_indent",
                             "terra:red_nether_brick_indent"
                         ]
                     },
                     {
-                        "items:" [
+                        "items": [
                             "terra:aged_bricks",
                             "terra:weathered_bricks",
                             "terra:smooth_diorite",
@@ -593,6 +641,30 @@
                         ]
                     },
                     // custom groups on this category start here
+                    {
+                        "group_identifier": {
+                            "icon": "terra:light_blue_picture_frame_item",
+                            "name": "terra:itemGroup.name.pictureFrames"
+                        },
+                        "items": [
+                            "terra:white_picture_frame_item",
+                            "terra:light_gray_picture_frame_item",
+                            "terra:gray_picture_frame_item",
+                            "terra:black_picture_frame_item",
+                            "terra:brown_picture_frame_item",
+                            "terra:red_picture_frame_item",
+                            "terra:orange_picture_frame_item",
+                            "terra:yellow_picture_frame_item",
+                            "terra:lime_picture_frame_item",
+                            "terra:green_picture_frame_item",
+                            "terra:cyan_picture_frame_item",
+                            "terra:light_blue_picture_frame_item",
+                            "terra:blue_picture_frame_item",
+                            "terra:purple_picture_frame_item",
+                            "terra:magenta_picture_frame_item",
+                            "terra:pink_picture_frame_item"
+                        ]
+                    },
                     {
                         "group_identifier": {
                             "icon": "terra:torch_sconce_item",

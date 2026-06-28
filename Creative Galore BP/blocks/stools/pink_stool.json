@@ -7,8 +7,7 @@
             "identifier": "terra:pink_stool",
             "menu_category": {
                 "category": "construction",
-                // couldn't think of any other
-                "group": "minecraft:itemGroup.name.stairs"
+                "group": "terra:itemGroup.name.stools"
             }
         },
         "components": {

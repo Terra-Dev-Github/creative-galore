@@ -6,7 +6,7 @@
         "description": {
             "identifier": "terra:spruce_planks_crate",
             "menu_category": {
-                "group": "minecraft:itemGroup.name.planks",
+                "group": "terra:itemGroup.name.chiseledPlanks",
                 "category": "construction"
             }
         },

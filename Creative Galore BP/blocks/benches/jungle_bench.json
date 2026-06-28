@@ -6,7 +6,8 @@
         "description": {
             "identifier": "terra:jungle_bench",
             "menu_category": {
-                "category": "construction"
+                "category": "construction",
+                "group": "terra:itemGroup.name.benches"
             },
             "traits": {
                 "minecraft:placement_direction": {

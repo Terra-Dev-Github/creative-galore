@@ -1,0 +1,35 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:green_candle_sconce"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#C#",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:iron_ingot"
+            },
+            "C": {
+                "item": "minecraft:green_candle"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:green_candle"
+            },
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "terra:green_candle_sconce_item",
+            "count": 1
+        }
+    }
+}

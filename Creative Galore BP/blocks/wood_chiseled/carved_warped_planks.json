@@ -6,7 +6,7 @@
         "description": {
             "identifier": "terra:carved_warped_planks",
             "menu_category": {
-                "group": "minecraft:itemGroup.name.planks",
+                "group": "terra:itemGroup.name.chiseledPlanks",
                 "category": "construction"
             }
         },

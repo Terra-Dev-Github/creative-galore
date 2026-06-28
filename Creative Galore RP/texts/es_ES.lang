@@ -15,6 +15,17 @@ terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [BETA_01]
 ## Grabado > Cincelado
 ## Rotos > Desgastados
 
+terra:itemGroup.name.chiseledPlanks=Tablones cincelados
+terra:itemGroup.name.tables=Mesas
+terra:itemGroup.name.benches=Bancos
+terra:itemGroup.name.shutters=Persianas
+terra:itemGroup.name.curtains=Cortinas
+terra:itemGroup.name.stools=Taburetes
+terra:itemGroup.name.brickIndents=Sangrías de ladrillo
+terra:itemGroup.name.stucco=Estuco
+terra:itemGroup.name.pictureFrames=Marcos de foto
+terra:itemGroup.name.sconces=Apliques de antorcha
+
 entity.terra:player_sit.name=Asiento
 item.spawn_egg.entity.terra:player_sit.name=Generador de asiento
 
@@ -32,6 +43,24 @@ tile.terra:large_phantom_lantern.name=Lámpara de fantasma
 tile.terra:large_quartz_lantern.name=Lámpara de cuarzo
 tile.terra:large_lantern.name=Lámpara
 tile.terra:large_soul_lantern.name=Lámpara de alma
+
+tile.terra:candle_sconce.name=Aplique de vela 
+tile.terra:black_candle_sconce.name=Aplique de vela negra 
+tile.terra:blue_candle_sconce.name=Aplique de vela azul
+tile.terra:brown_candle_sconce.name=Aplique de vela marrón
+tile.terra:cyan_candle_sconce.name=Aplique de vela cian
+tile.terra:gray_candle_sconce.name=Aplique de vela gris
+tile.terra:green_candle_sconce.name=Aplique de vela verde
+tile.terra:light_blue_candle_sconce.name=Aplique de vela azul claro
+tile.terra:light_gray_candle_sconce.name=Aplique de vela gris claro
+tile.terra:lime_candle_sconce.name=Aplique de vela lima
+tile.terra:magenta_candle_sconce.name=Aplique de vela magenta
+tile.terra:orange_candle_sconce.name=Aplique de vela naranja
+tile.terra:pink_candle_sconce.name=Aplique de vela rosa
+tile.terra:purple_candle_sconce.name=Aplique de vela morada
+tile.terra:red_candle_sconce.name=Aplique de vela roja
+tile.terra:white_candle_sconce.name=Aplique de vela blanca
+tile.terra:yellow_candle_sconce.name=Aplique de vela amarilla
 
 tile.terra:amethyst_torch_sconce.name=Aplique de antorcha de amatista
 tile.terra:copper_torch_sconce_exposed_waxed.name=Aplique de antorcha de cobre expuesto encerado
@@ -84,7 +113,7 @@ tile.terra:dripstone_brick_slab.name=Losa de ladrillos de espeleotema
 tile.terra:dripstone_bricks.name=Ladrillos de espeleotema
 tile.terra:granite_brick_slab.name=Losa de ladrillos de granito
 tile.terra:granite_bricks.name=Ladrillos de granito
-tile.terra:iron_railing.name=Iron Railing
+tile.terra:iron_railing.name=Valla de forja
 tile.terra:limestone_brick_slab.name=Losa de ladrillos de caliza
 tile.terra:limestone_bricks.name=Ladrillos de caliza
 tile.terra:limestone.name=Caliza
@@ -452,7 +481,7 @@ tile.terra:brown_picture_frame.name=Marco para foto marrón
 tile.terra:cyan_picture_frame.name=Marco para foto cian
 tile.terra:gray_picture_frame.name=Marco para foto gris
 tile.terra:green_picture_frame.name=Marco para foto verde
-tile.terra:light_blue_picture_frame.name=Marco para foto celeste
+tile.terra:light_blue_picture_frame.name=Marco para foto azul claro
 tile.terra:light_gray_picture_frame.name=Marco para foto gris claro
 tile.terra:lime_picture_frame.name=Marco para foto verde lima
 tile.terra:magenta_picture_frame.name=Marco para foto magenta
