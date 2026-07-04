@@ -1,0 +1,36 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:iron_railing"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "NNN",
+            "III",
+            "III"
+        ],
+        "key": {
+            "N": {
+                "item": "minecraft:iron_nugget"
+            },
+            "I": {
+                "item": "minecraft:iron_ingot"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_nugget"
+            },
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "terra:iron_railing",
+            "count": 6
+        }
+    }
+}

@@ -5,7 +5,7 @@
             "entries": [
                 {
                     "type": "item",
-                    "name": "terra:orange_candle_sconce_item",
+                    "name": "terra:orange_candle_sconce",
                     "weight": 1,
                     "functions": [
                         {

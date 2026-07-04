@@ -10,10 +10,20 @@ function getIntercardinalDirection(yRotation) {
     return Math.round(yRotation / 22.5) % 16;
 }
 
-const stateName = "terra:intercardinal_direction";
-const componentName = "terra:intercardinal_orientation";
-
-/** @type {import("@minecraft/server").BlockCustomComponent} */
+/** @type { import('@minecraft/server').BlockCustomComponent }
+ * @remarks
+ * Allows a block to face any of 16 intercardinal directions (e.g. mob heads, signs).
+ * ```json
+ * {
+ *      "terra:intercardinal_orientation": {
+ *          "y_rotation_offset": 180 // number
+ *      }
+ * }
+ * ```
+ * @param { number } y_rotation_offset
+ * The offset in the`Y`rotation of the block.
+ * If omitted, the default offset will be 0.
+ */
 const BlockIntercardinalOrientationComponent = {
     beforeOnPlayerPlace(event, { params }) {
         const { player, block } = event;
@@ -30,14 +40,12 @@ const BlockIntercardinalOrientationComponent = {
         const direction = getIntercardinalDirection(yRotation);
 
         // Update the block permutation being placed
-        event.permutationToPlace = event.permutationToPlace.withState(stateName, direction);
+        event.permutationToPlace = event.permutationToPlace.withState("terra:intercardinal_direction", direction);
     },
 };
 
 // Register the custom component with the name "terra:intercardinal_orientation".
 system.beforeEvents.startup.subscribe(({ blockComponentRegistry }) => {
-    blockComponentRegistry.registerCustomComponent(
-        componentName,
-        BlockIntercardinalOrientationComponent
+    blockComponentRegistry.registerCustomComponent("terra:intercardinal_orientation", BlockIntercardinalOrientationComponent
     );
 });

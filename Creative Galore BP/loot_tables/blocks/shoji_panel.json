@@ -5,7 +5,7 @@
             "entries": [
                 {
                     "type": "item",
-                    "name": "terra:shoji_panel_item",
+                    "name": "terra:shoji_panel",
                     "weight": 1,
                     "functions": [
                         {

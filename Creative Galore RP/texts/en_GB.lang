@@ -3,7 +3,7 @@
 pack.name=Creative Galore - Resources
 pack.description=A small-time pack about building, furniture and creativity. | © 2026, TERRA
 
-terra.version.beta=TERRA Team's Creative Galore v1.2.0 [BETA_01]
+terra.version.beta=TERRA Team's Creative Galore v1.2.0 [BETA_02]
 
 ## US - GB
 ## Gray > Grey
@@ -23,6 +23,9 @@ terra:itemGroup.name.sconces=Torch Sconces
 
 entity.terra:player_sit.name=Seat
 item.spawn_egg.entity.terra:player_sit.name=Spawn Seat
+action.hint.exit.terra:player_sit=Tap jump to exit the seat
+action.hint.exit.scheme.terra:player_sit=Tap dismount to dismount
+action.hint.exit.console.terra:player_sit=Press :_input_key.jump: to exit the seat
 
 tile.terra:large_amethyst_lantern.name=Large Amethyst Lantern
 tile.terra:large_copper_lantern_exposed_waxed.name=Large Waxed Exposed Copper Lantern
@@ -106,6 +109,7 @@ tile.terra:diorite_bricks.name=Diorite Bricks
 tile.terra:diorite_pillar.name=Diorite Pillar
 tile.terra:dripstone_brick_slab.name=Dripstone Brick Slab
 tile.terra:dripstone_bricks.name=Dripstone Bricks
+tile.terra:dripstone_slab.name=Dripstone Slab
 tile.terra:granite_brick_slab.name=Granite Brick Slab
 tile.terra:granite_bricks.name=Granite Bricks
 tile.terra:iron_railing.name=Iron Railing
@@ -155,6 +159,8 @@ tile.terra:small_cinnabar_brick_slab.name=Cinnabar Brick Slab
 tile.terra:small_cinnabar_bricks.name=Cinnabar Bricks
 tile.terra:small_sulfur_brick_slab.name=Sulfur Brick Slab
 tile.terra:small_sulfur_bricks.name=Sulfur Bricks
+tile.terra:small_tuff_brick_slab.name=Tuff Brick Slab
+tile.terra:small_tuff_bricks.name=Tuff Bricks
 tile.terra:smooth_diorite_slab.name=Smooth Diorite Slab
 tile.terra:smooth_diorite.name=Smooth Diorite
 tile.terra:smooth_stone_bricks.name=Smooth Stone Bricks
@@ -191,7 +197,8 @@ tile.terra:cracked_schist_bricks.name=Cracked Schist Bricks
 tile.terra:cracked_small_cinnabar_bricks.name=Cracked Cinnabar Bricks
 tile.terra:cracked_small_sulfur_bricks.name=Cracked Sulfur Bricks
 tile.terra:cracked_smooth_stone_bricks.name=Cracked Smooth Stone Bricks
-tile.terra:cracked_tuff_bricks.name=Cracked Tuff Bricks
+tile.terra:cracked_tuff_bricks_small.name=Cracked Tuff Bricks
+tile.terra:cracked_tuff_bricks.name=Cracked Polished Tuff Bricks
 
 tile.terra:mossy_andesite_brick_slab.name=Mossy Andesite Brick Slab
 tile.terra:mossy_andesite_bricks.name=Mossy Andesite Bricks
@@ -249,10 +256,12 @@ tile.terra:mossy_small_cinnabar_brick_slab.name=Mossy Cinnabar Brick Slab
 tile.terra:mossy_small_cinnabar_bricks.name=Mossy Cinnabar Bricks
 tile.terra:mossy_small_sulfur_brick_small.name=Mossy Sulfur Brick Slab
 tile.terra:mossy_small_sulfur_bricks.name=Mossy Sulfur Bricks
+tile.terra:mossy_small_tuff_brick_slab.name=Mossy Tuff Brick Slab
+tile.terra:mossy_small_tuff_bricks.name=Mossy Tuff Bricks
 tile.terra:mossy_smooth_stonebrick_slab.name=Mossy Smooth Stone Brick Slab
 tile.terra:mossy_smooth_stone_bricks.name=Mossy Smooth Stone Bricks
-tile.terra:mossy_tuff_brick_slab.name=Mossy Tuff Brick Slab
-tile.terra:mossy_tuff_bricks.name=Mossy Tuff Bricks
+tile.terra:mossy_tuff_brick_slab.name=Mossy Polished Tuff Brick Slab
+tile.terra:mossy_tuff_bricks.name=Mossy Polished Tuff Bricks
 
 tile.terra:andesite_brick_indent.name=Andesite Brick Indent
 tile.terra:bone_brick_indent.name=Bone Brick Indent
@@ -271,6 +280,7 @@ tile.terra:sandstone_brick_indent.name=Sandstone Brick Indent
 tile.terra:schist_brick_indent.name=Schist Brick Indent
 tile.terra:small_cinnabar_brick_indent.name=Cinnabar Brick Indent
 tile.terra:small_sulfur_brick_indent.name=Sulfur Brick Indent
+tile.terra:small_tuff_brick_indent.name=Tuff Brick Indent
 
 tile.terra:andesite_brick_wall.name=Andesite Brick Wall
 tile.terra:bone_brick_wall.name=Bone Brick Wall
@@ -354,17 +364,29 @@ tile.terra:mossy_spruce_planks.name=Mossy Spruce Planks
 tile.terra:mossy_warped_plank_slab.name=Mossy Warped Plank Slab
 tile.terra:mossy_warped_planks.name=Mossy Warped Planks
 
+tile.terra:large_acacia_plank_slab.name=Large Acacia Plank Slab
 tile.terra:large_acacia_planks.name=Large Acacia Planks
+tile.terra:large_bamboo_plank_slab.name=Large Bamboo Plank Slab
 tile.terra:large_bamboo_planks.name=Large Bamboo Planks
+tile.terra:large_birch_plank_slab.name=Large Birch Plank Slab
 tile.terra:large_birch_planks.name=Large Birch Planks
+tile.terra:large_cherry_plank_slab.name=Large Cherry Plank Slab
 tile.terra:large_cherry_planks.name=Large Cherry Planks
+tile.terra:large_crimson_plank_slab.name=Large Crimson Plank Slab
 tile.terra:large_crimson_planks.name=Large Crimson Planks
+tile.terra:large_dark_oak_plank_slab.name=Large Dark Oak Plank Slab
 tile.terra:large_dark_oak_planks.name=Large Dark Oak Planks
+tile.terra:large_jungle_plank_slab.name=Large Jungle Plank Slab
 tile.terra:large_jungle_planks.name=Large Jungle Planks
+tile.terra:large_mangrove_plank_slab.name=Large Mangrove Plank Slab
 tile.terra:large_mangrove_planks.name=Large Mangrove Planks
+tile.terra:large_oak_plank_slab.name=Large Oak Plank Slab
 tile.terra:large_oak_planks.name=Large Oak Planks
+tile.terra:large_pale_oak_plank_slab.name=Large Pale Oak Plank Slab
 tile.terra:large_pale_oak_planks.name=Large Pale Oak Planks
+tile.terra:large_spruce_plank_slab.name=Large Spruce Plank Slab
 tile.terra:large_spruce_planks.name=Large Spruce Planks
+tile.terra:large_warped_plank_slab.name=Large Warped Plank Slab
 tile.terra:large_warped_planks.name=Large Warped Planks
 
 tile.terra:chiseled_acacia_planks.name=Chiselled Acacia Planks

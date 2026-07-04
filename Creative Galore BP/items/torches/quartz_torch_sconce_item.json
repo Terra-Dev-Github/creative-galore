@@ -1,10 +1,10 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.60",
+    "format_version": "1.26.10",
     "minecraft:item": {
         "description": {
-            "identifier": "terra:quartz_torch_sconce_item",
+            "identifier": "terra:quartz_torch_sconce",
             "menu_category": {
                 "category": "items",
                 "group": "terra:itemGroup.name.sconces"
@@ -12,7 +12,8 @@
         },
         "components": {
             "minecraft:block_placer": {
-                "block": "terra:quartz_torch_sconce"
+                "block": "terra:quartz_torch_sconce",
+                "replace_block_item": true
             },
             "minecraft:icon": {
                 "textures": {

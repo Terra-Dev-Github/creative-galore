@@ -1,6 +1,10 @@
 {
     "format_version": "1.12.0",
-    "minecraft:geometry": [
+    // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:geometry": [
         {
             "description": {
                 "identifier": "geometry.shutter",

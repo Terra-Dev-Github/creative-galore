@@ -5,7 +5,7 @@
 			"entries": [
 				{
 					"type": "item",
-					"name": "terra:large_copper_lantern_waxed_item",
+					"name": "terra:large_copper_lantern_waxed",
 					"weight": 1,
 					"functions": [
 						{

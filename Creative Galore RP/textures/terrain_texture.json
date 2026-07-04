@@ -396,6 +396,11 @@
                 "textures/blocks/cracked_stonebrick_mixed"
             ]
         },
+        "cracked_tuff_bricks_small": {
+            "textures": [
+                "textures/blocks/cracked_tuff_bricks_small"
+            ]
+        },
         "cracked_tuff_bricks": {
             "textures": [
                 "textures/blocks/cracked_tuff_bricks"
@@ -564,6 +569,11 @@
         "mossy_sulfur_bricks_small": {
             "textures": [
                 "textures/blocks/mossy_sulfur_bricks_small"
+            ]
+        },
+        "mossy_tuff_bricks_small": {
+            "textures": [
+                "textures/blocks/mossy_tuff_bricks_small"
             ]
         },
         "mossy_tuff_bricks": {
@@ -766,6 +776,11 @@
                 "textures/blocks/tiled_bone_bricks"
             ]
         },
+        "tuff_bricks_small": {
+            "textures": [
+                "textures/blocks/tuff_bricks_small"
+            ]
+        },
         "weathered_bricks": {
             "textures": [
                 "textures/blocks/weathered_bricks"
@@ -845,6 +860,21 @@
         "small_sulfur_brick_indent_top": {
             "textures": [
                 "textures/blocks/brick_indents/small_sulfur_brick_indent_top"
+            ]
+        },
+        "small_tuff_brick_indent_side": {
+            "textures": [
+                "textures/blocks/brick_indents/small_tuff_brick_indent_side"
+            ]
+        },
+        "small_tuff_brick_indent_side2": {
+            "textures": [
+                "textures/blocks/brick_indents/small_tuff_brick_indent_side2"
+            ]
+        },
+        "small_tuff_brick_indent_top": {
+            "textures": [
+                "textures/blocks/brick_indents/small_tuff_brick_indent_top"
             ]
         },
         "diorite_brick_indent_side": {

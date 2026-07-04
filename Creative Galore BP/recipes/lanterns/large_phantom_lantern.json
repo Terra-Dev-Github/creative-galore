@@ -17,7 +17,7 @@
                 "item": "minecraft:iron_ingot"
             },
             "x": {
-                "item": "terra:phantom_torch_sconce_item"
+                "item": "terra:phantom_torch_sconce"
             }
         },
         "unlock": [
@@ -25,11 +25,11 @@
                 "item": "minecraft:iron_ingot"
             },
             {
-                "item": "terra:phantom_torch_sconce_item"
+                "item": "terra:phantom_torch_sconce"
             }
         ],
         "result": {
-            "item": "terra:large_phantom_lantern_item",
+            "item": "terra:large_phantom_lantern",
             "count": 1
         }
     }

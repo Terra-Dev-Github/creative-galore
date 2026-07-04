@@ -3,7 +3,7 @@
 pack.name=Creatividad sin Fin - Recursos
 pack.description=Un pack a corta escala de construcción, decoración y creatividad. | © 2026, TERRA
 
-terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [BETA_01]
+terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [BETA_02]
 
 ## MX - ES
 ## Celeste > Azul claro
@@ -28,6 +28,9 @@ terra:itemGroup.name.sconces=Apliques de antorcha
 
 entity.terra:player_sit.name=Asiento
 item.spawn_egg.entity.terra:player_sit.name=Generador de asiento
+action.hint.exit.terra:player_sit=Toca Saltar para salir del asiento
+action.hint.exit.scheme.terra:player_sit=Toca desmontar para desmontarte
+action.hint.exit.console.terra:player_sit=Presiona :_input_key.jump: para salir del asiento
 
 tile.terra:large_amethyst_lantern.name=Lámpara de amatista
 tile.terra:large_copper_lantern_exposed_waxed.name=Lámpara de cobre expuesto encerado
@@ -111,6 +114,7 @@ tile.terra:diorite_bricks.name=Ladrillos de diorita
 tile.terra:diorite_pillar.name=Pilar de diorita
 tile.terra:dripstone_brick_slab.name=Losa de ladrillos de espeleotema
 tile.terra:dripstone_bricks.name=Ladrillos de espeleotema
+tile.terra:dripstone_slab.name=Losa de espeleotema
 tile.terra:granite_brick_slab.name=Losa de ladrillos de granito
 tile.terra:granite_bricks.name=Ladrillos de granito
 tile.terra:iron_railing.name=Verja de hierro
@@ -160,6 +164,8 @@ tile.terra:small_cinnabar_brick_slab.name=Losa de ladrillos de cinabro
 tile.terra:small_cinnabar_bricks.name=Ladrillos de cinabro
 tile.terra:small_sulfur_brick_slab.name=Losa de ladrillos de azufre
 tile.terra:small_sulfur_bricks.name=Ladrillos de azufre
+tile.terra:small_tuff_brick_slab.name=Losa de ladrillos de toba volcánica
+tile.terra:small_tuff_bricks.name=Ladrillos de toba volcánica
 tile.terra:smooth_diorite_slab.name=Losa de diorita lisa
 tile.terra:smooth_diorite.name=Diorita lisa
 tile.terra:smooth_stone_bricks.name=Ladrillos de piedra lisa
@@ -195,7 +201,8 @@ tile.terra:cracked_schist_bricks.name=Ladrillos de esquisto rotos
 tile.terra:cracked_small_cinnabar_bricks.name=Ladrillos de cinabrio rotos
 tile.terra:cracked_small_sulfur_bricks.name=Ladrillos de azufre rotos
 tile.terra:cracked_smooth_stone_bricks.name=Ladrillos de piedra lisa rotos
-tile.terra:cracked_tuff_bricks.name=Ladrillos de toba volcánica rotos
+tile.terra:cracked_small_tuff_bricks.name=Ladrillos de toba volcánica rotos
+tile.terra:cracked_tuff_bricks.name=Ladrillos de toba volcánica pulida rotos
 
 tile.terra:mossy_andesite_brick_slab.name=Losa de ladrillos de andesita musgosa
 tile.terra:mossy_andesite_bricks.name=Ladrillos de andesita musgosa
@@ -253,10 +260,12 @@ tile.terra:mossy_small_cinnabar_brick_slab.name=Losa de ladrillos de cinabrio mu
 tile.terra:mossy_small_cinnabar_bricks.name=Ladrillos de cinabrio musgoso
 tile.terra:mossy_small_sulfur_brick_small.name=Losa de ladrillos de azufre musgoso
 tile.terra:mossy_small_sulfur_bricks.name=Ladrillos de azufre musgoso
+tile.terra:mossy_small_tuff_brick_slab.name=Losa de ladrillos de toba volcánica musgosa
+tile.terra:mossy_small_tuff_bricks.name=Ladrillos de toba volcánica musgosa
 tile.terra:mossy_smooth_stonebrick_slab.name=Losa de ladrillos de piedra lisa musgosa
 tile.terra:mossy_smooth_stone_bricks.name=Ladrillos de piedra lisa musgosa
-tile.terra:mossy_tuff_brick_slab.name=Losa de ladrillos de toba volcánica musgosa
-tile.terra:mossy_tuff_bricks.name=Ladrillos de toba volcánica musgosa
+tile.terra:mossy_tuff_brick_slab.name=Losa de ladrillos de toba volcánica pulida musgosa
+tile.terra:mossy_tuff_bricks.name=Ladrillos de toba volcánica pulida musgosa
 
 tile.terra:andesite_brick_indent.name=Sangría de ladrillo de andesita
 tile.terra:bone_brick_indent.name=Sangría de ladrillo de hueso
@@ -275,6 +284,7 @@ tile.terra:sandstone_brick_indent.name=Sangría de ladrillo de arenisca
 tile.terra:schist_brick_indent.name=Sangría de ladrillo de esquisto
 tile.terra:small_cinnabar_brick_indent.name=Sangría de ladrillo de cinabrio
 tile.terra:small_sulfur_brick_indent.name=Sangría de ladrillo de azufre
+tile.terra:small_tuff_brick_indent.name=Sangría de ladrillo de toba volcánica
 
 tile.terra:andesite_brick_wall.name=Pared de ladrillos de andesita
 tile.terra:bone_brick_wall.name=Pared de ladrillos de hueso
@@ -358,17 +368,29 @@ tile.terra:mossy_spruce_planks.name=Tablones de abeto musgoso
 tile.terra:mossy_warped_plank_slab.name=Losa de tablones deformados musgosos
 tile.terra:mossy_warped_planks.name=Tablones deformados musgoso
 
+tile.terra:large_acacia_plank_slab.name=Losa de tablones de acacia grandes
 tile.terra:large_acacia_planks.name=Tablones de acacia grandes
+tile.terra:large_birch_plank_slab.name=Losa de tablones de abedul grandes
 tile.terra:large_birch_planks.name=Tablones de abedul grandes
+tile.terra:large_bamboo_plank_slab.name=Losa de tablones de bambú grandes
 tile.terra:large_bamboo_planks.name=Tablones de bambú grandes
+tile.terra:large_cherry_plank_slab.name=Losa de tablones de cerezo grandes
 tile.terra:large_cherry_planks.name=Tablones de cerezo grandes
+tile.terra:large_crimson_plank_slab.name=Losa de tablones escarlata grandes
 tile.terra:large_crimson_planks.name=Tablones escarlata grandes
+tile.terra:large_dark_oak_plank_slab.name=Losa de tablones de roble oscuro grandes
 tile.terra:large_dark_oak_planks.name=Tablones de roble oscuro grandes
+tile.terra:large_jungle_plank_slab.name=Losa de tablones de jungla grandes
 tile.terra:large_jungle_planks.name=Tablones de jungla grandes
+tile.terra:large_mangrove_plank_slab.name=Losa de tablones de manglar grandes
 tile.terra:large_mangrove_planks.name=Tablones de manglar grandes
+tile.terra:large_oak_plank_slab.name=Losa de tablones de roble grandes
 tile.terra:large_oak_planks.name=Tablones de roble grandes
+tile.terra:large_pale_oak_plank_slab.name=Losa de tablones de roble pálido grandes
 tile.terra:large_pale_oak_planks.name=Tablones de roble pálido grandes
+tile.terra:large_spruce_plank_slab.name=Losa de tablones de abeto grandes
 tile.terra:large_spruce_planks.name=Tablones de abeto grandes
+tile.terra:large_warped_plank_slab.name=Losa de tablones deformados grandes
 tile.terra:large_warped_planks.name=Tablones deformados grandes
 
 tile.terra:chiseled_acacia_planks.name=Tablones de acacia cincelados

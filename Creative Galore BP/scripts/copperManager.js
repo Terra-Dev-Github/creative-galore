@@ -37,7 +37,9 @@ system.beforeEvents.startup.subscribe((eventData) => {
     }
   });
 });
-
+/** *NOTE FROM HEAVENLY:
+ * 
+ * everything here seems to be inside`system.runTimeout()`so the game waits 1 tick to run the code. */
 function waxCopper(block, player) {
   const waxBit = block.permutation.getState("terra:wax_bit");
   if (waxBit) return;
@@ -48,7 +50,9 @@ function waxCopper(block, player) {
     decrementStack(player, player.selectedSlotIndex);
   }, 1);
 }
-
+/** *NOTE FROM HEAVENLY:
+ * 
+ * everything here seems to be inside`system.runTimeout()`so the game waits 1 tick to run the code. */
 function stripCopper(block, player) {
   system.runTimeout(() => {
     const inventory = player.getComponent("inventory");

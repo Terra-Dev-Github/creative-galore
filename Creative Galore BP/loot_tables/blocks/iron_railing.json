@@ -5,7 +5,7 @@
             "entries": [
                 {
                     "type": "item",
-                    "name": "terra:iron_railing_item",
+                    "name": "terra:iron_railing",
                     "weight": 1,
                     "functions": [
                         {

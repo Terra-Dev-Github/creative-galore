@@ -17,7 +17,7 @@
                 "item": "minecraft:copper_ingot"
             },
             "x": {
-                "item": "terra:copper_torch_sconce_oxidized_item"
+                "item": "terra:copper_torch_sconce_oxidized"
             }
         },
         "unlock": [
@@ -25,11 +25,11 @@
                 "item": "minecraft:copper_ingot"
             },
             {
-                "item": "terra:copper_torch_sconce_oxidized_item"
+                "item": "terra:copper_torch_sconce_oxidized"
             }
         ],
         "result": {
-            "item": "terra:large_copper_lantern_oxidized_item",
+            "item": "terra:large_copper_lantern_oxidized",
             "count": 1
         }
     }

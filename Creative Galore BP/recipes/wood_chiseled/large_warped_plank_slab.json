@@ -1,0 +1,28 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:large_warped_plank_slab"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:large_warped_planks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:large_warped_planks"
+            }
+        ],
+        "result": {
+            "item": "terra:large_warped_plank_slab",
+            "count": 3
+        }
+    }
+}

@@ -12,7 +12,7 @@
                 "item": "minecraft:honeycomb"
             },
             {
-                "item": "terra:large_copper_lantern_oxidized_item"
+                "item": "terra:large_copper_lantern_oxidized"
             }
         ],
         "unlock": [
@@ -20,11 +20,11 @@
                 "item": "minecraft:honeycomb"
             },
             {
-                "item": "terra:large_copper_lantern_oxidized_item"
+                "item": "terra:large_copper_lantern_oxidized"
             }
         ],
         "result": {
-            "item": "terra:large_copper_lantern_oxidized_waxed_item",
+            "item": "terra:large_copper_lantern_oxidized_waxed",
             "count": 1
         }
     }

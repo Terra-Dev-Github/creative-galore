@@ -5,7 +5,7 @@
             "entries": [
                 {
                     "type": "item",
-                    "name": "terra:torch_sconce_item",
+                    "name": "terra:torch_sconce",
                     "weight": 1,
                     "functions": [
                         {

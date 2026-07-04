@@ -1,10 +1,10 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.60",
+    "format_version": "1.26.10",
     "minecraft:item": {
         "description": {
-            "identifier": "terra:red_picture_frame_item",
+            "identifier": "terra:red_picture_frame",
             "menu_category": {
                 "group": "terra:itemGroup.name.pictureFrames",
                 "category": "items"
@@ -12,9 +12,10 @@
         },
         "components": {
             "minecraft:block_placer": {
-                "block": "terra:red_picture_frame"
-            },
-            "minecraft:icon": {
+                "block": "terra:red_picture_frame",
+                "replace_block_item": true
+			},
+			"minecraft:icon": {
                 "textures": {
                     "default": "frame_colored_red"
                 }

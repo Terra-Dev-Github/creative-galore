@@ -17,7 +17,7 @@
                 "item": "minecraft:iron_ingot"
             },
             "x": {
-                "item": "terra:honeycomb_torch_sconce_item"
+                "item": "terra:honeycomb_torch_sconce"
             }
         },
         "unlock": [
@@ -25,11 +25,11 @@
                 "item": "minecraft:iron_ingot"
             },
             {
-                "item": "terra:honeycomb_torch_sconce_item"
+                "item": "terra:honeycomb_torch_sconce"
             }
         ],
         "result": {
-            "item": "terra:large_honeycomb_lantern_item",
+            "item": "terra:large_honeycomb_lantern",
             "count": 1
         }
     }

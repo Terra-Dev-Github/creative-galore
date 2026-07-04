@@ -5,7 +5,7 @@
 			"entries": [
 				{
 					"type": "item",
-					"name": "terra:copper_torch_sconce_exposed_item",
+					"name": "terra:copper_torch_sconce_exposed",
 					"weight": 1,
 					"functions": [
 						{

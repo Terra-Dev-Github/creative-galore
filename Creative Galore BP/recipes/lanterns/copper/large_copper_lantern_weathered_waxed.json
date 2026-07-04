@@ -12,7 +12,7 @@
                 "item": "minecraft:honeycomb"
             },
             {
-                "item": "terra:large_copper_lantern_weathered_item"
+                "item": "terra:large_copper_lantern_weathered"
             }
         ],
         "unlock": [
@@ -20,11 +20,11 @@
                 "item": "minecraft:honeycomb"
             },
             {
-                "item": "terra:large_copper_lantern_weathered_item"
+                "item": "terra:large_copper_lantern_weathered"
             }
         ],
         "result": {
-            "item": "terra:large_copper_lantern_weathered_waxed_item",
+            "item": "terra:large_copper_lantern_weathered_waxed",
             "count": 1
         }
     }

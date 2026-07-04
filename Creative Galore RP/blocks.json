@@ -1,4 +1,4 @@
-	// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
 	"format_version": [
@@ -23,7 +23,6 @@
 		"sound": "bone_block"
 	},
 	"terra:bone_pillar": {
-		// skipping textures so it doesn't glitch out
 		"sound": "bone_block"
 	},
 	"terra:chiseled_bone": {
@@ -137,8 +136,10 @@
 		"textures": "cracked_sulfur_bricks_small",
 		"sound": "sulfur"
 	},
+	"terra:cracked_small_tuff_bricks": {
+		"sound": "tuff_bricks"
+	},
 	"terra:cracked_tuff_bricks": {
-		"textures": "cracked_tuff_bricks",
 		"sound": "tuff_bricks"
 	},
 	"terra:cut_polished_diorite_slab": {
@@ -158,7 +159,6 @@
 		"sound": "stone"
 	},
 	"terra:diorite_pillar": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:dripstone_bricks": {
@@ -178,7 +178,6 @@
 		"sound": "stone"
 	},
 	"terra:iron_railing": {
-		// skipping textures so it doesn't glitch out
 		"sound": "metal"
 	},
 	"terra:limestone_slab": {
@@ -401,6 +400,12 @@
 		"textures": "mossy_sandstone_bricks",
 		"sound": "stone"
 	},
+    "terra:mossy_small_tuff_brick_slab": {
+		"sound": "tuff_bricks"
+	},
+	"terra:mossy_small_tuff_bricks": {
+		"sound": "tuff_bricks"
+	},
 	"terra:mossy_smooth_stonebrick_slab": {
 		"textures": "mossy_smooth_stonebrick",
 		"sound": "stone"
@@ -506,7 +511,6 @@
 		"sound": "stone"
 	},
 	"terra:polished_stone_pillar": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:polished_stone_slab": {
@@ -562,11 +566,9 @@
 		"sound": "bamboo"
 	},
 	"terra:shoji_panel": {
-		// skipping textures so it doesn't glitch out
 		"sound": "bamboo"
 	},
 	"terra:shoji_pillar": {
-		// skipping textures so it doesn't glitch out
 		"sound": "bamboo"
 	},
     "terra:small_cinnabar_brick_slab": {
@@ -711,59 +713,45 @@
 	},
 	// Brick Indents
 	"terra:andesite_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:bone_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:diorite_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:dripstone_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:granite_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:mixed_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:nether_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:prismarine_dark_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:red_nether_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:red_sandstone_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:resin_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "resin_brick"
 	},
 	"terra:sandstone_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	"terra:schist_brick_indent": {
-		// skipping textures so it doesn't glitch out
 		"sound": "stone"
 	},
 	// Chiseled Wood
@@ -991,52 +979,76 @@
 		"textures": "mangrove_planks_crate",
 		"sound": "wood"
 	},
-	"terra:large_acacia_planks": {
-		"textures": "large_acacia_planks",
+    "terra:large_acacia_plank_slab": {
 		"sound": "wood"
 	},
-	"terra:large_bamboo_planks": {
-		"textures": "large_bamboo_planks",
+	"terra:large_acacia_planks": {
+		"sound": "wood"
+	},
+    "terra:large_bamboo_plank_slab": {
 		"sound": "bamboo_wood"
 	},
-	"terra:large_birch_planks": {
-		"textures": "large_birch_planks",
+	"terra:large_bamboo_planks": {
+		"sound": "bamboo_wood"
+	},
+    "terra:large_birch_plank_slab": {
 		"sound": "wood"
 	},
-	"terra:large_cherry_planks": {
-		"textures": "large_cherry_planks",
+	"terra:large_birch_planks": {
+		"sound": "wood"
+	},
+    "terra:large_cherry_plank_slab": {
 		"sound": "cherry_wood"
 	},
-	"terra:large_crimson_planks": {
-		"textures": "large_crimson_planks",
+	"terra:large_cherry_planks": {
+		"sound": "cherry_wood"
+	},
+    "terra:large_crimson_plank_slab": {
 		"sound": "nether_wood"
 	},
+	"terra:large_crimson_planks": {
+		"sound": "nether_wood"
+	},
+    "terra:large_dark_oak_plank_slab": {
+		"sound": "wood"
+	},
 	"terra:large_dark_oak_planks": {
-		"textures": "large_dark_oak_planks",
+		"sound": "wood"
+	},
+    "terra:large_jungle_plank_slab": {
 		"sound": "wood"
 	},
 	"terra:large_jungle_planks": {
-		"textures": "large_jungle_planks",
+		"sound": "wood"
+	},
+    "terra:large_mangrove_plank_slab": {
 		"sound": "wood"
 	},
 	"terra:large_mangrove_planks": {
-		"textures": "large_mangrove_planks",
+		"sound": "wood"
+	},
+    "terra:large_oak_plank_slab": {
 		"sound": "wood"
 	},
 	"terra:large_oak_planks": {
-		"textures": "large_oak_planks",
+		"sound": "wood"
+	},
+    "terra:large_pale_oak_plank_slab": {
 		"sound": "wood"
 	},
 	"terra:large_pale_oak_planks": {
-		"textures": "large_pale_oak_planks",
+		"sound": "wood"
+	},
+    "terra:large_spruce_plank_slab": {
 		"sound": "wood"
 	},
 	"terra:large_spruce_planks": {
-		"textures": "large_spruce_planks",
 		"sound": "wood"
 	},
+    "terra:large_warped_plank_slab": {
+		"sound": "nether_wood"
+	},
 	"terra:large_warped_planks": {
-		"textures": "large_warped_planks",
 		"sound": "nether_wood"
 	},
 	"terra:mossy_acacia_plank_slab": {
@@ -1237,181 +1249,137 @@
 	},
 	// Curtains
 	"terra:black_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:blue_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:brown_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:cyan_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:gray_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:green_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:light_blue_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:light_gray_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:lime_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:magenta_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:orange_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:pink_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:purple_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:red_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:white_curtain": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	// Lanterns
 	"terra:large_amethyst_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_exposed_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_exposed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_oxidized_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_oxidized": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_weathered_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern_weathered": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_copper_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_honeycomb_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_phantom_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_quartz_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_soul_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	"terra:large_lantern": {
-		// skipping textures so it doesn't glitch out
 		"sound": "lantern"
 	},
 	// Picture Frames
 	"terra:black_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:blue_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:brown_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:cyan_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:gray_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:green_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:light_blue_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:light_gray_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:lime_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:magenta_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:orange_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:pink_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:purple_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:red_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	"terra:white_picture_frame": {
-		// skipping textures so it doesn't glitch out
 		"sound": "cloth"
 	},
 	// Quilted Wool
@@ -2134,124 +2102,94 @@
 	},
     // Candle Sconces
 	"terra:candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:black_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:blue_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:brown_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:cyan_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:gray_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:green_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:light_blue_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:light_gray_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:lime_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:magenta_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:orange_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:pink_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:purple_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:red_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	"terra:white_candle_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "candle"
 	},
 	// Torches
 	"terra:amethyst_torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_exposed_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_exposed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_oxidized_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_oxidized": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_weathered_waxed": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce_weathered": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:copper_torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:honeycomb_torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:phantom_torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:quartz_torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:soul_torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	"terra:torch_sconce": {
-		// skipping textures so it doesn't glitch out
 		"sound": "wood"
 	},
 	// Walls

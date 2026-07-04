@@ -12,7 +12,7 @@
                 "item": "minecraft:honeycomb"
             },
             {
-                "item": "terra:copper_torch_sconce_exposed_item"
+                "item": "terra:copper_torch_sconce_exposed"
             }
         ],
         "unlock": [
@@ -20,11 +20,11 @@
                 "item": "minecraft:honeycomb"
             },
             {
-                "item": "terra:copper_torch_sconce_exposed_item"
+                "item": "terra:copper_torch_sconce_exposed"
             }
         ],
         "result": {
-            "item": "terra:copper_torch_sconce_exposed_waxed_item",
+            "item": "terra:copper_torch_sconce_exposed_waxed",
             "count": 1
         }
     }

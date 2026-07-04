@@ -1,7 +1,7 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.130",
+    "format_version": "1.26.10",
     "minecraft:block": {
         "description": {
             "identifier": "terra:green_candle_sconce",
@@ -9,9 +9,13 @@
                 "category": "none" // placed with an item
             },
             "traits": {
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                        "minecraft:block_face"
+                    ]
+                },
                 "minecraft:placement_direction": {
                     "enabled_states": [
-                        "minecraft:facing_direction",
                         "minecraft:cardinal_direction"
                     ],
                     "y_rotation_offset": 180
@@ -22,16 +26,17 @@
                     false, // nah
                     true // yea
                 ],
-                "terra:stackable": [
-                    0, // 1 candle
-                    1, // 2 candles
-                    2, // 3 candles
-                    3 // 4 candles
-                ]
+                "terra:stackable": {
+                    "values": {
+                        "min": 0,
+                        "max": 3
+                    }
+                }
             }
         },
         "permutations": [
             // lights
+            // off
             {
                 "condition": "!q.block_state('terra:toggled')",
                 "components": {
@@ -53,6 +58,7 @@
                     }
                 }
             },
+            // on
             {
                 "condition": "q.block_state('terra:toggled')",
                 "components": {
@@ -74,11 +80,15 @@
                     }
                 }
             },
-            // intercardinal rotation w/ stacking
-            // north (1 candle)
+            // stackables (loot and component + base hitboxes based on face placement)
+            // 1 candle (sides)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'north' && q.block_state('terra:stackable') == 0",
+                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 0",
                 "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -2,
@@ -101,22 +111,19 @@
                             4,
                             11,
                             6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
                         ]
                     },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
                 }
             },
-            // north (2 candles)
+            // 2 candles (sides)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'north' && q.block_state('terra:stackable') == 1",
+                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 1",
                 "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -5,
@@ -139,22 +146,19 @@
                             10,
                             11,
                             6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
                         ]
                     },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
                 }
             },
-            // north (3 candles)
+            // 3 candles (sides)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'north' && q.block_state('terra:stackable') == 2",
+                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 2",
                 "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -7,
@@ -177,21 +181,14 @@
                             14,
                             11,
                             6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
                         ]
                     },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
                 }
             },
-            // north (4 candles)
+            // 4 candles (sides)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'north' && q.block_state('terra:stackable') == 3",
+                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 3",
                 "components": {
                     "minecraft:selection_box": {
                         "origin": [
@@ -215,22 +212,19 @@
                             16,
                             12,
                             6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
                         ]
                     },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_4.json"
                 }
             },
-            // north & down (1 candle)
+            // 1 candle (down)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('terra:stackable') == 0",
+                "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 0",
                 "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -4,
@@ -255,20 +249,17 @@
                             8
                         ]
                     },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
                 }
             },
-            // north & down (2 candles)
+            // 2 candles (down)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('terra:stackable') == 1",
+                "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 1",
                 "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -5,
@@ -293,20 +284,17 @@
                             10
                         ]
                     },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
                 }
             },
-            // north & down (3 candles)
+            // 3 candles (down)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('terra:stackable') == 2",
+                "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 2",
                 "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -7,
@@ -331,1274 +319,12 @@
                             12
                         ]
                     },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
                 }
             },
-            // north & up (1 candle)
+            // 4 candles (down)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // north & up (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // north & up (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // south (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'south' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -2,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            4,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -2,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            4,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // south (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'south' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            10,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            10,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // south (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'south' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            14,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            14,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // south (4 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'south' && q.block_state('terra:stackable') == 3",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -8,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            16,
-                            12,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -8,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            16,
-                            12,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_4.json"
-                }
-            },
-            // south & down (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            16,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            16,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // south & down (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -5
-                        ],
-                        "size": [
-                            10,
-                            16,
-                            10
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -5
-                        ],
-                        "size": [
-                            10,
-                            16,
-                            10
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // south & down (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -7
-                        ],
-                        "size": [
-                            14,
-                            16,
-                            12
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -7
-                        ],
-                        "size": [
-                            14,
-                            16,
-                            12
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // south & up (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // south & up (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // south & up (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // east (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'east' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -2,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            4,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -2,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            4,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // east (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'east' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            10,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            10,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // east (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'east' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            14,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            14,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // east (4 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'east' && q.block_state('terra:stackable') == 3",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -8,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            16,
-                            12,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -8,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            16,
-                            12,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_4.json"
-                }
-            },
-            // east & down (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            16,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            16,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // east & down (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -5
-                        ],
-                        "size": [
-                            10,
-                            16,
-                            10
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -5
-                        ],
-                        "size": [
-                            10,
-                            16,
-                            10
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // east & down (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -7
-                        ],
-                        "size": [
-                            14,
-                            16,
-                            12
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -7
-                        ],
-                        "size": [
-                            14,
-                            16,
-                            12
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // east & up (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // east & up (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // east & up (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // west (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'west' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -2,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            4,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -2,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            4,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // west (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'west' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            10,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            10,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // west (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'west' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            14,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            14,
-                            11,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // west (4 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'west' && q.block_state('terra:stackable') == 3",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -8,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            16,
-                            12,
-                            6
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -8,
-                            3,
-                            2
-                        ],
-                        "size": [
-                            16,
-                            12,
-                            6
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_4.json"
-                }
-            },
-            // west & down (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            16,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            16,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // west & down (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -5
-                        ],
-                        "size": [
-                            10,
-                            16,
-                            10
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -5
-                        ],
-                        "size": [
-                            10,
-                            16,
-                            10
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // west & down (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -7
-                        ],
-                        "size": [
-                            14,
-                            16,
-                            12
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -7
-                        ],
-                        "size": [
-                            14,
-                            16,
-                            12
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-            // west & up (1 candle)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('terra:stackable') == 0",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -4,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            8,
-                            12,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
-                }
-            },
-            // west & up (2 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('terra:stackable') == 1",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -5,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            10,
-                            13,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
-                }
-            },
-            // west & up (3 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('terra:stackable') == 2",
-                "components": {
-                    "minecraft:selection_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:collision_box": {
-                        "origin": [
-                            -7,
-                            0,
-                            -4
-                        ],
-                        "size": [
-                            14,
-                            14,
-                            8
-                        ]
-                    },
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
-                }
-            },
-
-            // down (4 candles)
-            {
-                "condition": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('terra:stackable') == 3",
+                "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 3",
                 "components": {
                     "minecraft:selection_box": {
                         "origin": [
@@ -1627,9 +353,121 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_4.json"
                 }
             },
-            // up (4 candles)
+            // 1 candle (up)
             {
-                "condition": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('terra:stackable') == 3",
+                "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 0",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -4,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            8,
+                            12,
+                            8
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -4,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            8,
+                            12,
+                            8
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_1.json"
+                }
+            },
+            // 2 candles (up)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 1",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            10,
+                            13,
+                            8
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            10,
+                            13,
+                            8
+                        ]
+                    },
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (up)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            14,
+                            14,
+                            8
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            14,
+                            14,
+                            8
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_3.json"
+                }
+            },
+            // 4 candles (up)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 3",
                 "components": {
                     "minecraft:selection_box": {
                         "origin": [
@@ -1656,6 +494,111 @@
                         ]
                     },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/green_candle_sconce_4.json"
+                }
+            },
+            // cardinal directions and block faces
+            // north
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            // south 
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            // east
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
+                }
+            },
+            // west
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            // north/south (up)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south')",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            // east/west (up)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west')",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            // north/south (down)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south')",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            // east/west (down)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west')",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
                 }
             }
         ],
@@ -1664,18 +607,18 @@
             "minecraft:geometry": {
                 "identifier": "geometry.candle_sconce",
                 "bone_visibility": { // enables and disables bones according to the block states
-                    "sconce1": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('terra:stackable') == 0",
-                    "sconce1_wall": "(q.block_state('minecraft:facing_direction') == 'north' || q.block_state('minecraft:facing_direction') == 'south' || q.block_state('minecraft:facing_direction') == 'east' || q.block_state('minecraft:facing_direction') == 'west') && q.block_state('terra:stackable') == 0",
-                    "sconce1_ceiling": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('terra:stackable') == 0",
-                    "sconce2": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('terra:stackable') == 1",
-                    "sconce2_wall": "(q.block_state('minecraft:facing_direction') == 'north' || q.block_state('minecraft:facing_direction') == 'south' || q.block_state('minecraft:facing_direction') == 'east' || q.block_state('minecraft:facing_direction') == 'west') && q.block_state('terra:stackable') == 1",
-                    "sconce2_ceiling": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('terra:stackable') == 1",
-                    "sconce3": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('terra:stackable') == 2",
-                    "sconce3_wall": "(q.block_state('minecraft:facing_direction') == 'north' || q.block_state('minecraft:facing_direction') == 'south' || q.block_state('minecraft:facing_direction') == 'east' || q.block_state('minecraft:facing_direction') == 'west') && q.block_state('terra:stackable') == 2",
-                    "sconce3_ceiling": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('terra:stackable') == 2",
-                    "sconce4": "query.block_state('minecraft:facing_direction') == 'down' && q.block_state('terra:stackable') == 3",
-                    "sconce4_wall": "(q.block_state('minecraft:facing_direction') == 'north' || q.block_state('minecraft:facing_direction') == 'south' || q.block_state('minecraft:facing_direction') == 'east' || q.block_state('minecraft:facing_direction') == 'west') && q.block_state('terra:stackable') == 3",
-                    "sconce4_ceiling": "query.block_state('minecraft:facing_direction') == 'up' && q.block_state('terra:stackable') == 3"
+                    "sconce1": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 0",
+                    "sconce1_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 0",
+                    "sconce1_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 0",
+                    "sconce2": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 1",
+                    "sconce2_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 1",
+                    "sconce2_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 1",
+                    "sconce3": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 2",
+                    "sconce3_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 2",
+                    "sconce3_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 2",
+                    "sconce4": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 3",
+                    "sconce4_wall": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 3",
+                    "sconce4_ceiling": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 3"
                 }
             },
             // hardness: 0.1

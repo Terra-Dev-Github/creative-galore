@@ -29,7 +29,7 @@
             }
         ],
         "result": {
-            "item": "terra:torch_sconce_item",
+            "item": "terra:torch_sconce",
             "count": 1
         }
     }

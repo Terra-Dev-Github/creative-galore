@@ -5,7 +5,7 @@
 			"entries": [
 				{
 					"type": "item",
-					"name": "terra:copper_torch_sconce_weathered_item",
+					"name": "terra:copper_torch_sconce_weathered",
 					"weight": 1,
 					"functions": [
 						{

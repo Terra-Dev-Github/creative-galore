@@ -1,7 +1,7 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.130",
+    "format_version": "1.26.10",
     "minecraft:block": {
         "description": {
             "identifier": "terra:bamboo_bench",
@@ -32,8 +32,8 @@
             "tag:minecraft:is_axe_item_destructible": {},
             "minecraft:tick": {
                 "interval_range": [
-                    10,
-                    20
+                    5,
+                    10
                 ]
             },
             // hardness: 2
@@ -71,6 +71,11 @@
                     12,
                     10
                 ]
+            },
+            // since they 'connect' through scripts, it's better to define this
+            // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
             },
             "minecraft:geometry": {
                 "identifier": "geometry.wood_bench",
@@ -124,7 +129,9 @@
             },
             // adds block functionality
             "terra:lateral_connect": {},
-            "terra:block_sitting": {}
+            "terra:block_seat": { // custom component
+                "seat_height": 0.75
+            }
         },
         "permutations": [
             // for rotation

@@ -40,6 +40,34 @@ const excludeBlocksArray = [
 // import necessary modules from Minecraft server API
 import { system } from '@minecraft/server';
 
+/** @type { import('@minecraft/server').BlockCustomComponent }
+ * @remarks
+* Allows a block to connect to itself in the same horizontal plane.
+ * @example
+ * ```json
+ * {
+ *      "terra:self_horizontal_connections": {
+ *          "block_filter": [ // string || array
+ *              "terra:oak_table",
+ *              "terra:birch_table",
+ *              "terra:spruce_table"
+ *          ],
+ *          "accepts_connections_from": "none" // string
+ *      }
+ * }
+ * ```
+ * @param { string | string[] } block_filter
+ * The listed blocks to accept connections from.
+ * If omitted, the block this component is applied to will only connect to itself.
+ * @param { string } accepts_connections_from
+ * `"none"`(default) prevents all blocks outside of the filter from connecting.
+ * 
+ * `"walls_and_panes"`only allows walls and panes to connect to the block, preventing other blocks such as fences from connecting.
+ * @requires
+ * All of `terra:${cardinal_direction}_connect` block states to define and accept connections.
+ */
+export const selfHorizontalConnections = {};
+
 // subscribe to the 'startup' event to register custom components
 system.beforeEvents.startup.subscribe(eventData => {
     // register a custom component named terra:side_self_connect for blocks that only connect to themselves in a horizontal plane
@@ -241,31 +269,6 @@ system.beforeEvents.startup.subscribe(eventData => {
             if (aboveBlock.typeId !== 'minecraft:air' && (!fullAboveBlock || (fullAboveBlock && aboveConnects))) {
                 block.setPermutation(block.permutation.withState('terra:upper_pieces', aboveConnects ? 1 : 0));
             } else block.setPermutation(block.permutation.withState('terra:upper_pieces', 0));
-        }
-    });
-    // Register a custom component named 'terra:panel_connect' for panel blocks that only connect in a horizontal plane
-    eventData.blockComponentRegistry.registerCustomComponent('terra:panel_connect', {
-        onTick: (e) => {
-            // Destructure event data for easier access
-            const { block } = e;
-
-            // Get adjacent blocks
-            const north = block.north();
-            const east = block.east();
-            const south = block.south();
-            const west = block.west();
-
-            // Check if the adjacent block is not in the excludeBlocksArray
-            const northConnects = !excludeBlocksArray.includes(north?.typeId);
-            const eastConnects = !excludeBlocksArray.includes(east?.typeId);
-            const southConnects = !excludeBlocksArray.includes(south?.typeId);
-            const westConnects = !excludeBlocksArray.includes(west?.typeId);
-
-            // Update block states based on the presence of adjacent blocks
-            block.setPermutation(block.permutation.withState('terra:north', northConnects ? 1 : 0));
-            block.setPermutation(block.permutation.withState('terra:south', southConnects ? 1 : 0));
-            block.setPermutation(block.permutation.withState('terra:east', eastConnects ? 1 : 0));
-            block.setPermutation(block.permutation.withState('terra:west', westConnects ? 1 : 0));
         }
     })
 });

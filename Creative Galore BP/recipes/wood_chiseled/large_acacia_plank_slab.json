@@ -1,0 +1,28 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:large_acacia_plank_slab"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:large_acacia_planks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:large_acacia_planks"
+            }
+        ],
+        "result": {
+            "item": "terra:large_acacia_plank_slab",
+            "count": 3
+        }
+    }
+}

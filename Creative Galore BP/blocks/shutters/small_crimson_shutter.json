@@ -1,7 +1,7 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.130",
+    "format_version": "1.26.10",
     "minecraft:block": {
         "description": {
             "identifier": "terra:small_crimson_shutter",
@@ -76,7 +76,11 @@
                 "condition": "q.block_state('terra:open')",
                 "components": {
                     "minecraft:collision_box": false,
-                    "minecraft:geometry": {
+                    // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:geometry": {
                         "identifier": "geometry.small_shutter",
                         "bone_visibility": {
                             "small_shutter_open": true,
@@ -90,6 +94,7 @@
             // according to map item data on the mc wiki
             "minecraft:map_color": "#700200",
             "minecraft:loot": "loot_tables/blocks/shutters/small_crimson_shutter.json",
+            // adds block functionality
             "terra:on_shutter_interact": {},
             "minecraft:collision_box": {
                 "origin": [
@@ -135,6 +140,10 @@
             },
             "minecraft:destructible_by_explosion": {
                 "explosion_resistance": 3
+            },
+            // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
             },
             "minecraft:geometry": {
                 "identifier": "geometry.small_shutter",

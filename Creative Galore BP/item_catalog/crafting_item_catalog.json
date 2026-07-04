@@ -1,7 +1,5 @@
-// missing groups:
-// terracotta shingles (on stainedClay)
 {
-    "format_version": "1.21.60",
+    "format_version": "1.26.10",
     "minecraft:crafting_items_catalog": {
         "categories": [
             {
@@ -64,6 +62,7 @@
                             "terra:polished_diorite_brick_wall",
                             "terra:andesite_brick_wall",
                             "terra:polished_andesite_brick_wall",
+                            "terra:small_tuff_brick_wall",
                             "terra:schist_brick_wall",
                             "terra:polished_schist_brick_wall",
                             "terra:limestone_brick_wall",
@@ -81,7 +80,7 @@
                             "name": "minecraft:itemGroup.name.bars"
                         },
                         "items": [
-                            "terra:iron_railing_item"
+                            "terra:iron_railing"
                         ]
                     },
                     {
@@ -91,33 +90,33 @@
                         "items": [
                             // normal slabs
                             "terra:mossy_oak_plank_slab",
-                            // "terra:large_oak_plank_slab",
+                            "terra:large_oak_plank_slab",
                             "terra:tiled_oak_plank_slab",
                             "terra:mossy_spruce_plank_slab",
-                            // "terra:large_spruce_plank_slab",
+                            "terra:large_spruce_plank_slab",
                             "terra:tiled_spruce_plank_slab",
                             "terra:mossy_birch_plank_slab",
-                            // "terra:large_burch_plank_slab",
+                            "terra:large_birch_plank_slab",
                             "terra:tiled_birch_plank_slab",
                             "terra:mossy_jungle_plank_slab",
-                            // "terra:large_jungle_plank_slab",
+                            "terra:large_jungle_plank_slab",
                             "terra:tiled_jungle_plank_slab",
                             "terra:mossy_acacia_plank_slab",
-                            // "terra:large_acacia_plank_slab",
+                            "terra:large_acacia_plank_slab",
                             "terra:tiled_acacia_plank_slab",
                             "terra:mossy_dark_oak_plank_slab",
-                            // "terra:large_dark_oak_plank_slab",
+                            "terra:large_dark_oak_plank_slab",
                             "terra:tiled_dark_oak_plank_slab",
                             "terra:mossy_mangrove_plank_slab",
-                            // "terra:large_mangrove_plank_slab",
+                            "terra:large_mangrove_plank_slab",
                             "terra:tiled_mangrove_plank_slab",
                             "terra:mossy_cherry_plank_slab",
-                            // "terra:large_cherry_plank_slab",
+                            "terra:large_cherry_plank_slab",
                             "terra:tiled_cherry_plank_slab",
                             "terra:mossy_bamboo_plank_slab",
-                            // "terra:large_bamboo_plank_slab",
+                            "terra:large_bamboo_plank_slab",
                             "terra:mossy_pale_oak_plank_slab",
-                            // "terra:large_pale_oak_plank_slab",
+                            "terra:large_pale_oak_plank_slab",
                             "terra:tiled_pale_oak_plank_slab",
                             "terra:mixed_stonebrick_slab",
                             "terra:mossy_sandstone_brick_slab",
@@ -135,6 +134,9 @@
                             "terra:mossy_andesite_brick_slab",
                             "terra:polished_andesite_brick_slab",
                             "terra:mossy_polished_andesite_brick_slab",
+                            "terra:mossy_tuff_brick_slab",
+                            "terra:small_tuff_brick_slab",
+                            "terra:mossy_small_tuff_brick_slab",
                             "terra:schist_brick_slab",
                             "terra:mossy_schist_brick_slab",
                             "terra:polished_schist_brick_slab",
@@ -143,7 +145,7 @@
                             "terra:mossy_limestone_brick_slab",
                             "terra:polished_limestone_brick_slab",
                             "terra:mossy_polished_limestone_brick_slab",
-                            // "terra:dripstone_slab",
+                            "terra:dripstone_slab",
                             "terra:dripstone_brick_slab",
                             "terra:mossy_dripstone_brick_slab",
                             "terra:polished_dripstone_slab",
@@ -157,10 +159,10 @@
                             // "terra:quartz_brick_slab",
                             "terra:mossy_quartz_brick_slab",
                             "terra:mossy_crimson_plank_slab",
-                            // "terra:large_crimson_plank_slab",
+                            "terra:large_crimson_plank_slab",
                             "terra:tiled_crimson_plank_slab",
                             "terra:mossy_warped_plank_slab",
-                            // "terra:large_warped_plank_slab",
+                            "terra:large_warped_plank_slab",
                             "terra:tiled_warped_plank_slab",
                             "terra:mossy_polished_blackstone_brick_slab",
                             "terra:mossy_resin_brick_slab",
@@ -175,9 +177,10 @@
                             "terra:mossy_polished_cinnabar_brick_slab",
                             "terra:small_sulfur_brick_slab",
                             "terra:mossy_small_sulfur_brick_slab",
-                            "terra:mossy_polished_cinnabar_brick_slab",
+                            "terra:mossy_polished_sulfur_brick_slab",
                             // then the whole others go here, in order of group sorting
                             // terracotta shingles
+                            "terra:terracotta_shingle_slab",
                             "terra:white_terracotta_shingle_slab",
                             "terra:light_gray_terracotta_shingle_slab",
                             "terra:gray_terracotta_shingle_slab",
@@ -240,6 +243,11 @@
                             "terra:polished_andesite_bricks",
                             "terra:mossy_polished_andesite_bricks",
                             "terra:cracked_polished_andesite_bricks",
+                            "terra:mossy_tuff_bricks",
+                            "terra:cracked_tuff_bricks",
+                            "terra:small_tuff_bricks",
+                            "terra:mossy_small_tuff_bricks",
+                            "terra:cracked_small_tuff_bricks",
                             "terra:schist_bricks",
                             "terra:mossy_schist_bricks",
                             "terra:cracked_schist_bricks",
@@ -286,8 +294,8 @@
                             "terra:small_sulfur_bricks",
                             "terra:mossy_small_sulfur_bricks",
                             "terra:cracked_small_sulfur_bricks",
-                            "terra:mossy_polished_cinnabar_bricks",
-                            "terra:cracked_polished_cinnabar_bricks"
+                            "terra:mossy_polished_sulfur_bricks",
+                            "terra:cracked_polished_sulfur_bricks"
                         ]
                     },
                     {
@@ -301,6 +309,30 @@
                             "terra:red_sandstone_bricks",
                             "terra:mossy_red_sandstone_bricks",
                             "terra:cracked_red_sandstone_bricks"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "name": "minecraft:itemGroup.name.stainedClay"
+                        },
+                        "items": [
+                            "terra:terracotta_shingle",
+                            "terra:white_terracotta_shingle",
+                            "terra:light_gray_terracotta_shingle",
+                            "terra:gray_terracotta_shingle",
+                            "terra:black_terracotta_shingle",
+                            "terra:brown_terracotta_shingle",
+                            "terra:red_terracotta_shingle",
+                            "terra:orange_terracotta_shingle",
+                            "terra:yellow_terracotta_shingle",
+                            "terra:lime_terracotta_shingle",
+                            "terra:green_terracotta_shingle",
+                            "terra:cyan_terracotta_shingle",
+                            "terra:light_blue_terracotta_shingle",
+                            "terra:blue_terracotta_shingle",
+                            "terra:purple_terracotta_shingle",
+                            "terra:magenta_terracotta_shingle",
+                            "terra:pink_terracotta_shingle"
                         ]
                     },
                     {
@@ -565,6 +597,7 @@
                             "terra:granite_brick_indent",
                             "terra:diorite_brick_indent",
                             "terra:andesite_brick_indent",
+                            "terra:small_tuff_brick_indent",
                             "terra:small_cinnabar_brick_indent",
                             "terra:small_sulfur_brick_indent",
                             "terra:schist_brick_indent",
@@ -587,7 +620,7 @@
                             "terra:diorite_pillar",
                             "terra:shoji",
                             "terra:shoji_pillar",
-                            "terra:shoji_panel_item"
+                            "terra:shoji_panel"
                         ]
                     }
                 ]
@@ -600,20 +633,20 @@
                             "name": "minecraft:itemGroup.name.lanterns"
                         },
                         "items": [
-                            "terra:large_lantern_item",
-                            "terra:large_soul_lantern_item",
-                            "terra:large_copper_lantern_item",
-                            "terra:large_copper_lantern_exposed_item",
-                            "terra:large_copper_lantern_weathered_item",
-                            "terra:large_copper_lantern_oxidized_item",
-                            "terra:large_copper_lantern_waxed_item",
-                            "terra:large_copper_lantern_exposed_waxed_item",
-                            "terra:large_copper_lantern_weathered_waxed_item",
-                            "terra:large_copper_lantern_oxidized_waxed_item",
-                            "terra:large_phantom_lantern_item",
-                            "terra:large_amethyst_lantern_item",
-                            "terra:large_honeycomb_lantern_item",
-                            "terra:large_quartz_lantern_item"
+                            "terra:large_lantern",
+                            "terra:large_soul_lantern",
+                            "terra:large_copper_lantern",
+                            "terra:large_copper_lantern_exposed",
+                            "terra:large_copper_lantern_weathered",
+                            "terra:large_copper_lantern_oxidized",
+                            "terra:large_copper_lantern_waxed",
+                            "terra:large_copper_lantern_exposed_waxed",
+                            "terra:large_copper_lantern_weathered_waxed",
+                            "terra:large_copper_lantern_oxidized_waxed",
+                            "terra:large_phantom_lantern",
+                            "terra:large_amethyst_lantern",
+                            "terra:large_honeycomb_lantern",
+                            "terra:large_quartz_lantern"
                         ]
                     },
                     {
@@ -621,69 +654,69 @@
                             "name": "minecraft:itemGroup.name.candles"
                         },
                         "items": [
-                            "terra:candle_sconce_item",
-                            "terra:white_candle_sconce_item",
-                            "terra:orange_candle_sconce_item",
-                            "terra:magenta_candle_sconce_item",
-                            "terra:light_blue_candle_sconce_item",
-                            "terra:yellow_candle_sconce_item",
-                            "terra:lime_candle_sconce_item",
-                            "terra:pink_candle_sconce_item",
-                            "terra:gray_candle_sconce_item",
-                            "terra:light_gray_candle_sconce_item",
-                            "terra:cyan_candle_sconce_item",
-                            "terra:purple_candle_sconce_item",
-                            "terra:blue_candle_sconce_item",
-                            "terra:brown_candle_sconce_item",
-                            "terra:green_candle_sconce_item",
-                            "terra:red_candle_sconce_item",
-                            "terra:black_candle_sconce_item"
+                            "terra:candle_sconce",
+                            "terra:white_candle_sconce",
+                            "terra:orange_candle_sconce",
+                            "terra:magenta_candle_sconce",
+                            "terra:light_blue_candle_sconce",
+                            "terra:yellow_candle_sconce",
+                            "terra:lime_candle_sconce",
+                            "terra:pink_candle_sconce",
+                            "terra:gray_candle_sconce",
+                            "terra:light_gray_candle_sconce",
+                            "terra:cyan_candle_sconce",
+                            "terra:purple_candle_sconce",
+                            "terra:blue_candle_sconce",
+                            "terra:brown_candle_sconce",
+                            "terra:green_candle_sconce",
+                            "terra:red_candle_sconce",
+                            "terra:black_candle_sconce"
                         ]
                     },
                     // custom groups on this category start here
                     {
                         "group_identifier": {
-                            "icon": "terra:light_blue_picture_frame_item",
+                            "icon": "terra:light_blue_picture_frame",
                             "name": "terra:itemGroup.name.pictureFrames"
                         },
                         "items": [
-                            "terra:white_picture_frame_item",
-                            "terra:light_gray_picture_frame_item",
-                            "terra:gray_picture_frame_item",
-                            "terra:black_picture_frame_item",
-                            "terra:brown_picture_frame_item",
-                            "terra:red_picture_frame_item",
-                            "terra:orange_picture_frame_item",
-                            "terra:yellow_picture_frame_item",
-                            "terra:lime_picture_frame_item",
-                            "terra:green_picture_frame_item",
-                            "terra:cyan_picture_frame_item",
-                            "terra:light_blue_picture_frame_item",
-                            "terra:blue_picture_frame_item",
-                            "terra:purple_picture_frame_item",
-                            "terra:magenta_picture_frame_item",
-                            "terra:pink_picture_frame_item"
+                            "terra:white_picture_frame",
+                            "terra:light_gray_picture_frame",
+                            "terra:gray_picture_frame",
+                            "terra:black_picture_frame",
+                            "terra:brown_picture_frame",
+                            "terra:red_picture_frame",
+                            "terra:orange_picture_frame",
+                            "terra:yellow_picture_frame",
+                            "terra:lime_picture_frame",
+                            "terra:green_picture_frame",
+                            "terra:cyan_picture_frame",
+                            "terra:light_blue_picture_frame",
+                            "terra:blue_picture_frame",
+                            "terra:purple_picture_frame",
+                            "terra:magenta_picture_frame",
+                            "terra:pink_picture_frame"
                         ]
                     },
                     {
                         "group_identifier": {
-                            "icon": "terra:torch_sconce_item",
+                            "icon": "terra:torch_sconce",
                             "name": "terra:itemGroup.name.sconces"
                         },
                         "items": [
-                            "terra:torch_sconce_item",
-                            "terra:soul_torch_sconce_item",
-                            "terra:copper_torch_sconce_exposed_item",
-                            "terra:copper_torch_sconce_weathered_item",
-                            "terra:copper_torch_sconce_oxidized_item",
-                            "terra:copper_torch_sconce_waxed_item",
-                            "terra:copper_torch_sconce_exposed_waxed_item",
-                            "terra:copper_torch_sconce_weathered_waxed_item",
-                            "terra:copper_torch_sconce_oxidized_waxed_item",
-                            "terra:phantom_torch_sconce_item",
-                            "terra:amethyst_torch_sconce_item",
-                            "terra:honeycomb_torch_sconce_item",
-                            "terra:quartz_torch_sconce_item"
+                            "terra:torch_sconce",
+                            "terra:soul_torch_sconce",
+                            "terra:copper_torch_sconce_exposed",
+                            "terra:copper_torch_sconce_weathered",
+                            "terra:copper_torch_sconce_oxidized",
+                            "terra:copper_torch_sconce_waxed",
+                            "terra:copper_torch_sconce_exposed_waxed",
+                            "terra:copper_torch_sconce_weathered_waxed",
+                            "terra:copper_torch_sconce_oxidized_waxed",
+                            "terra:phantom_torch_sconce",
+                            "terra:amethyst_torch_sconce",
+                            "terra:honeycomb_torch_sconce",
+                            "terra:quartz_torch_sconce"
                         ]
                     }
                 ]

@@ -8,6 +8,29 @@
 // import necessary modules from Minecraft server API
 import { system } from '@minecraft/server';
 
+/** @type { import('@minecraft/server').BlockCustomComponent }
+ * @remarks
+ * Allows a block to connect to itself in the same vertical plane, based on cardinal direction.
+ * @example
+ * ```json
+ * {
+ *      "terra:self_vertical_cardinal_connections": {
+ *          "block_filter": [ // string || array
+ *              "terra:red_curtain",
+ *              "terra:green_curtain",
+ *              "terra:blue_curtain"
+ *          ]
+ *      }
+ * }
+ * ```
+ * @param { string | string[] } block_filter
+ * The listed blocks to accept connections from. Can be a string or an array.
+ * If omitted, the block this component is applied to will only connect to itself.
+ * @requires
+ * `terra:top_bit` and `terra:bottom_bit` block states to define and accept connections.
+ */
+export const verticalConnecting = {};
+
 // subscribe to the 'startup' event to register custom components
 system.beforeEvents.startup.subscribe(eventData => {
     // register a custom component named 'terra:curtain_properties' for the block behavior (vertical connecting based on cardinal direction)

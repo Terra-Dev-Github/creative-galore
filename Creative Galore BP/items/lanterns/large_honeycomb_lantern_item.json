@@ -1,10 +1,10 @@
 // This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.60",
+    "format_version": "1.26.10",
     "minecraft:item": {
         "description": {
-            "identifier": "terra:large_honeycomb_lantern_item",
+            "identifier": "terra:large_honeycomb_lantern",
             "menu_category": {
                 "category": "items",
                 "group": "minecraft:itemGroup.name.lanterns"
@@ -12,7 +12,8 @@
         },
         "components": {
             "minecraft:block_placer": {
-                "block": "terra:large_honeycomb_lantern"
+                "block": "terra:large_honeycomb_lantern",
+                "replace_block_item": true
             },
             "minecraft:icon": {
                 "textures": {
