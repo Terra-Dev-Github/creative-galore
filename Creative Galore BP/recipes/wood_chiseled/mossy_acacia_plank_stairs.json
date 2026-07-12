@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:mossy_acacia_stairs"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#  ",
+            "## ",
+            "###"
+        ],
+        "key": {
+            "#  ": {
+                "item": "terra:mossy_acacia_planks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:mossy_acacia_planks"
+            }
+        ],
+        "result": {
+            "item": "terra:mossy_acacia_stairs",
+            "count": 4
+        }
+    }
+}

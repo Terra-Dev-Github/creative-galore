@@ -92,7 +92,7 @@
         ],
         "components": {
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#FFFFFF",
+            "minecraft:map_color": [255, 255, 255],
             "minecraft:loot": "loot_tables/blocks/shutters/small_pale_oak_shutter.json",
             // adds block functionality
             "terra:on_shutter_interact": {},

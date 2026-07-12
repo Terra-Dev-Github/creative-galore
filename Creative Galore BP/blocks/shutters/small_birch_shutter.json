@@ -92,7 +92,7 @@
         ],
         "components": {
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#F7E9A3",
+            "minecraft:map_color": [247, 233, 163],
             "minecraft:loot": "loot_tables/blocks/shutters/small_birch_shutter.json",
             // adds block functionality
             "terra:on_shutter_interact": {},

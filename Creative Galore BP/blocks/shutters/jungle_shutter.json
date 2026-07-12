@@ -137,7 +137,7 @@
         ],
         "components": {
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#976D4D",
+            "minecraft:map_color": [151, 109, 77],
             "minecraft:loot": "loot_tables/blocks/shutters/jungle_shutter.json",
             // adds block functionality
             "terra:on_shutter_interact": {},

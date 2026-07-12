@@ -98,7 +98,7 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#FFFCF5",
+            "minecraft:map_color": [255, 252, 245],
             "minecraft:loot": "loot_tables/blocks/walls/polished_diorite_brick_wall.json",
             "minecraft:material_instances": {
                 "*": {

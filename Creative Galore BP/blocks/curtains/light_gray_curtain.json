@@ -17,11 +17,11 @@
                 }
             },
             "states": {
-                "terra:curtain_top": [
+                "terra:top_bit": [
                     0,
                     1
                 ],
-                "terra:curtain_bottom": [
+                "terra:bottom_bit": [
                     0,
                     1
                 ]
@@ -32,8 +32,8 @@
             // "minecraft:breathability": "air",
             "minecraft:tick": {
                 "interval_range": [
-                    10,
-                    20
+                    5,
+                    10
                 ]
             },
             "minecraft:collision_box": {
@@ -69,14 +69,20 @@
                 "explosion_resistance": 0.1
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#999999",
+            "minecraft:map_color": [153, 153, 153],
             "minecraft:loot": "loot_tables/blocks/curtains/light_gray_curtain.json",
             // since they 'connect' through scripts, it's better to define this
             // just so fence-type blocks don't get funky with it
             "minecraft:connection_rule": {
                 "accepts_connections_from": "none"
             },
-            "minecraft:geometry": "geometry.curtain",
+            "minecraft:geometry": {
+                "identifier": "geometry.curtain",
+                "bone_visibility": {
+                    "stick": "!q.block_state('terra:bottom_bit')",
+                    "curtain": true
+                }
+            },
             "minecraft:material_instances": {
                 "*": {
                     "texture": "light_gray_curtain",
@@ -85,8 +91,26 @@
                     "ambient_occlusion": true
                 }
             },
-            // adds block functionality
-            "terra:curtain_properties": {}
+            "terra:vertical_cardinal_connections": { // custom component
+                "block_filter": [
+                    "terra:black_curtain",
+                    "terra:blue_curtain",
+                    "terra:brown_curtain",
+                    "terra:cyan_curtain",
+                    "terra:gray_curtain",
+                    "terra:green_curtain",
+                    "terra:light_blue_curtain",
+                    "terra:light_gray_curtain",
+                    "terra:lime_curtain",
+                    "terra:magenta_curtain",
+                    "terra:orange_curtain",
+                    "terra:pink_curtain",
+                    "terra:purple_curtain",
+                    "terra:red_curtain",
+                    "terra:white_curtain",
+                    "terra:yellow_curtain"
+                ]
+            }
         },
         "permutations": [
             // for rotation
@@ -141,7 +165,7 @@
             // for connecting
             {
                 // default
-                "condition": "!q.block_state('terra:curtain_top') && !q.block_state('terra:curtain_bottom')",
+                "condition": "!q.block_state('terra:top_bit') && !q.block_state('terra:bottom_bit')",
                 "components": {
                     "minecraft:material_instances": {
                         "*": {
@@ -155,18 +179,12 @@
             },
             {
                 // center
-                "condition": "q.block_state('terra:curtain_top') && q.block_state('terra:curtain_bottom')",
+                "condition": "q.block_state('terra:top_bit') && q.block_state('terra:bottom_bit')",
                 "components": {
                     "minecraft:collision_box": false,
                     "minecraft:material_instances": {
                         "*": {
                             "texture": "light_gray_curtain_center",
-                            "render_method": "alpha_test",
-                            "face_dimming": true,
-                            "ambient_occlusion": true
-                        },
-                        "stick": {
-                            "texture": "empty",
                             "render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": true
@@ -176,18 +194,12 @@
             },
             {
                 // bottom
-                "condition": "!q.block_state('terra:curtain_top') && q.block_state('terra:curtain_bottom')",
+                "condition": "!q.block_state('terra:top_bit') && q.block_state('terra:bottom_bit')",
                 "components": {
                     "minecraft:collision_box": false,
                     "minecraft:material_instances": {
                         "*": {
                             "texture": "light_gray_curtain_bottom",
-                            "render_method": "alpha_test",
-                            "face_dimming": true,
-                            "ambient_occlusion": true
-                        },
-                        "stick": {
-                            "texture": "empty",
                             "render_method": "alpha_test",
                             "face_dimming": true,
                             "ambient_occlusion": true
@@ -197,7 +209,7 @@
             },
             {
                 // top
-                "condition": "q.block_state('terra:curtain_top') && !q.block_state('terra:curtain_bottom')",
+                "condition": "q.block_state('terra:top_bit') && !q.block_state('terra:bottom_bit')",
                 "components": {
                     "minecraft:material_instances": {
                         "*": {

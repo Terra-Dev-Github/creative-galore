@@ -1,0 +1,26 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:stonecutter_tiled_acacia_stairs"
+        },
+        "tags": [
+            "stonecutter"
+        ],
+        "priority": 1,
+        "ingredients": [
+            {
+                "item": "terra:tiled_acacia_planks"
+            }
+        ],
+        "unlock": [
+            {
+                "item": "terra:tiled_acacia_planks"
+            }
+        ],
+        "result": {
+            "item": "terra:tiled_acacia_stairs",
+            "count": 1
+        }
+    }
+}

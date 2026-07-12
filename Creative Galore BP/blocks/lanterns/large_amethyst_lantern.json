@@ -205,7 +205,7 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#A7A7A7",
+            "minecraft:map_color": [167, 167, 167],
             "minecraft:loot": "loot_tables/blocks/lanterns/large_amethyst_lantern.json",
             "minecraft:light_emission": 0,
             "minecraft:light_dampening": 0,

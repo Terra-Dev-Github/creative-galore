@@ -29,7 +29,7 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#D1B1A1"
+            "minecraft:map_color": [209, 177, 161]
         }
     }
 }

@@ -80,14 +80,38 @@
                     }
                 }
             },
-            // stackables (loot and component + base hitboxes based on face placement)
-            // 1 candle (sides)
+            // placement (rotation, stacking, loot, particles)
+            // 1 candle (north)
             {
-                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 0",
+                "condition": "q.block_state('minecraft:block_face') == 'north' && q.block_state('terra:stackable') == 0",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -116,13 +140,51 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_1.json"
                 }
             },
-            // 2 candles (sides)
+            // 2 candles (north)
             {
-                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 1",
+                "condition": "q.block_state('minecraft:block_face') == 'north' && q.block_state('terra:stackable') == 1",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -3,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -3,
+                            "y": 14,
+                            "z": 4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -151,13 +213,65 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
                 }
             },
-            // 3 candles (sides)
+            // 3 candles (north)
             {
-                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 2",
+                "condition": "q.block_state('minecraft:block_face') == 'north' && q.block_state('terra:stackable') == 2",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 5,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 5,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 14,
+                            "z": 4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -186,10 +300,1024 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_3.json"
                 }
             },
-            // 4 candles (sides)
+            // 4 candles (north)
             {
-                "condition": "(q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west') && q.block_state('terra:stackable') == 3",
+                "condition": "q.block_state('minecraft:block_face') == 'north' && q.block_state('terra:stackable') == 3",
                 "components": {
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 6,
+                            "y": 13,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 2,
+                            "y": 15,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -2,
+                            "y": 15,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -6,
+                            "y": 13,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 6,
+                            "y": 13,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 2,
+                            "y": 15,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -2,
+                            "y": 15,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -6,
+                            "y": 14,
+                            "z": 4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            16,
+                            12,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            16,
+                            12,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_4.json"
+                }
+            },
+            // 1 candle (south)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'south' && q.block_state('terra:stackable') == 0",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": -4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -2,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            4,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -2,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            4,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_1.json"
+                }
+            },
+            // 2 candles (south)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'south' && q.block_state('terra:stackable') == 1",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -3,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -3,
+                            "y": 14,
+                            "z": -4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -5,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            10,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            10,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (south)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'south' && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 5,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 5,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 14,
+                            "z": -4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            14,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            14,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_3.json"
+                }
+            },
+            // 4 candles (south)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'south' && q.block_state('terra:stackable') == 3",
+                "components": {
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 6,
+                            "y": 13,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 2,
+                            "y": 15,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -2,
+                            "y": 15,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -6,
+                            "y": 13,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 6,
+                            "y": 13,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 2,
+                            "y": 15,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -2,
+                            "y": 15,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -6,
+                            "y": 14,
+                            "z": -4
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            16,
+                            12,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            16,
+                            12,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_4.json"
+                }
+            },
+            // 1 candle (east)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'east' && q.block_state('terra:stackable') == 0",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 0
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -2,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            4,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -2,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            4,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_1.json"
+                }
+            },
+            // 2 candles (east)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'east' && q.block_state('terra:stackable') == 1",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": -3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": -3
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -5,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            10,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            10,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (east)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'east' && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": -5
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            14,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            14,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_3.json"
+                }
+            },
+            // 4 candles (east)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'east' && q.block_state('terra:stackable') == 3",
+                "components": {
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 13,
+                            "z": 6
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 15,
+                            "z": 2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 15,
+                            "z": -2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -4,
+                            "y": 13,
+                            "z": -6
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 13,
+                            "z": 6
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 15,
+                            "z": -2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 15,
+                            "z": -2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4,
+                            "y": 14,
+                            "z": -6
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            16,
+                            12,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            16,
+                            12,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_4.json"
+                }
+            },
+            // 1 candle (west)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'west' && q.block_state('terra:stackable') == 0",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 0
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -2,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            4,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -2,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            4,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_1.json"
+                }
+            },
+            // 2 candles (west)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'west' && q.block_state('terra:stackable') == 1",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": -3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": -3
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -5,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            10,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            10,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (west)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'west' && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": -5
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            14,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            3,
+                            2
+                        ],
+                        "size": [
+                            14,
+                            11,
+                            6
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_3.json"
+                }
+            },
+            // 4 candles (west)
+            {
+                "condition": "q.block_state('minecraft:block_face') == 'west' && q.block_state('terra:stackable') == 3",
+                "components": {
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 13,
+                            "z": 6
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 15,
+                            "z": 2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 15,
+                            "z": -2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 4,
+                            "y": 13,
+                            "z": -6
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 13,
+                            "z": 6
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 15,
+                            "z": -2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 15,
+                            "z": -2
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 4,
+                            "y": 14,
+                            "z": -6
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
                     "minecraft:selection_box": {
                         "origin": [
                             -8,
@@ -225,6 +1353,23 @@
                         "max_count": 4,
                         "sound": "place.stone"
                     },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": 0
+                        }
+                    ],
                     "minecraft:selection_box": {
                         "origin": [
                             -4,
@@ -252,13 +1397,51 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_1.json"
                 }
             },
-            // 2 candles (down)
+            // 2 candles (down north/south)
             {
-                "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 1",
+                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south') && q.block_state('terra:stackable') == 1",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -3,
+                            "y": 10,
+                            "z": -3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -3,
+                            "y": 10,
+                            "z": -3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": 3
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -287,13 +1470,225 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
                 }
             },
-            // 3 candles (down)
+            // 3 candles (down north/south)
             {
-                "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 2",
+                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south') && q.block_state('terra:stackable') == 2",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 5,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 5,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": -5
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            16,
+                            12
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            16,
+                            12
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_3.json"
+                }
+            },
+            // 2 candles (down east/west)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west') && q.block_state('terra:stackable') == 1",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -3,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": -3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -3,
+                            "y": 10,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": -3
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -5
+                        ],
+                        "size": [
+                            10,
+                            16,
+                            10
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -5
+                        ],
+                        "size": [
+                            10,
+                            16,
+                            10
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (down east/west)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west') && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 10,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 10,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 10,
+                            "z": 0
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -326,6 +1721,65 @@
             {
                 "condition": "query.block_state('minecraft:block_face') == 'down' && q.block_state('terra:stackable') == 3",
                 "components": {
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 5,
+                            "y": 10,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 10,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 5,
+                            "y": 10,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 10,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 10,
+                            "z": -5
+                        }
+                    ],
                     "minecraft:selection_box": {
                         "origin": [
                             -7,
@@ -353,6 +1807,7 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_4.json"
                 }
             },
+
             // 1 candle (up)
             {
                 "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 0",
@@ -361,6 +1816,23 @@
                         "max_count": 4,
                         "sound": "place.stone"
                     },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 12,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 12,
+                            "z": 0
+                        }
+                    ],
                     "minecraft:selection_box": {
                         "origin": [
                             -4,
@@ -388,13 +1860,52 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_1.json"
                 }
             },
-            // 2 candles (up)
+
+            // 2 candles (up north/south)
             {
-                "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 1",
+                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south') && q.block_state('terra:stackable') == 1",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 3,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -3,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -3,
+                            "y": 13,
+                            "z": 0
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -420,6 +1931,62 @@
                             8
                         ]
                     },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (up north/south)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south') && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 13,
+                            "z": 0
+                        }
+                    ],
                     "minecraft:transformation": {
                         "rotation": [
                             0,
@@ -427,16 +1994,165 @@
                             0
                         ]
                     },
-                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            14,
+                            14,
+                            8
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            14,
+                            14,
+                            8
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_3.json"
                 }
             },
-            // 3 candles (up)
+            // 2 candles (up east/west)
             {
-                "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 2",
+                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west') && q.block_state('terra:stackable') == 1",
                 "components": {
                     "terra:stackable": { // custom component
                         "max_count": 4,
                         "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": -3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": 3
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": -3
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            10,
+                            13,
+                            8
+                        ]
+                    },
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -4
+                        ],
+                        "size": [
+                            10,
+                            13,
+                            8
+                        ]
+                    },
+                    "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_2.json"
+                }
+            },
+            // 3 candles (up east/west)
+            {
+                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west') && q.block_state('terra:stackable') == 2",
+                "components": {
+                    "terra:stackable": { // custom component
+                        "max_count": 4,
+                        "sound": "place.stone"
+                    },
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 14,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": -5
+                        }
+                    ],
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
                     },
                     "minecraft:selection_box": {
                         "origin": [
@@ -469,6 +2185,65 @@
             {
                 "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 3",
                 "components": {
+                    "terra:candle_sconce_interact_events": {}, // custom component
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": -5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:candle_flame_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": -5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": 5
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -5,
+                            "y": 13,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": true,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 0,
+                            "y": 13,
+                            "z": -5
+                        }
+                    ],
                     "minecraft:selection_box": {
                         "origin": [
                             -7,
@@ -494,111 +2269,6 @@
                         ]
                     },
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/light_gray_candle_sconce_4.json"
-                }
-            },
-            // cardinal directions and block faces
-            // north
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'north'",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    }
-                }
-            },
-            // south 
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'south'",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            180,
-                            0
-                        ]
-                    }
-                }
-            },
-            // east
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'east'",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            -90,
-                            0
-                        ]
-                    }
-                }
-            },
-            // west
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'west'",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    }
-                }
-            },
-            // north/south (up)
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south')",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    }
-                }
-            },
-            // east/west (up)
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west')",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    }
-                }
-            },
-            // north/south (down)
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south')",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            0,
-                            0
-                        ]
-                    }
-                }
-            },
-            // east/west (down)
-            {
-                "condition": "query.block_state('minecraft:block_face') == 'down' && (query.block_state('minecraft:cardinal_direction') == 'east' || query.block_state('minecraft:cardinal_direction') == 'west')",
-                "components": {
-                    "minecraft:transformation": {
-                        "rotation": [
-                            0,
-                            90,
-                            0
-                        ]
-                    }
                 }
             }
         ],
@@ -629,7 +2299,7 @@
                 "explosion_resistance": 0.1
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#D87F33",
+            "minecraft:map_color": [216, 127, 51],
             "minecraft:light_emission": 0,
             "minecraft:light_dampening": 0,
             "minecraft:placement_filter": {

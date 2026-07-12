@@ -22,7 +22,7 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#D1B1A1",
+            "minecraft:map_color": [209, 177, 161],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/banded_cherry_crate.json",
             "minecraft:material_instances": {
                 "*": {

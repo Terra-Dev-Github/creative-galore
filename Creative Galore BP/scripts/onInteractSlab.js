@@ -1,6 +1,10 @@
 // This file was made by Kaiōga (@Kaioga5), and modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 
+// :: NOTES ::
+// * even though there's an existing waterloggable component, the whole interaction part cancels it out.
+// ** for this same reason, there's additional steps to waterlogging with structures.
+
 // Import necessary modules from Minecraft server API
 import { world, system, ItemStack } from '@minecraft/server';
 import { decrementStack, replaceMainhandItem } from './helperFunctions';

@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:orange_stucco_stairs"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#  ",
+            "## ",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:orange_stucco"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:orange_stucco"
+            }
+        ],
+        "result": {
+            "item": "terra:orange_stucco_stairs",
+            "count": 4
+        }
+    }
+}

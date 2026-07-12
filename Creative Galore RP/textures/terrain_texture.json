@@ -1992,6 +1992,11 @@
             ]
         },
         // Benches
+        "iron_bench": {
+            "textures": [
+                "textures/blocks/benches/iron_bench"
+            ]
+        },
         "acacia_bench_side": {
             "textures": [
                 "textures/blocks/benches/acacia_bench_side"

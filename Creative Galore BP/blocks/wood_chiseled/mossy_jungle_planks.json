@@ -22,7 +22,7 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#976D4D",
+            "minecraft:map_color": [151, 109, 77],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/mossy_jungle_planks.json",
             "minecraft:material_instances": {
                 "*": {

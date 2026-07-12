@@ -137,7 +137,7 @@
         ],
         "components": {
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#8F7748",
+            "minecraft:map_color": [143, 119, 72],
             "minecraft:loot": "loot_tables/blocks/shutters/oak_shutter.json",
             // adds block functionality
             "terra:on_shutter_interact": {},

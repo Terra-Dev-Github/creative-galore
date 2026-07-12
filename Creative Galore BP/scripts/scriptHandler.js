@@ -5,10 +5,24 @@
 import { system, world } from '@minecraft/server'
 
 // import custom components from their dedicated files
-import { stackableBlock } from './blockEvents';
+import {
+    blockSeat,
+    horizontalCardinalConnecting,
+    // horizontalDoubleBlockFormation,
+    horizontalPlaneConnecting,
+    particleEmmitter,
+    stackableBlock,
+    verticalCardinalConnecting
+} from './blockEvents';
 
 // subscribe to the 'startup' event to register custom components
-system.beforeEvents.startup.subscribe(eventData => {
+system.beforeEvents.startup.subscribe(e => {
     // register all the custom components
-    eventData.blockComponentRegistry.registerCustomComponent("terra:stackable", stackableBlock);
+    e.blockComponentRegistry.registerCustomComponent('terra:block_seat', blockSeat);
+    e.blockComponentRegistry.registerCustomComponent('terra:horizontal_cardinal_connections', horizontalCardinalConnecting);
+    // e.blockComponentRegistry.registerCustomComponent('terra:horizontal_double_block_formation', horizontalDoubleBlockFormation);
+    e.blockComponentRegistry.registerCustomComponent('terra:horizontal_plane_connections', horizontalPlaneConnecting);
+    e.blockComponentRegistry.registerCustomComponent('terra:particle_emmitter', particleEmmitter)
+    e.blockComponentRegistry.registerCustomComponent("terra:stackable", stackableBlock);
+    e.blockComponentRegistry.registerCustomComponent("terra:vertical_cardinal_connections", verticalCardinalConnecting);
 });

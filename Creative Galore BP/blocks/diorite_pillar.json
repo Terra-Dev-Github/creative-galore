@@ -92,7 +92,7 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#FFFCF5",
+            "minecraft:map_color": [255, 252, 245],
             "minecraft:loot": "loot_tables/blocks/diorite_pillar.json"
         }
     }

@@ -13,7 +13,7 @@
         ],
         "key": {
             "P": {
-                "item": "minecraft:planks"
+                "tag": "minecraft:planks"
             },
             "W": {
                 "item": "minecraft:wool:3"

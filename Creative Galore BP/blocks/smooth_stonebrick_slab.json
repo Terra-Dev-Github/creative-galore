@@ -105,7 +105,7 @@
                 "seconds_to_destroy": 7.5
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#707070",
+            "minecraft:map_color": [112, 112, 112],
             "minecraft:flammable": {
                 "catch_chance_modifier": 5,
                 "destroy_chance_modifier": 5
@@ -128,7 +128,9 @@
                 }
             },
             // adds block functionality
-            "terra:on_slab_interact": {}
+            "terra:on_slab_interact": { // custom component
+                "sound": "place.stone"
+            }
         }
     }
 }

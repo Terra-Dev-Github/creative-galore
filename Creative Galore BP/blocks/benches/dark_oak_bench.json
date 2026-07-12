@@ -17,11 +17,11 @@
                 }
             },
             "states": {
-                "terra:block_left": [
+                "terra:left_bit": [
                     0,
                     1
                 ],
-                "terra:block_right": [
+                "terra:right_bit": [
                     0,
                     1
                 ]
@@ -80,14 +80,14 @@
             "minecraft:geometry": {
                 "identifier": "geometry.wood_bench",
                 "bone_visibility": {
-                    "leg1": "q.block_state('terra:block_right') == 0",
-                    "leg2": "q.block_state('terra:block_left') == 0",
-                    "bottom_east": "q.block_state('terra:block_right') == 1",
-                    "bottom_west": "q.block_state('terra:block_left') == 1"
+                    "leg1": "!q.block_state('terra:right_bit')",
+                    "leg2": "!q.block_state('terra:left_bit')",
+                    "bottom_east": "q.block_state('terra:right_bit')",
+                    "bottom_west": "q.block_state('terra:left_bit')"
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#664C33",
+            "minecraft:map_color": [102, 76, 51],
             "minecraft:loot": "loot_tables/blocks/benches/dark_oak_bench.json",
             "minecraft:material_instances": {
                 "*": {
@@ -109,8 +109,22 @@
                     "ambient_occlusion": true
                 }
             },
-            // adds block functionality
-            "terra:lateral_connect": {},
+            "terra:horizontal_cardinal_connections": { // custom component
+                "block_filter": [
+                    "terra:acacia_bench",
+                    "terra:bamboo_bench",
+                    "terra:birch_bench",
+                    "terra:cherry_bench",
+                    "terra:crimson_bench",
+                    "terra:dark_oak_bench",
+                    "terra:jungle_bench",
+                    "terra:mangrove_bench",
+                    "terra:oak_bench",
+                    "terra:pale_oak_bench",
+                    "terra:spruce_bench",
+                    "terra:warped_bench"
+                ]
+            },
             "terra:block_seat": { // custom component
                 "seat_height": 0.75
             }
@@ -163,21 +177,6 @@
                             0
                         ]
                     }
-                }
-            },
-            // for connecting
-            {
-                // block left
-                "condition": "q.block_state('terra:block_left')",
-                "components": {
-                    "tag:terra:block_left": {}
-                }
-            },
-            {
-                // block right
-                "condition": "q.block_state('terra:block_right')",
-                "components": {
-                    "tag:terra:block_left": {}
                 }
             }
         ]

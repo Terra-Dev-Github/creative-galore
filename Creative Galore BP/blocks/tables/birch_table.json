@@ -80,16 +80,16 @@
             },
             "minecraft:geometry": {
                 "identifier": "geometry.table",
-                "bone_visibility": { // the script has the connections inverted, but it's easier to change them here for now
+                "bone_visibility": {
                     "top": true,
-                    "leg1": "!q.block_state('terra:south_connect') && !q.block_state('terra:west_connect')",
-                    "leg2": "!q.block_state('terra:south_connect') && !q.block_state('terra:east_connect')",
-                    "leg3": "!q.block_state('terra:north_connect') && !q.block_state('terra:west_connect')",
-                    "leg4": "!q.block_state('terra:north_connect') && !q.block_state('terra:east_connect')"
+                    "leg1": "!q.block_state('terra:north_connect') && !q.block_state('terra:east_connect')",
+                    "leg2": "!q.block_state('terra:north_connect') && !q.block_state('terra:west_connect')",
+                    "leg3": "!q.block_state('terra:south_connect') && !q.block_state('terra:east_connect')",
+                    "leg4": "!q.block_state('terra:south_connect') && !q.block_state('terra:west_connect')"
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#F7E9A3",
+            "minecraft:map_color": [247, 233, 163],
             "minecraft:loot": "loot_tables/blocks/tables/birch_table.json",
             "minecraft:material_instances": {
                 "*": {
@@ -111,8 +111,22 @@
                     "ambient_occlusion": true
                 }
             },
-            // adds block functionality
-            "terra:side_self_connect": {}
+            "terra:horizontal_plane_connections": { // custom component
+                "block_filter": [
+                    "terra:acacia_table",
+                    "terra:bamboo_table",
+                    "terra:birch_table",
+                    "terra:cherry_table",
+                    "terra:crimson_table",
+                    "terra:dark_oak_table",
+                    "terra:jungle_table",
+                    "terra:mangrove_table",
+                    "terra:oak_table",
+                    "terra:pale_oak_table",
+                    "terra:spruce_table",
+                    "terra:warped_table"
+                ]
+            }
         }
     }
 }

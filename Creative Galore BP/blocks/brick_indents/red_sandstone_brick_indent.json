@@ -162,7 +162,7 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/red_sandstone_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#D87F33"
+            "minecraft:map_color": [216, 127, 51]
         }
     }
 }

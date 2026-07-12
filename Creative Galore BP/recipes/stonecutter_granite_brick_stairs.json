@@ -1,0 +1,27 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:stonecutter_granite_brick_stairs"
+        },
+        "tags": [
+            "stonecutter"
+        ],
+        "priority": 1,
+        "ingredients": [
+            {
+                "item": "minecraft:stone",
+                "data": 1
+            }
+        ],
+        "unlock": [
+            {
+                "item": "minecraft:granite"
+            }
+        ],
+        "result": {
+            "item": "terra:granite_brick_stairs",
+            "count": 1
+        }
+    }
+}

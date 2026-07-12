@@ -1,0 +1,26 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:stonecutter_smooth_stonebrick_stairs"
+        },
+        "tags": [
+            "stonecutter"
+        ],
+        "priority": 1,
+        "ingredients": [
+            {
+                "item": "terra:smooth_stone_bricks"
+            }
+        ],
+        "unlock": [
+            {
+                "item": "terra:smooth_stone_bricks"
+            }
+        ],
+        "result": {
+            "item": "terra:smooth_stonebrick_stairs",
+            "count": 1
+        }
+    }
+}

@@ -22,7 +22,7 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#815631",
+            "minecraft:map_color": [129, 86, 49],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/mossy_spruce_planks.json",
             "minecraft:material_instances": {
                 "*": {

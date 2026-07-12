@@ -20,7 +20,7 @@
                 "explosion_resistance": 0.4
             },
             // according to map item data on the mc wiki
-            // "minecraft:map_color": "#F7E9A3",
+            // "minecraft:map_color": [247, 233, 163],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "shoji",

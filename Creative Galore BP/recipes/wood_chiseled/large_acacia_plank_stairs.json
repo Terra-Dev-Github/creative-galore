@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:large_acacia_stairs"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#  ",
+            "## ",
+            "###"
+        ],
+        "key": {
+            "#  ": {
+                "item": "terra:large_acacia_planks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:large_acacia_planks"
+            }
+        ],
+        "result": {
+            "item": "terra:large_acacia_stairs",
+            "count": 4
+        }
+    }
+}

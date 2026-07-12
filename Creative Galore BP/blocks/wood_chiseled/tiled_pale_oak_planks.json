@@ -22,7 +22,7 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#FFFFFF",
+            "minecraft:map_color": [255, 255, 255],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/tiled_pale_oak_planks.json",
             "minecraft:material_instances": {
                 "*": {

@@ -364,7 +364,7 @@
                 "condition": "q.block_state('terra:age_bit') == 0 && q.block_state('terra:wax_bit') == 0",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#D87F33",
+                    "minecraft:map_color": [216, 127, 51],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern.json"
                 }
             },
@@ -372,7 +372,7 @@
                 "condition": "q.block_state('terra:age_bit') == 1 && q.block_state('terra:wax_bit') == 0",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#876B62",
+                    "minecraft:map_color": [135, 107, 98],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_exposed.json"
                 }
             },
@@ -380,7 +380,7 @@
                 "condition": "q.block_state('terra:age_bit') == 2 && q.block_state('terra:wax_bit') == 0",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#3A8E8C",
+                    "minecraft:map_color": [58, 142, 140],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_weathered.json"
                 }
             },
@@ -388,7 +388,7 @@
                 "condition": "q.block_state('terra:age_bit') == 3 && q.block_state('terra:wax_bit') == 0",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#167E86",
+                    "minecraft:map_color": [22, 126, 134],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_oxidized.json"
                 }
             },
@@ -396,7 +396,7 @@
                 "condition": "q.block_state('terra:age_bit') == 0 && q.block_state('terra:wax_bit') == 1",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#D87F33",
+                    "minecraft:map_color": [216, 127, 51],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_waxed.json"
                 }
             },
@@ -404,7 +404,7 @@
                 "condition": "q.block_state('terra:age_bit') == 1 && q.block_state('terra:wax_bit') == 1",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#876B62",
+                    "minecraft:map_color": [135, 107, 98],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_exposed_waxed.json"
                 }
             },
@@ -412,7 +412,7 @@
                 "condition": "q.block_state('terra:age_bit') == 2 && q.block_state('terra:wax_bit') == 1",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#3A8E8C",
+                    "minecraft:map_color": [58, 142, 140],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_weathered_waxed.json"
                 }
             },
@@ -420,7 +420,7 @@
                 "condition": "q.block_state('terra:age_bit') == 3 && q.block_state('terra:wax_bit') == 1",
                 "components": {
                     // according to map item data on the mc wiki
-                    "minecraft:map_color": "#167E86",
+                    "minecraft:map_color": [22, 126, 134],
                     "minecraft:loot": "loot_tables/blocks/lanterns/copper/large_copper_lantern_oxidized_waxed.json"
                 }
             },
@@ -451,7 +451,7 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#167E86",
+            "minecraft:map_color": [22, 126, 134],
             "minecraft:light_emission": 0,
             "minecraft:light_dampening": 0,
             "minecraft:placement_filter": {

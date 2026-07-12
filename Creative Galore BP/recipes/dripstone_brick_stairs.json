@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:dripstone_brick_stairs"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#  ",
+            "## ",
+            "###"
+        ],
+        "key": {
+            "#  ": {
+                "item": "terra:dripstone_bricks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:dripstone_bricks"
+            }
+        ],
+        "result": {
+            "item": "terra:dripstone_brick_stairs",
+            "count": 4
+        }
+    }
+}

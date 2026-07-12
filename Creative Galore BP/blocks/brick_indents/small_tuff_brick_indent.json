@@ -162,7 +162,7 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/small_tuff_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#392923"
+            "minecraft:map_color": [57, 41, 35]
         }
     }
 }

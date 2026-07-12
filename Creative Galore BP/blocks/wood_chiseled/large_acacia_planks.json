@@ -88,7 +88,7 @@
                 "catch_chance_modifier": 5
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#D87F33",
+            "minecraft:map_color": [216, 127, 51],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/large_acacia_planks.json"
         }
     }

@@ -1,0 +1,19 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:large_mangrove_stairs"
+        },
+        "components": {
+            "minecraft:fuel": {
+                "duration": 15
+            },
+            "minecraft:block_placer": {
+                "block": "terra:large_mangrove_stairs",
+                "replace_block_item": true
+            }
+        }
+    }
+}

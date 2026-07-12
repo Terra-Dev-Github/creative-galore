@@ -22,7 +22,7 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#993333",
+            "minecraft:map_color": [153, 51, 51],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/chiseled_mangrove_planks.json",
             "minecraft:material_instances": {
                 "*": {

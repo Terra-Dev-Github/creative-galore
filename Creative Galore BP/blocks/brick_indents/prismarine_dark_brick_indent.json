@@ -162,7 +162,7 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/prismarine_dark_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#5CDBD5"
+            "minecraft:map_color": [92, 219, 213]
         }
     }
 }

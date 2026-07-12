@@ -162,7 +162,7 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/small_sulfur_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#E5E533"
+            "minecraft:map_color": [229, 229, 51]
         }
     }
 }

@@ -21,6 +21,22 @@
             {
                 "condition": "q.block_state('minecraft:block_face') == 'north'",
                 "components": {
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "terra:honeycomb_flame_particle",
+                            "x": -0.1,
+                            "y": 13.74,
+                            "z": 4
+                        },
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -0.1,
+                            "y": 13.74,
+                            "z": 4
+                        }
+                    ],
                     "minecraft:transformation": {
                         "rotation": [
                             0,
@@ -45,6 +61,22 @@
             {
                 "condition": "q.block_state('minecraft:block_face') == 'south'",
                 "components": {
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "terra:honeycomb_flame_particle",
+                            "x": -0.1,
+                            "y": 13.74,
+                            "z": -4
+                        },
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -0.1,
+                            "y": 13.74,
+                            "z": -4
+                        }
+                    ],
                     "minecraft:transformation": {
                         "rotation": [
                             0,
@@ -69,6 +101,22 @@
             {
                 "condition": "q.block_state('minecraft:block_face') == 'east'",
                 "components": {
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "terra:honeycomb_flame_particle",
+                            "x": -4.1,
+                            "y": 13.74,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": -4.1,
+                            "y": 13.74,
+                            "z": 0
+                        }
+                    ],
                     "minecraft:transformation": {
                         "rotation": [
                             0,
@@ -93,6 +141,22 @@
             {
                 "condition": "q.block_state('minecraft:block_face') == 'west'",
                 "components": {
+                    "terra:particle_emmitter": [ // custom component
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "terra:honeycomb_flame_particle",
+                            "x": 3.9,
+                            "y": 13.74,
+                            "z": 0
+                        },
+                        {
+                            "requires_toggled_state": false,
+                            "particle": "minecraft:basic_smoke_particle",
+                            "x": 3.9,
+                            "y": 13.74,
+                            "z": 0
+                        }
+                    ],
                     "minecraft:transformation": {
                         "rotation": [
                             0,
@@ -116,6 +180,22 @@
             }
         ],
         "components": {
+            "terra:particle_emmitter": [ // custom component
+                {
+                    "requires_toggled_state": false,
+                            "particle": "terra:honeycomb_flame_particle",
+                    "x": 0,
+                    "y": 11,
+                    "z": 0
+                },
+                {
+                    "requires_toggled_state": false,
+                            "particle": "minecraft:basic_smoke_particle",
+                    "x": 0,
+                    "y": 11,
+                    "z": 0
+                }
+            ],
             "minecraft:geometry": {
                 "identifier": "geometry.torch_sconce",
                 "bone_visibility": { // enables and disables bones according to the block states

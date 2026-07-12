@@ -98,7 +98,7 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#707070",
+            "minecraft:map_color": [112, 112, 112],
             "minecraft:loot": "loot_tables/blocks/walls/polished_andesite_brick_wall.json",
             "minecraft:material_instances": {
                 "*": {

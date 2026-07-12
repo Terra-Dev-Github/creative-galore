@@ -1,0 +1,19 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:tiled_oak_planks"
+        },
+        "components": {
+            "minecraft:fuel": {
+                "duration": 15
+            },
+            "minecraft:block_placer": {
+                "block": "terra:tiled_oak_planks",
+                "replace_block_item": true
+            }
+        }
+    }
+}

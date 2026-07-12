@@ -28,7 +28,7 @@ export function decrementStack(player, quantity = 1) {
  * @remarks
  * Replaces a player's held item.
  * @param { import('@minecraft/server').Player } player
- * The player entity whose item stack will decrease.
+ * The player entity whose item stack will be replaced.
  * @param { string } newItem
  * The new item that will replace the old one.
  * @param { number } quantity

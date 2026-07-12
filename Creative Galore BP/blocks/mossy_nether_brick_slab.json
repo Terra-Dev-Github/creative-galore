@@ -105,7 +105,7 @@
                 "seconds_to_destroy": 7.5
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#700200",
+            "minecraft:map_color": [112, 2, 0],
             // just so fence-type blocks don't get funky with it
             "minecraft:connection_rule": {
                 "accepts_connections_from": "none"
@@ -124,7 +124,9 @@
                 }
             },
             // adds block functionality
-            "terra:on_slab_interact": {}
+            "terra:on_slab_interact": { // custom component
+                "sound": "place.nether_brick"
+            }
         }
     }
 }

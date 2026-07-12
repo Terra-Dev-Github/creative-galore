@@ -88,7 +88,7 @@
                 "catch_chance_modifier": 5
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#815631",
+            "minecraft:map_color": [129, 86, 49],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/large_spruce_planks.json"
         }
     }
