@@ -1,29 +1,29 @@
 {
-  "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-    "identifier": "terra:pink_wool_quilted"
-    },
-
-    
-    "tags": [ "crafting_table" ],
-    "pattern": [
-      "##",
-      "##"
-    ],
-    "key": {
-      "#": {
-        "item": "minecraft:pink_wool"
-      }
-    },
-	"unlock": [
-      {
-        "item": "minecraft:pink_wool"
-      }
-    ],
-    "result": {
-      "item": "terra:pink_wool_quilted",
-      "count": 4
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:pink_wool_quilted"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "##",
+            "##"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:pink_wool"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:pink_wool"
+            }
+        ],
+        "result": {
+            "item": "terra:pink_wool_quilted",
+            "count": 4
+        }
     }
-  }
 }

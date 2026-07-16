@@ -53,7 +53,11 @@
                 "destroy_chance_modifier": 60
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [153, 153, 153],
+            "minecraft:map_color": [
+                153,
+                153,
+                153
+            ],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "wool_quilted_light_gray",

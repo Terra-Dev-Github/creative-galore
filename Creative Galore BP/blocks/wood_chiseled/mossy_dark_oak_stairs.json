@@ -49,7 +49,11 @@
                 "minecraft:is_axe_item_destructible"
             ],
             // according to map item data on the mc wiki
-            "minecraft:map_color": [102, 76, 51],
+            "minecraft:map_color": [
+                102,
+                76,
+                51
+            ],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "mossy_dark_oak_planks",

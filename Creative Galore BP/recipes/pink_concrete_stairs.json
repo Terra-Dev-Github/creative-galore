@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:pink_concrete_stairs"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#  ",
+            "## ",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:pink_concrete"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:pink_concrete"
+            }
+        ],
+        "result": {
+            "item": "terra:pink_concrete_stairs",
+            "count": 4
+        }
+    }
+}

@@ -14,8 +14,8 @@
             "minecraft:block_placer": {
                 "block": "terra:pink_picture_frame",
                 "replace_block_item": true
-			},
-			"minecraft:icon": {
+            },
+            "minecraft:icon": {
                 "textures": {
                     "default": "frame_colored_pink"
                 }

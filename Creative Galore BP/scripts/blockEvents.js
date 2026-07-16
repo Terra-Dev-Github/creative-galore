@@ -2,8 +2,8 @@
 // Do not distribute without permission.
 
 // import necessary modules from Minecraft server API and helper functions
-import { system, world, MolangVariableMap } from '@minecraft/server';
-import { decrementStack } from './helperFunctions';
+import { system, world, MolangVariableMap, BlockPermutation } from '@minecraft/server';
+import { decrementStack, nonFullBlocks } from './helperFunctions';
 
 /** @type { import('@minecraft/server').BlockCustomComponent }
  * @remarks
@@ -32,7 +32,7 @@ export const blockSeat = {
         const seatHeightModifier = (y - 0.25) + seatHeight;
         const spawnLoc = { x: x + 0.5, y: seatHeightModifier, z: z + 0.5 }
 
-        if (aboveBlock?.typeId === 'minecraft:air') {
+        if ((aboveBlock?.typeId === 'minecraft:air') && !player.isSneaking) {
             dimension.spawnEntity('terra:player_sit', spawnLoc).getComponent('minecraft:rideable').addRider(player)
         } else return;
     },
@@ -53,6 +53,85 @@ export const blockSeat = {
                 seat.getComponent('minecraft:rideable')?.ejectRiders();
             };
         }
+    }
+};
+
+/** @type { import('@minecraft/server').BlockCustomComponent }
+ * @remarks
+ * Allows a block to flip sideways before being placed based on a neighbor connection (i.e. door hinge placement).
+ * @example
+ * ```json
+ * {
+ *      "terra:door_hinge_placement": {
+ *          "double_block_filter": [ // string || array
+ *              "terra:oak_shutter",
+ *              "terra:birch_shutter",
+ *              "terra:spruce_shutter"
+ *          ]
+ *      }
+ * }
+ * ```
+ * @param { string | string[] } double_block_filter
+ * The listed blocks to accept connections from. This helps in the formation of double doors.
+ * If omitted, the block this component is applied to will only check for itself.
+ * @requires
+ * `terra:hinge_bit` and `terra:open` boolean block states to define and accept connections.
+ * 
+ * All of `minecraft:cardinal_direction` block states to define and accept connections.
+ */
+export const doorHingePlacement = {
+    onPlace: ({ block }, { params }) => {
+        // destructure event data for easier access
+        let blockFilter = [];
+        const blockFilterParam = params.double_block_filter ?? block.typeId;
+        // if an array is defined instead of a string, we let it exist, else it defaults to the block's identifier
+        if (Array.isArray(blockFilterParam)) {
+            blockFilter = blockFilterParam;
+        } else if (typeof blockFilterParam === "string") {
+            blockFilter = [blockFilterParam];
+        } else {
+            // cancel if the parameters aren't correct
+            return console.error(`Parameter "double_block_filter" is not of type string or array`);
+        };
+        // get adjacent blocks, their direction and states
+        const [north, south, east, west] = [block.north(), block.south(), block.east(), block.west()];
+        let leftBlock;
+        let rightBlock;
+        const currentStates = block.permutation.getAllStates();
+        const cardinalDir = block.permutation.getState('minecraft:cardinal_direction');
+        const hingeBit = block.permutation.getState('terra:hinge_bit');
+        const openState = block.permutation.getState('terra:open');
+        // i wish there was a better way to handle this without the mess of functions
+        if (cardinalDir === "north") {
+            leftBlock = west;
+            rightBlock = east;
+        } else if (cardinalDir === "south") {
+            leftBlock = east;
+            rightBlock = west;
+        } else if (cardinalDir === "east") {
+            leftBlock = south;
+            rightBlock = north;
+        } else if (cardinalDir === "west") {
+            leftBlock = north;
+            rightBlock = south;
+        };
+
+        const leftCD = leftBlock?.permutation.getState('minecraft:cardinal_direction');
+        const leftHB = leftBlock?.permutation.getState('terra:hinge_bit');
+        const leftOpen = leftBlock?.permutation.getState('terra:open');
+
+        // check if the left-adjacent block is in the array and if the right-adjacent block isn't a full block
+        const leftConnects = blockFilter.includes(leftBlock?.typeId);
+        const rightDeflects = nonFullBlocks(rightBlock);
+
+        // update block states based on the surrounding blocks and their states
+        if (!rightDeflects) {
+            block.setPermutation(BlockPermutation.resolve(block?.typeId, { ...currentStates, 'terra:hinge_bit': 1 }));
+        };
+
+        if (leftCD === cardinalDir && leftOpen === openState && leftHB === hingeBit) {
+            block.setPermutation(BlockPermutation.resolve(block?.typeId, { ...currentStates, 'terra:hinge_bit': 1 }));
+        };
     }
 };
 
@@ -82,84 +161,16 @@ export const blockSeat = {
 export const horizontalCardinalConnecting = {
     onTick: ({ block }, { params }) => {
         // destructure event data for easier access
+        let blockFilter = [];
         const blockFilterParam = params.block_filter ?? block.typeId;
         // if an array is defined instead of a string, we let it exist, else it defaults to the block's identifier
-        let includeBlocks;
-        const blockFilter = (blockFilterParam instanceof Array) ? includeBlocks = blockFilterParam.slice() : blockFilterParam;
-        // get adjacent blocks, their direction and states
-        const [north, south, east, west] = [block.north(), block.south(), block.east(), block.west()];
-        let leftBlock;
-        let rightBlock;
-        const cardinalDir = block?.permutation.getState('minecraft:cardinal_direction');
-        // i wish there was a better way to handle this without the mess of functions
-        if (cardinalDir === "north") {
-            leftBlock = west;
-            rightBlock = east;
-        } else if (cardinalDir === "south") {
-            leftBlock = east;
-            rightBlock = west;
-        } else if (cardinalDir === "east") {
-            leftBlock = south;
-            rightBlock = north;
-        } else if (cardinalDir === "west") {
-            leftBlock = north;
-            rightBlock = south;
-        };
-        const leftCD = leftBlock?.permutation.getState('minecraft:cardinal_direction');
-        const rightCD = rightBlock?.permutation.getState('minecraft:cardinal_direction');
-
-        // check if the adjacent block is in the array or string
-        const leftConnects = includeBlocks.includes(leftBlock?.typeId);
-        const rightConnects = includeBlocks.includes(rightBlock?.typeId);
-
-        // update block states based on the surrounding blocks and their cardinal direction
-        if (leftCD === cardinalDir) block.setPermutation(block.permutation.withState('terra:left_bit', leftConnects ? 1 : 0));
-        else block.setPermutation(block.permutation.withState('terra:left_bit', 0));
-
-        if (rightCD === cardinalDir) block.setPermutation(block.permutation.withState('terra:right_bit', rightConnects ? 1 : 0));
-        else block.setPermutation(block.permutation.withState('terra:right_bit', 0));
-    }
-};
-
-/** @type { import('@minecraft/server').BlockCustomComponent }
- * @remarks
- * Allows a block to connect as a double chest, based on cardinal direction.
- * 
- * (This is basically the same code as the component for normal benches, but will eventually be merged...)
- * @example
- * ```json
- * {
- *      "terra:horizontal_double_block_formation": {
- *          "block_tag": "terra:is_pair_connected",
- *          "block_filter": [ // string || array
- *              "terra:iron_bench",
- *              ...
- *          ]
- *      }
- * }
- * ```
- * @param { string } block_tag
- * The defined tag that the block will need to have in order to form a double block.
- * @param { string | string[] } block_filter
- * The listed blocks to accept connections from.
- * If omitted, the block this component is applied to will only connect to itself.
- * @requires
- * `terra:left_bit` and `terra:right_bit` block states to define and accept connections.
- * 
- * All of `minecraft:cardinal_direction` block states to define and accept connections.
- * @throws This function can throw errors.
- */
-const horizontalDoubleBlockFormation = { // will either export or not use
-    onTick: ({ block }, { params }) => {
-        // destructure event data for easier access
-        const tag = params.block_tag;
-        const blockFilterParam = params.block_filter ?? block.typeId;
-        // if an array is defined instead of a string, we let it exist, else it defaults to the block's identifier
-        let includeBlocks;
-        const blockFilter = (blockFilterParam instanceof Array) ? includeBlocks = blockFilterParam.slice() : blockFilterParam;
-        // cancel if the parameters aren't correct
-        if (tag === undefined || typeof tag !== "string") {
-            return console.error(`Parameter "block_tag" is not of type string`);
+        if (Array.isArray(blockFilterParam)) {
+            blockFilter = blockFilterParam;
+        } else if (typeof blockFilterParam === "string") {
+            blockFilter = [blockFilterParam];
+        } else {
+            // cancel if the parameters aren't correct
+            return console.error(`Parameter "double_block_filter" is not of type string or array`);
         };
         // get adjacent blocks, their direction and states
         const [north, south, east, west] = [block.north(), block.south(), block.east(), block.west()];
@@ -184,15 +195,15 @@ const horizontalDoubleBlockFormation = { // will either export or not use
         const rightCD = rightBlock?.permutation.getState('minecraft:cardinal_direction');
 
         // check if the adjacent block is in the array or string
-        const leftConnects = includeBlocks.includes(leftBlock?.typeId);
-        const rightConnects = includeBlocks.includes(rightBlock?.typeId);
+        const leftConnects = blockFilter.includes(leftBlock?.typeId);
+        const rightConnects = blockFilter.includes(rightBlock?.typeId);
 
         // update block states based on the surrounding blocks and their cardinal direction
-        if (leftCD === cardinalDir && !leftBlock.hasTag(tag)) block.setPermutation(block.permutation.withState('terra:left_bit', leftConnects ? 1 : 0));
-        else block.setPermutation(block.permutation.withState('terra:left_bit', 0));
-
-        if (rightCD === cardinalDir && !rightBlock.hasTag(tag)) block.setPermutation(block.permutation.withState('terra:right_bit', rightConnects ? 1 : 0));
+        if (leftCD === cardinalDir) block.setPermutation(block.permutation.withState('terra:right_bit', leftConnects ? 1 : 0));
         else block.setPermutation(block.permutation.withState('terra:right_bit', 0));
+
+        if (rightCD === cardinalDir) block.setPermutation(block.permutation.withState('terra:left_bit', rightConnects ? 1 : 0));
+        else block.setPermutation(block.permutation.withState('terra:left_bit', 0));
     }
 };
 
@@ -220,10 +231,17 @@ const horizontalDoubleBlockFormation = { // will either export or not use
 export const horizontalPlaneConnecting = {
     onTick: ({ block }, { params }) => {
         // destructure event data for easier access
+        let blockFilter = [];
         const blockFilterParam = params.block_filter ?? block.typeId;
         // if an array is defined instead of a string, we let it exist, else it defaults to the block's identifier
-        let includeBlocks;
-        const blockFilter = (blockFilterParam instanceof Array) ? includeBlocks = blockFilterParam.slice() : blockFilterParam;
+        if (Array.isArray(blockFilterParam)) {
+            blockFilter = blockFilterParam;
+        } else if (typeof blockFilterParam === "string") {
+            blockFilter = [blockFilterParam];
+        } else {
+            // cancel if the parameters aren't correct
+            return console.error(`Parameter "double_block_filter" is not of type string or array`);
+        };
         // get adjacent blocks and states
         const directions = [
             { block: block.north(), state: "terra:north_connect" },
@@ -235,7 +253,7 @@ export const horizontalPlaneConnecting = {
         // update block states based on the presence of adjacent blocks that match the one placed
         for (const dir of directions) {
             const adjacent = dir.block;
-            const adjacentConnects = includeBlocks.includes(adjacent?.typeId);
+            const adjacentConnects = blockFilter.includes(adjacent?.typeId);
             block.setPermutation(block.permutation.withState(dir.state, adjacentConnects ? 1 : 0));
         }
     }
@@ -335,11 +353,9 @@ export const particleEmmitter = {
  * `terra:stackable` block state defining all the stackable phases (starting enumerating from 0).
  */
 export const stackableBlock = {
-    onPlayerInteract: (e, { params }) => {
+    onPlayerInteract: ({ block, player, dimension }, { params }) => {
         // destructure event data for easier access
-        const { block, player, dimension } = e;
         const maxStackableCountParam = params.max_count ?? 1;
-        // adjusting to the actual code
         const maxStackableCount = maxStackableCountParam - 1;
         const sound = params.sound ?? "place.stone";
         const selectedItem = player.getComponent('equippable').getEquipment(`Mainhand`);
@@ -359,7 +375,7 @@ export const stackableBlock = {
 
 
         // if the player interacts with the matching block, the stackable count goes up
-        if (selectedItem?.typeId === block.typeId) {
+        if ((selectedItem?.typeId === block.typeId) && !player.isSneaking) {
             // only works if the current count hasn't been capped
             if (currentStackableCount <= maxStackableCount) {
                 // update block permutation to increment the block stacking
@@ -370,6 +386,75 @@ export const stackableBlock = {
                 decrementStack(player, 1)
             }
         };
+    }
+};
+
+/** @type { import('@minecraft/server').BlockCustomComponent }
+ * @remarks
+ * Allows a block to be toggled between two states when interacted with.
+ * ```json
+ * {
+ *      "terra:toggleable": [
+ *          {
+ *              "start_sound": "open.wooden_trapdoor", // string
+ *              "end_sound": "close.wooden_trapdoor", // string
+ *              "state": "terra:toggled" // string
+ *          },
+ *          {
+ *              // you can have multiple objects
+ *          }
+ *      ]
+ * }
+ * ```
+ * @param { string } start_sound
+ * The sound that the block will make when toggled to its enabled state.
+ * @param { string } end_sound
+ * The sound that the block will make when toggled back.
+ * @param { string } state
+ * The defined boolean state to check for.
+ * @throws This function can throw errors.
+ */
+export const toggleableBlock = {
+    onPlayerInteract: ({ player, block, dimension }, { params }) => {
+        for (const { start_sound, end_sound, state, required_items } of params) {
+            // cancel if the parameters aren't correct
+            if (start_sound === undefined || typeof start_sound !== "string") {
+                return console.error(`Parameter "start_sound" is not of type string`);
+            };
+            if (end_sound === undefined || typeof end_sound !== "string") {
+                return console.error(`Parameter "end_sound" is not of type string`);
+            };
+            if (state === undefined || typeof state !== "string") {
+                return console.error(`Parameter "state" is not of type string`);
+            };
+            let requiredToggleKeyFilter = [];
+            const requiredItemsParam = params.required_items ?? "none";
+            // if an array is defined instead of a string, we let it exist, else it defaults to the block's identifier
+            if (Array.isArray(requiredItemsParam)) {
+                requiredToggleKeyFilter = requiredItemsParam;
+            } else if (typeof requiredItemsParam === "string") {
+                requiredToggleKeyFilter = [requiredItemsParam];
+            } else if (requiredToggleKeyFilter === undefined) {
+                requiredToggleKeyFilter = "none";
+            } else {
+                // cancel if the parameters aren't correct
+                return console.error(`Parameter "required_items" is not of type string or array`);
+            };
+
+            // destructure event data for easier access
+            const isToggled = block.permutation.getState(state);
+            const soundPitch = isToggled ? 0.5 : 0.6;
+            const sound = isToggled ? end_sound : start_sound
+
+            // toggle the block state
+            if (!player.isSneaking) {
+                block.setPermutation(block.permutation.withState(state, !isToggled));
+                dimension.playSound(sound, block.center(), {
+                    pitch: soundPitch,
+                    volume: 0.9,
+                });
+            }
+        }
     }
 };
 
@@ -399,10 +484,17 @@ export const stackableBlock = {
 export const verticalCardinalConnecting = {
     onTick: ({ block }, { params }) => {
         // destructure event data for easier access
+        let blockFilter = [];
         const blockFilterParam = params.block_filter ?? block.typeId;
         // if an array is defined instead of a string, we let it exist, else it defaults to the block's identifier
-        let includeBlocks;
-        const blockFilter = (blockFilterParam instanceof Array) ? includeBlocks = blockFilterParam.slice() : blockFilterParam;
+        if (Array.isArray(blockFilterParam)) {
+            blockFilter = blockFilterParam;
+        } else if (typeof blockFilterParam === "string") {
+            blockFilter = [blockFilterParam];
+        } else {
+            // cancel if the parameters aren't correct
+            return console.error(`Parameter "double_block_filter" is not of type string or array`);
+        };
         // get blocks around our block and their direction
         const aboveBlock = block.above();
         const belowBlock = block.below();
@@ -411,8 +503,8 @@ export const verticalCardinalConnecting = {
         const belowCardinalDirection = belowBlock?.permutation.getState('minecraft:cardinal_direction');
 
         // check if the adjacent block is in the array or string
-        const aboveConnects = includeBlocks.includes(aboveBlock?.typeId);
-        const belowConnects = includeBlocks.includes(belowBlock?.typeId);
+        const aboveConnects = blockFilter.includes(aboveBlock?.typeId);
+        const belowConnects = blockFilter.includes(belowBlock?.typeId);
 
         // update block states based on the surrounding blocks and their cardinal direction
         if (aboveCardinalDirection === cardinalDirection) block.setPermutation(block.permutation.withState('terra:bottom_bit', aboveConnects ? 1 : 0));

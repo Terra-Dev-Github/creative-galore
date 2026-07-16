@@ -98,7 +98,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [247, 233, 163],
+            "minecraft:map_color": [
+                247,
+                233,
+                163
+            ],
             "minecraft:loot": "loot_tables/blocks/walls/polished_bone_brick_wall.json",
             "minecraft:material_instances": {
                 "*": {

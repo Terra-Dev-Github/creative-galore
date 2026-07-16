@@ -89,7 +89,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [129, 86, 49],
+            "minecraft:map_color": [
+                129,
+                86,
+                49
+            ],
             "minecraft:loot": "loot_tables/blocks/tables/spruce_table.json",
             "minecraft:material_instances": {
                 "*": {

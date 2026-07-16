@@ -1,29 +1,29 @@
 {
-  "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-    "identifier": "terra:cyan_wool_quilted"
-    },
-
-    
-    "tags": [ "crafting_table" ],
-    "pattern": [
-      "##",
-      "##"
-    ],
-    "key": {
-      "#": {
-        "item": "minecraft:cyan_wool"
-      }
-    },
-	"unlock": [
-      {
-        "item": "minecraft:cyan_wool"
-      }
-    ],
-    "result": {
-      "item": "terra:cyan_wool_quilted",
-      "count": 4
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:cyan_wool_quilted"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "##",
+            "##"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:cyan_wool"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:cyan_wool"
+            }
+        ],
+        "result": {
+            "item": "terra:cyan_wool_quilted",
+            "count": 4
+        }
     }
-  }
 }

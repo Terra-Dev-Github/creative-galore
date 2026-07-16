@@ -86,7 +86,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [58, 142, 140],
+            "minecraft:map_color": [
+                58,
+                142,
+                140
+            ],
             "minecraft:loot": "loot_tables/blocks/tables/warped_table.json",
             "minecraft:material_instances": {
                 "*": {

@@ -98,7 +98,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [153, 51, 51],
+            "minecraft:map_color": [
+                153,
+                51,
+                51
+            ],
             "minecraft:loot": "loot_tables/blocks/walls/cinnabar_brick_wall.json",
             "minecraft:material_instances": {
                 "*": {

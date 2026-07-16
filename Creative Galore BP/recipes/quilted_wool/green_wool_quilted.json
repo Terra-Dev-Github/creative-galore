@@ -1,29 +1,29 @@
 {
-  "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-    "identifier": "terra:green_wool_quilted"
-    },
-
-    
-    "tags": [ "crafting_table" ],
-    "pattern": [
-      "##",
-      "##"
-    ],
-    "key": {
-      "#": {
-        "item": "minecraft:green_wool"
-      }
-    },
-	"unlock": [
-      {
-        "item": "minecraft:green_wool"
-      }
-    ],
-    "result": {
-      "item": "terra:green_wool_quilted",
-      "count": 4
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:green_wool_quilted"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "##",
+            "##"
+        ],
+        "key": {
+            "#": {
+                "item": "minecraft:green_wool"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:green_wool"
+            }
+        ],
+        "result": {
+            "item": "terra:green_wool_quilted",
+            "count": 4
+        }
     }
-  }
 }

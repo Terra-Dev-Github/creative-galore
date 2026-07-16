@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:bamboo_chair"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "FSF",
+            "FSF"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:bamboo_slab"
+            },
+            "F": {
+                "item": "minecraft:bamboo_fence"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:bamboo_slab"
+            }
+        ],
+        "result": {
+            "item": "terra:bamboo_chair",
+            "count": 2
+        }
+    }
+}

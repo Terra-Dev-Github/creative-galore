@@ -16,7 +16,7 @@
                 },
                 {
                     "type": "item",
-                    "name": "terra:mixed_stone_brick_slab",
+                    "name": "terra:mixed_stonebrick_slab",
                     "weight": 1,
                     "functions": [
                         {

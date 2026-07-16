@@ -18,12 +18,12 @@
             },
             "states": {
                 "terra:open": [
-                    false,
-                    true
+                    0,
+                    1
                 ],
-                "terra:shutter_side": [
-                    false,
-                    true
+                "terra:hinge_bit": [
+                    0,
+                    1
                 ] // flipped
             }
         },
@@ -77,7 +77,7 @@
                 }
             },
             {
-                "condition": "q.block_state('terra:open') && !q.block_state('terra:shutter_side')",
+                "condition": "q.block_state('terra:open') && !q.block_state('terra:hinge_bit')",
                 "components": {
                     "minecraft:collision_box": {
                         "origin": [
@@ -106,7 +106,7 @@
                 }
             },
             {
-                "condition": "q.block_state('terra:open') && q.block_state('terra:shutter_side')",
+                "condition": "q.block_state('terra:open') && q.block_state('terra:hinge_bit')",
                 "components": {
                     "minecraft:collision_box": {
                         "origin": [
@@ -137,10 +137,35 @@
         ],
         "components": {
             // according to map item data on the mc wiki
-            "minecraft:map_color": [153, 51, 51],
+            "minecraft:map_color": [
+                153,
+                51,
+                51
+            ],
             "minecraft:loot": "loot_tables/blocks/shutters/mangrove_shutter.json",
-            // adds block functionality
-            "terra:on_shutter_interact": {},
+            "terra:toggleable": [ // custom component
+                {
+                    "start_sound": "open.wooden_trapdoor",
+                    "end_sound": "close.wooden_trapdoor",
+                    "state": "terra:open"
+                }
+            ],
+            "terra:door_hinge_placement": { // custom component
+                "double_block_filter": [
+                    "terra:acacia_shutter",
+                    "terra:bamboo_shutter",
+                    "terra:birch_shutter",
+                    "terra:cherry_shutter",
+                    "terra:crimson_shutter",
+                    "terra:dark_oak_shutter",
+                    "terra:jungle_shutter",
+                    "terra:mangrove_shutter",
+                    "terra:oak_shutter",
+                    "terra:pale_oak_shutter",
+                    "terra:spruce_shutter",
+                    "terra:warped_shutter"
+                ]
+            },
             "minecraft:collision_box": {
                 "origin": [
                     -8,
@@ -171,12 +196,7 @@
                     3
                 ]
             },
-            "minecraft:tick": {
-                "interval_range": [
-                    10,
-                    20
-                ]
-            },
+            
             "minecraft:destructible_by_mining": {
                 "seconds_to_destroy": 3
             },
@@ -190,10 +210,10 @@
             "minecraft:geometry": {
                 "identifier": "geometry.shutter",
                 "bone_visibility": {
-                    "shutter_open": "q.block_state('terra:open') && !q.block_state('terra:shutter_side')",
-                    "shutter_closed": "!q.block_state('terra:open') && !q.block_state('terra:shutter_side')",
-                    "shutter_open_flipped": "q.block_state('terra:open') && q.block_state('terra:shutter_side')",
-                    "shutter_closed_flipped": "!q.block_state('terra:open') && q.block_state('terra:shutter_side')"
+                    "shutter_open": "q.block_state('terra:open') && !q.block_state('terra:hinge_bit')",
+                    "shutter_closed": "!q.block_state('terra:open') && !q.block_state('terra:hinge_bit')",
+                    "shutter_open_flipped": "q.block_state('terra:open') && q.block_state('terra:hinge_bit')",
+                    "shutter_closed_flipped": "!q.block_state('terra:open') && q.block_state('terra:hinge_bit')"
                 }
             }
         }

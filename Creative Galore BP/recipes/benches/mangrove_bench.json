@@ -21,7 +21,7 @@
         },
         "unlock": [
             {
-                "item": "minecraft:mangrove_planks"
+                "item": "minecraft:mangrove_slab"
             }
         ],
         "result": {

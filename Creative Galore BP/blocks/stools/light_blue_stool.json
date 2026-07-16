@@ -23,7 +23,11 @@
             },
             "minecraft:light_dampening": 0,
             // according to map item data on the mc wiki
-            "minecraft:map_color": [102, 153, 216],
+            "minecraft:map_color": [
+                102,
+                153,
+                216
+            ],
             "minecraft:loot": "loot_tables/blocks/stools/light_blue_stool.json",
             "minecraft:material_instances": {
                 "*": {

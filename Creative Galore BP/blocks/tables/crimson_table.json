@@ -86,7 +86,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [148, 63, 97],
+            "minecraft:map_color": [
+                148,
+                63,
+                97
+            ],
             "minecraft:loot": "loot_tables/blocks/tables/crimson_table.json",
             "minecraft:material_instances": {
                 "*": {

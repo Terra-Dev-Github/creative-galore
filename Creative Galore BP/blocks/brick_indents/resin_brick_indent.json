@@ -162,7 +162,11 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/resin_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": [159, 82, 36]
+            "minecraft:map_color": [
+                159,
+                82,
+                36
+            ]
         }
     }
 }

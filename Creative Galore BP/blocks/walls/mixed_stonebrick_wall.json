@@ -98,7 +98,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [112, 112, 112],
+            "minecraft:map_color": [
+                112,
+                112,
+                112
+            ],
             "minecraft:loot": "loot_tables/blocks/walls/mixed_stonebrick_wall.json",
             "minecraft:material_instances": {
                 "*": {

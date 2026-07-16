@@ -22,7 +22,11 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [148, 63, 97],
+            "minecraft:map_color": [
+                148,
+                63,
+                97
+            ],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/mossy_crimson_planks.json",
             "minecraft:material_instances": {
                 "*": {

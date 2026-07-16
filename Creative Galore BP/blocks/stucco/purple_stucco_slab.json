@@ -105,7 +105,7 @@
                 "explosion_resistance": 4.2
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": "#7A4958",
+            "minecraft:map_color": "#895E79",
             // just so fence-type blocks don't get funky with it
             "minecraft:connection_rule": {
                 "accepts_connections_from": "none"

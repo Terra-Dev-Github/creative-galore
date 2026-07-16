@@ -87,7 +87,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [102, 76, 51],
+            "minecraft:map_color": [
+                102,
+                76,
+                51
+            ],
             "minecraft:loot": "loot_tables/blocks/benches/dark_oak_bench.json",
             "minecraft:material_instances": {
                 "*": {

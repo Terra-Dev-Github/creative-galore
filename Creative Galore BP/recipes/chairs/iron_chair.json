@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:iron_chair"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "FSF",
+            "FSF"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:iron_ingot"
+            },
+            "F": {
+                "item": "minecraft:iron_nugget"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ],
+        "result": {
+            "item": "terra:iron_chair",
+            "count": 2
+        }
+    }
+}

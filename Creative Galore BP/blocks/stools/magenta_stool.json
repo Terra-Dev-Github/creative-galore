@@ -23,7 +23,11 @@
             },
             "minecraft:light_dampening": 0,
             // according to map item data on the mc wiki
-            "minecraft:map_color": [178, 76, 216],
+            "minecraft:map_color": [
+                178,
+                76,
+                216
+            ],
             "minecraft:loot": "loot_tables/blocks/stools/magenta_stool.json",
             "minecraft:material_instances": {
                 "*": {

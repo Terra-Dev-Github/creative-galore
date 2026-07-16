@@ -540,6 +540,46 @@
     "terra:schist_brick_indent": {
         "sound": "stone"
     },
+    // Chairs
+    "terra:acacia_chair": {
+        "sound": "wood"
+    },
+    "terra:bamboo_chair": {
+        "sound": "bamboo_wood"
+    },
+    "terra:birch_chair": {
+        "sound": "wood"
+    },
+    "terra:cherry_chair": {
+        "sound": "cherry_wood"
+    },
+    "terra:crimson_chair": {
+        "sound": "nether_wood"
+    },
+    "terra:dark_oak_chair": {
+        "sound": "wood"
+    },
+    "terra:jungle_chair": {
+        "sound": "wood"
+    },
+    "terra:mangrove_chair": {
+        "sound": "wood"
+    },
+    "terra:oak_chair": {
+        "sound": "wood"
+    },
+    "terra:pale_oak_chair": {
+        "sound": "wood"
+    },
+    "terra:spruce_chair": {
+        "sound": "wood"
+    },
+    "terra:warped_chair": {
+        "sound": "nether_wood"
+    },
+    "terra:iron_chair": {
+        "sound": "metal"
+    },
     // Chiseled Wood
     "terra:acacia_planks_crate": {
         "sound": "wood"
@@ -1999,6 +2039,105 @@
         "sound": "stone"
     },
     "terra:yellow_terracotta_shingle_stairs": {
+        "sound": "stone"
+    },
+    "terra:black_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:blue_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:brown_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:cyan_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:gray_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:green_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:light_blue_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:light_gray_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:lime_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:magenta_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:orange_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:pink_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:purple_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:red_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:white_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:yellow_terracotta_stairs": {
+        "sound": "stone"
+    },
+    "terra:black_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:blue_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:brown_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:cyan_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:gray_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:green_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:light_blue_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:light_gray_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:lime_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:magenta_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:orange_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:pink_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:purple_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:red_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:white_concrete_stairs": {
+        "sound": "stone"
+    },
+    "terra:yellow_concrete_stairs": {
         "sound": "stone"
     }
 }

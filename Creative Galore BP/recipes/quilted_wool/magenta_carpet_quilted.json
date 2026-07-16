@@ -1,29 +1,29 @@
 {
-  "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-    "identifier": "terra:magenta_carpet_quilted"
-    },
-
-    
-    "tags": [ "crafting_table" ],
-    "group": "carpet",
-    "pattern": [
-      "##"
-    ],
-    "key": {
-      "#": {
-        "item": "terra:magenta_wool_quilted"
-      }
-    },
-	"unlock": [
-      {
-        "item": "terra:magenta_wool_quilted"
-      }
-    ],
-    "result": {
-      "item": "terra:magenta_carpet_quilted",
-      "count": 3
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:magenta_carpet_quilted"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpet",
+        "pattern": [
+            "##"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:magenta_wool_quilted"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:magenta_wool_quilted"
+            }
+        ],
+        "result": {
+            "item": "terra:magenta_carpet_quilted",
+            "count": 3
+        }
     }
-  }
 }

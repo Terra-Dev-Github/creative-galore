@@ -21,7 +21,7 @@
         },
         "unlock": [
             {
-                "item": "minecraft:bamboo_planks"
+                "item": "minecraft:bamboo_slab"
             }
         ],
         "result": {

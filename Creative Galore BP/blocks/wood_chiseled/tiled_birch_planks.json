@@ -22,7 +22,11 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [247, 233, 163],
+            "minecraft:map_color": [
+                247,
+                233,
+                163
+            ],
             "minecraft:loot": "loot_tables/blocks/wood_chiseled/tiled_birch_planks.json",
             "minecraft:material_instances": {
                 "*": {

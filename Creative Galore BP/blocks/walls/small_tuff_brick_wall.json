@@ -98,7 +98,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [57, 41, 35],
+            "minecraft:map_color": [
+                57,
+                41,
+                35
+            ],
             "minecraft:loot": "loot_tables/blocks/walls/small_tuff_brick_wall.json",
             "minecraft:material_instances": {
                 "*": {

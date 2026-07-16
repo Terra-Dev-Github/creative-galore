@@ -1,0 +1,29 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:phantom_torch_sconce_item",
+            "menu_category": {
+                "category": "none",
+                "is_hidden_in_commands": true
+            }
+        },
+        "components": {
+            "minecraft:block_placer": {
+                "block": "terra:phantom_torch_sconce",
+                "replace_block_item": false
+            },
+            "minecraft:icon": {
+                "textures": {
+                    "default": "phantom_torch_sconce_item"
+                }
+            },
+            "minecraft:hand_equipped": false,
+            "minecraft:display_name": {
+                "value": "§c%terra.phantom_torch_sconce\n§7%terra.recalled_product\n§9%terra.recalled_product.block_placer.desc"
+            }
+        }
+    }
+}

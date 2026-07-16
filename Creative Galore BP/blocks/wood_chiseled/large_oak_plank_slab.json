@@ -107,7 +107,11 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [143, 119, 72],
+            "minecraft:map_color": [
+                143,
+                119,
+                72
+            ],
             "minecraft:flammable": {
                 "catch_chance_modifier": 5,
                 "destroy_chance_modifier": 20

@@ -22,7 +22,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [76, 50, 35],
+            "minecraft:map_color": [
+                76,
+                50,
+                35
+            ],
             "minecraft:loot": "loot_tables/blocks/polished_dripstone.json",
             "minecraft:material_instances": {
                 "*": {

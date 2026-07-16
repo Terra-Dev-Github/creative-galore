@@ -162,7 +162,11 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/red_nether_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": [112, 2, 0]
+            "minecraft:map_color": [
+                112,
+                2,
+                0
+            ]
         }
     }
 }

@@ -21,7 +21,7 @@
         },
         "unlock": [
             {
-                "item": "minecraft:birch_planks"
+                "item": "minecraft:birch_slab"
             }
         ],
         "result": {

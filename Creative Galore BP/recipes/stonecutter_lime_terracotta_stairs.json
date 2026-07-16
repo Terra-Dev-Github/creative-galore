@@ -1,0 +1,26 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "terra:stonecutter_lime_terracotta_stairs"
+        },
+        "tags": [
+            "stonecutter"
+        ],
+        "priority": 1,
+        "ingredients": [
+            {
+                "item": "minecraft:lime_terracotta"
+            }
+        ],
+        "unlock": [
+            {
+                "item": "minecraft:lime_terracotta"
+            }
+        ],
+        "result": {
+            "item": "terra:lime_terracotta_stairs",
+            "count": 1
+        }
+    }
+}

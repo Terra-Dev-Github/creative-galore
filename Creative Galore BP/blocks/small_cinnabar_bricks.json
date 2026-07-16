@@ -22,7 +22,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [153, 51, 51],
+            "minecraft:map_color": [
+                153,
+                51,
+                51
+            ],
             "minecraft:loot": "loot_tables/blocks/small_cinnabar_bricks.json",
             "minecraft:material_instances": {
                 "*": {

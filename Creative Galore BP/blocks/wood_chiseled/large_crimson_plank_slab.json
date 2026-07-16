@@ -107,7 +107,11 @@
                 "explosion_resistance": 3
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [148, 63, 97],
+            "minecraft:map_color": [
+                148,
+                63,
+                97
+            ],
             // nether-based wood is not flammable
             // just so fence-type blocks don't get funky with it
             "minecraft:connection_rule": {

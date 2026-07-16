@@ -171,7 +171,41 @@
                             "terra:mossy_small_sulfur_brick_stairs",
                             "terra:mossy_polished_sulfur_brick_stairs",
                             // then the whole others go here, in order of group sorting
-                            // terracotta shingles
+                            // concrete
+                            "terra:white_concrete_stairs",
+                            "terra:light_gray_concrete_stairs",
+                            "terra:gray_concrete_stairs",
+                            "terra:black_concrete_stairs",
+                            "terra:brown_concrete_stairs",
+                            "terra:red_concrete_stairs",
+                            "terra:orange_concrete_stairs",
+                            "terra:yellow_concrete_stairs",
+                            "terra:lime_concrete_stairs",
+                            "terra:green_concrete_stairs",
+                            "terra:cyan_concrete_stairs",
+                            "terra:light_blue_concrete_stairs",
+                            "terra:blue_concrete_stairs",
+                            "terra:purple_concrete_stairs",
+                            "terra:magenta_concrete_stairs",
+                            "terra:pink_concrete_stairs",
+                            // terracotta & shingles
+                            "terra:terracotta_stairs",
+                            "terra:white_terracotta_stairs",
+                            "terra:light_gray_terracotta_stairs",
+                            "terra:gray_terracotta_stairs",
+                            "terra:black_terracotta_stairs",
+                            "terra:brown_terracotta_stairs",
+                            "terra:red_terracotta_stairs",
+                            "terra:orange_terracotta_stairs",
+                            "terra:yellow_terracotta_stairs",
+                            "terra:lime_terracotta_stairs",
+                            "terra:green_terracotta_stairs",
+                            "terra:cyan_terracotta_stairs",
+                            "terra:light_blue_terracotta_stairs",
+                            "terra:blue_terracotta_stairs",
+                            "terra:purple_terracotta_stairs",
+                            "terra:magenta_terracotta_stairs",
+                            "terra:pink_terracotta_stairs",
                             "terra:terracotta_shingle_stairs",
                             "terra:white_terracotta_shingle_stairs",
                             "terra:light_gray_terracotta_shingle_stairs",
@@ -637,7 +671,27 @@
                             "terra:bamboo_bench",
                             "terra:crimson_bench",
                             "terra:warped_bench"
-                            // "terra:iron_bench"
+                        ]
+                    },
+                    {
+                        "group_identifier": {
+                            "icon": "terra:iron_chair",
+                            "name": "terra:itemGroup.name.chairs"
+                        },
+                        "items": [
+                            "terra:oak_chair",
+                            "terra:spruce_chair",
+                            "terra:birch_chair",
+                            "terra:jungle_chair",
+                            "terra:acacia_chair",
+                            "terra:dark_oak_chair",
+                            "terra:mangrove_chair",
+                            "terra:cherry_chair",
+                            "terra:pale_oak_chair",
+                            "terra:bamboo_chair",
+                            "terra:crimson_chair",
+                            "terra:warped_chair",
+                            "terra:iron_chair"
                         ]
                     },
                     {

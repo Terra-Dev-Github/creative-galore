@@ -22,7 +22,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [112, 112, 112],
+            "minecraft:map_color": [
+                112,
+                112,
+                112
+            ],
             "minecraft:loot": "loot_tables/blocks/andesite_bricks.json",
             "minecraft:material_instances": {
                 "*": {

@@ -89,7 +89,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [216, 127, 51],
+            "minecraft:map_color": [
+                216,
+                127,
+                51
+            ],
             "minecraft:loot": "loot_tables/blocks/tables/acacia_table.json",
             "minecraft:material_instances": {
                 "*": {

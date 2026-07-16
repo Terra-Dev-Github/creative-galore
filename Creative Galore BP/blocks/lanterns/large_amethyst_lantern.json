@@ -205,7 +205,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [167, 167, 167],
+            "minecraft:map_color": [
+                167,
+                167,
+                167
+            ],
             "minecraft:loot": "loot_tables/blocks/lanterns/large_amethyst_lantern.json",
             "minecraft:light_emission": 0,
             "minecraft:light_dampening": 0,
@@ -220,7 +224,13 @@
                     }
                 ]
             },
-            "terra:light_interact_events": {},
+            "terra:toggleable": [ // custom component
+                {
+                    "start_sound": "random.lever_click",
+                    "end_sound": "random.lever_click",
+                    "state": "terra:toggled"
+                }
+            ],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "large_amethyst_lantern_side",

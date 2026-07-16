@@ -22,7 +22,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [151, 109, 77],
+            "minecraft:map_color": [
+                151,
+                109,
+                77
+            ],
             "minecraft:loot": "loot_tables/blocks/cracked_polished_granite_bricks.json",
             "minecraft:material_instances": {
                 "*": {

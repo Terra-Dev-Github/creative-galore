@@ -26,6 +26,56 @@ export function decrementStack(player, quantity = 1) {
 
 /**
  * @remarks
+ * Checks the block's ID to determine whether it's a non-full block (either non-solid blocks or partial solid blocks).
+ * 
+ * This is useful for situations where you need to check a neighbor block, like for connectable blocks.
+ * @param { import('@minecraft/server').Block } block
+ * The block that will be tested as a non-full block.
+ * @throws This function can throw errors.
+ */
+export function nonFullBlocks(block) {
+    const id = String(block?.typeId).toLowerCase()
+    return (
+        id.includes("air") ||
+        id.includes("amethyst_cluster") ||
+        id.includes("banner") ||
+        id.includes("bed") ||
+        id.includes("button") ||
+        id.includes("cake") ||
+        id.includes("candle") ||
+        id.includes("carpet") ||
+        id.includes("chain") ||
+        id.includes("crop") ||
+        id.includes("deadbush") ||
+        id.includes("door") ||
+        id.includes("fern") ||
+        id.includes("flower") ||
+        id.includes("head") ||
+        id.includes("kelp") ||
+        id.includes("ladder") ||
+        id.includes("lantern") ||
+        id.includes("lever") ||
+        id.includes("pane") ||
+        id.includes("pointed_dripstone") ||
+        id.includes("pressure_plate") ||
+        id.includes("rail") ||
+        id.includes("rod") ||
+        id.includes("sapling") ||
+        id.includes("scaffolding") ||
+        id.includes("seagrass") ||
+        id.includes("short_grass") ||
+        id.includes("sign") ||
+        id.includes("skull") ||
+        id.includes("slab") ||
+        id.includes("tall_grass") ||
+        id.includes("torch") ||
+        id.includes("trapdoor") ||
+        id.includes("vine")
+    );
+};
+
+/**
+ * @remarks
  * Replaces a player's held item.
  * @param { import('@minecraft/server').Player } player
  * The player entity whose item stack will be replaced.

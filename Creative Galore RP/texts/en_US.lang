@@ -3,16 +3,34 @@
 pack.name=Creative Galore - Resources
 pack.description=A small-time pack about building, furniture and creativity. | © 2026, TERRA
 
-terra.version.beta=TERRA Team's Creative Galore v1.2.0 [BETA_03]
+terra.version.beta=TERRA Team's Creative Galore v1.2.0 [rc_1]
 
 ## US - GB
 ## Chiseled > Chiselled
 ## Gray > Grey
 ## Oxidized > Oxidised
 
+## recalled item localization keys
+terra.amethyst_torch_sconce.recalled=Amethyst Torch Sconce*
+terra.honeycomb_torch_sconce.recalled=Large Honeycomb Lantern*
+terra.large_amethyst_lantern.recalled=Large Amethyst Lantern*
+terra.large_honeycomb_lantern.recalled=Large Honeycomb Lantern*
+terra.large_lantern.recalled=Large Lantern*
+terra.large_phantom_lantern.recalled=Large Phantom Lantern*
+terra.large_quartz_lantern.recalled=Large Quartz Lantern*
+terra.large_soul_lantern.recalled=Large Soul Lantern*
+terra.phantom_torch_sconce.recalled=Phantom Torch Sconce*
+terra.quartz_torch_sconce.recalled=Quartz Torch Sconce*
+terra.soul_torch_sconce.recalled=Soul Torch Sconce*
+terra.torch_sconce.recalled=Torch Sconce*
+terra.recalled_product=*RECALLED PRODUCT
+terra.recalled_product.block_placer.desc=Place and mine to repair
+##
+
 terra:itemGroup.name.chiseledPlanks=Chiseled Planks
 terra:itemGroup.name.tables=Tables
 terra:itemGroup.name.benches=Benches
+terra:itemGroup.name.chairs=Chairs
 terra:itemGroup.name.shutters=Shutters
 terra:itemGroup.name.curtains=Curtains
 terra:itemGroup.name.stools=Stools
@@ -171,14 +189,17 @@ tile.terra:polished_limestone_brick_slab.name=Polished Limestone Brick Slab
 tile.terra:polished_limestone_brick_stairs.name=Polished Limestone Brick Stairs
 tile.terra:polished_limestone_bricks.name=Polished Limestone Bricks
 tile.terra:polished_limestone_slab.name=Polished Limestone Slab
+tile.terra:polished_limestone_stairs.name=Polished Limestone Stairs
 tile.terra:polished_schist.name=Polished Schist
 tile.terra:polished_schist_brick_slab.name=Polished Schist Brick Slab
 tile.terra:polished_schist_brick_stairs.name=Polished Schist Brick Stairs
 tile.terra:polished_schist_bricks.name=Polished Schist Bricks
 tile.terra:polished_schist_slab.name=Polished Schist Slab
+tile.terra:polished_schist_stairs.name=Polished Schist Stairs
 tile.terra:polished_stone.name=Polished Stone
 tile.terra:polished_stone_pillar.name=Polished Stone Pillar
 tile.terra:polished_stone_slab.name=Polished Stone Slab
+tile.terra:polished_stone_stairs.name=Polished Stone Stairs
 tile.terra:polished_sulfur_brick_stairs.name=Polished Sulfur Brick Stairs
 tile.terra:red_sandstone_brick_slab.name=Red Sandstone Brick Slab
 tile.terra:red_sandstone_brick_stairs.name=Red Sandstone Brick Stairs
@@ -192,6 +213,7 @@ tile.terra:schist_brick_slab.name=Schist Brick Slab
 tile.terra:schist_brick_stairs.name=Schist Brick Stairs
 tile.terra:schist_bricks.name=Schist Bricks
 tile.terra:schist_slab.name=Schist Slab
+tile.terra:schist_stairs.name=Schist Stairs
 tile.terra:shoji.name=Shoji
 tile.terra:shoji_panel.name=Shoji Panel
 tile.terra:shoji_pillar.name=Shoji Pillar
@@ -206,6 +228,7 @@ tile.terra:small_tuff_brick_stairs.name=Tuff Brick Stairs
 tile.terra:small_tuff_bricks.name=Tuff Bricks
 tile.terra:smooth_diorite.name=Smooth Diorite
 tile.terra:smooth_diorite_slab.name=Smooth Diorite Slab
+tile.terra:smooth_diorite_stairs.name=Smooth Diorite Stairs
 tile.terra:smooth_stone_bricks.name=Smooth Stone Bricks
 tile.terra:smooth_stonebrick_slab.name=Smooth Stone Brick Slab
 tile.terra:smooth_stonebrick_stairs.name=Smooth Stone Brick Stairs
@@ -252,6 +275,7 @@ tile.terra:mossy_bone_brick_slab.name=Mossy Bone Brick Slab
 tile.terra:mossy_bone_brick_stairs.name=Mossy Bone Brick Stairs
 tile.terra:mossy_bone_bricks.name=Mossy Bone Bricks
 tile.terra:mossy_brick_slab.name=Mossy Brick Slab
+tile.terra:mossy_brick_stairs.name=Mossy Brick Stairs
 tile.terra:mossy_bricks.name=Mossy Bricks
 tile.terra:mossy_diorite_brick_slab.name=Mossy Diorite Brick Slab
 tile.terra:mossy_diorite_brick_stairs.name=Mossy Diorite Brick Stairs
@@ -577,7 +601,19 @@ tile.terra:pale_oak_bench.name=Pale Oak Bench
 tile.terra:spruce_bench.name=Spruce Bench
 tile.terra:warped_bench.name=Warped Bench
 
-tile.terra:iron_bench.name=Iron Bench
+tile.terra:acacia_chair.name=Acacia Chair
+tile.terra:bamboo_chair.name=Bamboo Chair
+tile.terra:birch_chair.name=Birch Chair
+tile.terra:cherry_chair.name=Cherry Chair
+tile.terra:crimson_chair.name=Crimson Chair
+tile.terra:dark_oak_chair.name=Dark Oak Chair
+tile.terra:jungle_chair.name=Jungle Chair
+tile.terra:mangrove_chair.name=Mangrove Chair
+tile.terra:oak_chair.name=Oak Chair
+tile.terra:pale_oak_chair.name=Pale Oak Chair
+tile.terra:spruce_chair.name=Spruce Chair
+tile.terra:warped_chair.name=Warped Chair
+tile.terra:iron_chair.name=Iron Chair
 
 tile.terra:acacia_shutter.name=Acacia Shutter
 tile.terra:bamboo_shutter.name=Bamboo Shutter
@@ -772,3 +808,38 @@ tile.terra:white_terracotta_shingle_stairs.name=White Terracotta Shingle Stairs
 tile.terra:yellow_terracotta_shingle.name=Yellow Terracotta Shingle
 tile.terra:yellow_terracotta_shingle_slab.name=Yellow Terracotta Shingle Slab
 tile.terra:yellow_terracotta_shingle_stairs.name=Yellow Terracotta Shingle Stairs
+
+tile.terra:black_terracotta_stairs.name=Black Terracotta Stairs
+tile.terra:blue_terracotta_stairs.name=Blue Terracotta Stairs
+tile.terra:brown_terracotta_stairs.name=Brown Terracotta Stairs
+tile.terra:cyan_terracotta_stairs.name=Cyan Terracotta Stairs
+tile.terra:gray_terracotta_stairs.name=Gray Terracotta Stairs
+tile.terra:green_terracotta_stairs.name=Green Terracotta Stairs
+tile.terra:light_blue_terracotta_stairs.name=Light Blue Terracotta Stairs
+tile.terra:light_gray_terracotta_stairs.name=Light Gray Terracotta Stairs
+tile.terra:lime_terracotta_stairs.name=Lime Terracotta Stairs
+tile.terra:magenta_terracotta_stairs.name=Magenta Terracotta Stairs
+tile.terra:orange_terracotta_stairs.name=Orange Terracotta Stairs
+tile.terra:pink_terracotta_stairs.name=Pink Terracotta Stairs
+tile.terra:purple_terracotta_stairs.name=Purple Terracotta Stairs
+tile.terra:red_terracotta_stairs.name=Red Terracotta Stairs
+tile.terra:terracotta_stairs.name=Terracotta Stairs
+tile.terra:white_terracotta_stairs.name=White Terracotta Stairs
+tile.terra:yellow_terracotta_stairs.name=Yellow Terracotta Stairs
+
+tile.terra:black_concrete_stairs.name=Black Concrete Stairs
+tile.terra:blue_concrete_stairs.name=Blue Concrete Stairs
+tile.terra:brown_concrete_stairs.name=Brown Concrete Stairs
+tile.terra:cyan_concrete_stairs.name=Cyan Concrete Stairs
+tile.terra:gray_concrete_stairs.name=Gray Concrete Stairs
+tile.terra:green_concrete_stairs.name=Green Concrete Stairs
+tile.terra:light_blue_concrete_stairs.name=Light Blue Concrete Stairs
+tile.terra:light_gray_concrete_stairs.name=Light Gray Concrete Stairs
+tile.terra:lime_concrete_stairs.name=Lime Concrete Stairs
+tile.terra:magenta_concrete_stairs.name=Magenta Concrete Stairs
+tile.terra:orange_concrete_stairs.name=Orange Concrete Stairs
+tile.terra:pink_concrete_stairs.name=Pink Concrete Stairs
+tile.terra:purple_concrete_stairs.name=Purple Concrete Stairs
+tile.terra:red_concrete_stairs.name=Red Concrete Stairs
+tile.terra:white_concrete_stairs.name=White Concrete Stairs
+tile.terra:yellow_concrete_stairs.name=Yellow Concrete Stairs

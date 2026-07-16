@@ -4,7 +4,10 @@
     "format_version": "1.26.10",
     "minecraft:item": {
         "description": {
-            "identifier": "terra:dark_oak_planks_crate"
+            "identifier": "terra:dark_oak_planks_crate",
+            "menu_category": {
+                "category": "construction"
+            }
         },
         "components": {
             "minecraft:fuel": {
@@ -13,6 +16,9 @@
             "minecraft:block_placer": {
                 "block": "terra:dark_oak_planks_crate",
                 "replace_block_item": true
+            },
+            "minecraft:display_name": {
+                "value": "tile.terra:dark_oak_planks_crate.name"
             }
         }
     }

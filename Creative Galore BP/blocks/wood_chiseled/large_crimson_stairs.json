@@ -45,7 +45,11 @@
                 "minecraft:is_axe_item_destructible"
             ],
             // according to map item data on the mc wiki
-            "minecraft:map_color": [148, 63, 97],
+            "minecraft:map_color": [
+                148,
+                63,
+                97
+            ],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "large_crimson_planks",

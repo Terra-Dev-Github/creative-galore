@@ -23,7 +23,11 @@
             },
             "minecraft:light_dampening": 0,
             // according to map item data on the mc wiki
-            "minecraft:map_color": [76, 127, 153],
+            "minecraft:map_color": [
+                76,
+                127,
+                153
+            ],
             "minecraft:loot": "loot_tables/blocks/stools/cyan_stool.json",
             "minecraft:material_instances": {
                 "*": {

@@ -69,7 +69,11 @@
                 "explosion_resistance": 0.1
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [51, 76, 178],
+            "minecraft:map_color": [
+                51,
+                76,
+                178
+            ],
             "minecraft:loot": "loot_tables/blocks/curtains/blue_curtain.json",
             // since they 'connect' through scripts, it's better to define this
             // just so fence-type blocks don't get funky with it

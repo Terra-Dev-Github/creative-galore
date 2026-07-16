@@ -22,7 +22,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [25, 25, 25],
+            "minecraft:map_color": [
+                25,
+                25,
+                25
+            ],
             "minecraft:loot": "loot_tables/blocks/mossy_polished_blackstone_bricks.json",
             "minecraft:material_instances": {
                 "*": {

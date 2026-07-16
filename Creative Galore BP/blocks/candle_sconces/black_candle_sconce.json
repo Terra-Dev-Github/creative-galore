@@ -26,7 +26,12 @@
                     false, // nah
                     true // yea
                 ],
-                "terra:stackable": [0, 1, 2, 3]
+                "terra:stackable": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
             }
         },
         "permutations": [
@@ -1802,7 +1807,6 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/black_candle_sconce_4.json"
                 }
             },
-
             // 1 candle (up)
             {
                 "condition": "query.block_state('minecraft:block_face') == 'up' && q.block_state('terra:stackable') == 0",
@@ -1855,7 +1859,6 @@
                     "minecraft:loot": "loot_tables/blocks/candle_sconces/black_candle_sconce_1.json"
                 }
             },
-
             // 2 candles (up north/south)
             {
                 "condition": "query.block_state('minecraft:block_face') == 'up' && (query.block_state('minecraft:cardinal_direction') == 'north' || query.block_state('minecraft:cardinal_direction') == 'south') && q.block_state('terra:stackable') == 1",
@@ -2294,7 +2297,11 @@
                 "explosion_resistance": 0.1
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [216, 127, 51],
+            "minecraft:map_color": [
+                216,
+                127,
+                51
+            ],
             "minecraft:light_emission": 0,
             "minecraft:light_dampening": 0,
             "minecraft:placement_filter": {

@@ -183,14 +183,14 @@
             "terra:particle_emmitter": [ // custom component
                 {
                     "requires_toggled_state": false,
-                            "particle": "minecraft:blue_flame_particle",
+                    "particle": "minecraft:blue_flame_particle",
                     "x": 0,
                     "y": 11,
                     "z": 0
                 },
                 {
                     "requires_toggled_state": false,
-                            "particle": "minecraft:basic_smoke_particle",
+                    "particle": "minecraft:basic_smoke_particle",
                     "x": 0,
                     "y": 11,
                     "z": 0

@@ -162,7 +162,11 @@
             },
             "minecraft:loot": "loot_tables/blocks/brick_indents/andesite_brick_indent.json",
             // according to map item data on the mc wiki
-            "minecraft:map_color": [112, 112, 112]
+            "minecraft:map_color": [
+                112,
+                112,
+                112
+            ]
         }
     }
 }

@@ -18,8 +18,8 @@
             },
             "states": {
                 "terra:open": [
-                    false,
-                    true
+                    0,
+                    1
                 ]
             }
         },
@@ -77,10 +77,10 @@
                 "components": {
                     "minecraft:collision_box": false,
                     // just so fence-type blocks don't get funky with it
-            "minecraft:connection_rule": {
-                "accepts_connections_from": "none"
-            },
-            "minecraft:geometry": {
+                    "minecraft:connection_rule": {
+                        "accepts_connections_from": "none"
+                    },
+                    "minecraft:geometry": {
                         "identifier": "geometry.small_shutter",
                         "bone_visibility": {
                             "small_shutter_open": true,
@@ -92,10 +92,19 @@
         ],
         "components": {
             // according to map item data on the mc wiki
-            "minecraft:map_color": [143, 119, 72],
+            "minecraft:map_color": [
+                143,
+                119,
+                72
+            ],
             "minecraft:loot": "loot_tables/blocks/shutters/small_oak_shutter.json",
-            // adds block functionality
-            "terra:on_shutter_interact": {},
+            "terra:toggleable": [ // custom component
+                {
+                    "start_sound": "open.wooden_trapdoor",
+                    "end_sound": "close.wooden_trapdoor",
+                    "state": "terra:open"
+                }
+            ],
             "minecraft:collision_box": {
                 "origin": [
                     -8,
@@ -129,12 +138,7 @@
                     3
                 ]
             },
-            "minecraft:tick": {
-                "interval_range": [
-                    10,
-                    20
-                ]
-            },
+            
             "minecraft:destructible_by_mining": {
                 "seconds_to_destroy": 3
             },

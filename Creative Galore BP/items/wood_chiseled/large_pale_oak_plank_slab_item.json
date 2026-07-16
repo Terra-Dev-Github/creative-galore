@@ -4,7 +4,10 @@
     "format_version": "1.26.10",
     "minecraft:item": {
         "description": {
-            "identifier": "terra:large_pale_oak_plank_slab"
+            "identifier": "terra:large_pale_oak_plank_slab",
+            "menu_category": {
+                "category": "construction"
+            }
         },
         "components": {
             "minecraft:fuel": {
@@ -13,6 +16,9 @@
             "minecraft:block_placer": {
                 "block": "terra:large_pale_oak_plank_slab",
                 "replace_block_item": true
+            },
+            "minecraft:display_name": {
+                "value": "tile.terra:large_pale_oak_plank_slab.name"
             }
         }
     }

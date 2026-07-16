@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:oak_chair"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "FSF",
+            "FSF"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:oak_slab"
+            },
+            "F": {
+                "item": "minecraft:fence:0"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:oak_slab"
+            }
+        ],
+        "result": {
+            "item": "terra:oak_chair",
+            "count": 2
+        }
+    }
+}

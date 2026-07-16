@@ -3,7 +3,7 @@
 pack.name=Creatividad sin Fin - Recursos
 pack.description=Un pack a corta escala de construcción, decoración y creatividad. | © 2026, TERRA
 
-terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [BETA_03]
+terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [rc_1]
 
 ## MX - ES
 ## Celeste > Azul claro
@@ -17,9 +17,27 @@ terra.version.beta=TERRA Team | Creatividad sin Fin v1.2.0 [BETA_03]
 ## Grabado > Cincelado
 ## Rotos > Desgastados
 
+## traducciones de llamado a revisión
+terra.amethyst_torch_sconce.recalled=Aplique de antorcha de amatista*
+terra.honeycomb_torch_sconce.recalled=Aplique de antorcha de panal*
+terra.large_amethyst_lantern.recalled=Lámpara de amatista*
+terra.large_honeycomb_lantern.recalled=Lámpara de panal*
+terra.large_lantern.recalled=Lámpara*
+terra.large_phantom_lantern.recalled=Lámpara de fantasma*
+terra.large_quartz_lantern.recalled=Lámpara de cuarzo*
+terra.large_soul_lantern.recalled=Lámpara de alma*
+terra.phantom_torch_sconce.recalled=Aplique de antorcha de fantasma*
+terra.quartz_torch_sconce.recalled=Aplique de antorcha de cuarzo*
+terra.soul_torch_sconce.recalled=Aplique de antorcha de alma*
+terra.torch_sconce.recalled=Aplique de antorcha*
+terra.recalled_product=*LLAMADO A REVISIÓN
+terra.recalled_product.block_placer.desc=Colocar y excavar para reparar
+##
+
 terra:itemGroup.name.chiseledPlanks=Tablones cincelados
 terra:itemGroup.name.tables=Mesas
 terra:itemGroup.name.benches=Bancos
+terra:itemGroup.name.chairs=Sillas
 terra:itemGroup.name.shutters=Persianas
 terra:itemGroup.name.curtains=Cortinas
 terra:itemGroup.name.stools=Taburetes
@@ -76,7 +94,7 @@ tile.terra:copper_torch_sconce_waxed.name=Aplique de antorcha de cobre encerado
 tile.terra:copper_torch_sconce_weathered_waxed.name=Aplique de antorcha de cobre erosionado encerado
 tile.terra:copper_torch_sconce_weathered.name=Aplique de antorcha de cobre erosionado
 tile.terra:copper_torch_sconce.name=Aplique de antorcha de cobre
-tile.terra:honeycomb_torch_sconce.name=Aplique de amatista de panal
+tile.terra:honeycomb_torch_sconce.name=Aplique de antorcha de panal
 tile.terra:phantom_torch_sconce.name=Aplique de antorcha de fantasma
 tile.terra:quartz_torch_sconce.name=Aplique de antorcha de cuarzo
 tile.terra:soul_torch_sconce.name=Aplique de antorcha de alma
@@ -592,7 +610,19 @@ tile.terra:pale_oak_bench.name=Banco de roble pálido
 tile.terra:spruce_bench.name=Banco de abeto
 tile.terra:warped_bench.name=Banco deformado
 
-tile.terra:iron_bench.name=Banco de hierro
+tile.terra:acacia_chair.name=Silla de acacia
+tile.terra:bamboo_chair.name=Silla de bambú
+tile.terra:birch_chair.name=Silla de abedul
+tile.terra:cherry_chair.name=Silla de cerezo
+tile.terra:crimson_chair.name=Silla carmesí
+tile.terra:dark_oak_chair.name=Silla de roble oscuro
+tile.terra:jungle_chair.name=Silla de jungla
+tile.terra:mangrove_chair.name=Silla de manglar
+tile.terra:oak_chair.name=Silla de roble
+tile.terra:pale_oak_chair.name=Silla de roble pálido
+tile.terra:spruce_chair.name=Silla de abeto
+tile.terra:warped_chair.name=Silla deformado
+tile.terra:iron_chair.name=Silla de hierro
 
 tile.terra:acacia_shutter.name=Persianas de acacia
 tile.terra:bamboo_shutter.name=Persianas de bambú
@@ -787,3 +817,38 @@ tile.terra:white_terracotta_shingle_stairs.name=Escaleras de tejado de terracota
 tile.terra:yellow_terracotta_shingle.name=Tejado de terracota amarilla
 tile.terra:yellow_terracotta_shingle_slab.name=Losa de tejado de terracota amarilla
 tile.terra:yellow_terracotta_shingle_stairs.name=Escaleras de tejado de terracota amarillo
+
+tile.terra:black_terracotta_stairs.name=Escaleras de terracota negro
+tile.terra:blue_terracotta_stairs.name=Escaleras de terracota azul
+tile.terra:brown_terracotta_stairs.name=Escaleras de terracota marrón
+tile.terra:cyan_terracotta_stairs.name=Escaleras de terracota cian
+tile.terra:gray_terracotta_stairs.name=Escaleras de terracota gris
+tile.terra:green_terracotta_stairs.name=Escaleras de terracota verde
+tile.terra:light_blue_terracotta_stairs.name=Escaleras de terracota celeste
+tile.terra:light_gray_terracotta_stairs.name=Escaleras de terracota gris claro
+tile.terra:lime_terracotta_stairs.name=Escaleras de terracota verde lima
+tile.terra:magenta_terracotta_stairs.name=Escaleras de terracota magenta
+tile.terra:orange_terracotta_stairs.name=Escaleras de terracota naranja
+tile.terra:pink_terracotta_stairs.name=Escaleras de terracota rosa
+tile.terra:purple_terracotta_stairs.name=Escaleras de terracota morado
+tile.terra:red_terracotta_stairs.name=Escaleras de terracota rojo
+tile.terra:terracotta_stairs.name=Escaleras de terracota amarillo
+tile.terra:white_terracotta_stairs.name=Escaleras de terracota blanco
+tile.terra:yellow_terracotta_stairs.name=Escaleras de terracota amarillo
+
+tile.terra:black_concrete_stairs.name=Escaleras de concreto negro
+tile.terra:blue_concrete_stairs.name=Escaleras de concreto azul
+tile.terra:brown_concrete_stairs.name=Escaleras de concreto marrón
+tile.terra:cyan_concrete_stairs.name=Escaleras de concreto cian
+tile.terra:gray_concrete_stairs.name=Escaleras de concreto gris
+tile.terra:green_concrete_stairs.name=Escaleras de concreto verde
+tile.terra:light_blue_concrete_stairs.name=Escaleras de concreto celeste
+tile.terra:light_gray_concrete_stairs.name=Escaleras de concreto gris claro
+tile.terra:lime_concrete_stairs.name=Escaleras de concreto verde lima
+tile.terra:magenta_concrete_stairs.name=Escaleras de concreto magenta
+tile.terra:orange_concrete_stairs.name=Escaleras de concreto naranja
+tile.terra:pink_concrete_stairs.name=Escaleras de concreto rosa
+tile.terra:purple_concrete_stairs.name=Escaleras de concreto morado
+tile.terra:red_concrete_stairs.name=Escaleras de concreto rojo
+tile.terra:white_concrete_stairs.name=Escaleras de concreto blanco
+tile.terra:yellow_concrete_stairs.name=Escaleras de concreto amarillo

@@ -22,7 +22,11 @@
                 "explosion_resistance": 6
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [57, 41, 35],
+            "minecraft:map_color": [
+                57,
+                41,
+                35
+            ],
             "minecraft:loot": "loot_tables/blocks/mossy_tuff_bricks.json",
             "minecraft:material_instances": {
                 "*": {

@@ -89,7 +89,11 @@
                 }
             },
             // according to map item data on the mc wiki
-            "minecraft:map_color": [209, 177, 161],
+            "minecraft:map_color": [
+                209,
+                177,
+                161
+            ],
             "minecraft:loot": "loot_tables/blocks/tables/cherry_table.json",
             "minecraft:material_instances": {
                 "*": {

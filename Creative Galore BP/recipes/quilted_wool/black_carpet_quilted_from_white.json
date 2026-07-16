@@ -1,38 +1,38 @@
 {
-  "format_version": "1.20.10",
-  "minecraft:recipe_shaped": {
-    "description": {
-    "identifier": "terra:black_carpet_quilted_from_white"
-    },
-
-    
-    "tags": [ "crafting_table" ],
-    "group": "carpet",
-    "priority": 1,
-    "pattern": [
-      "###",
-      "#X#",
-      "###"
-    ],
-    "key": {
-      "#": {
-        "item": "terra:white_carpet_quilted"
-      },
-      "X": {
-        "item": "minecraft:black_dye"
-      }
-    },
-	"unlock": [
-      {
-        "item": "terra:white_carpet_quilted"
-	  },
-	  {
-		"item": "minecraft:black_dye"
-      }
-    ],
-    "result": {
-      "item": "terra:black_carpet_quilted",
-      "count": 8
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:black_carpet_quilted_from_white"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpet",
+        "priority": 1,
+        "pattern": [
+            "###",
+            "#X#",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:white_carpet_quilted"
+            },
+            "X": {
+                "item": "minecraft:black_dye"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:white_carpet_quilted"
+            },
+            {
+                "item": "minecraft:black_dye"
+            }
+        ],
+        "result": {
+            "item": "terra:black_carpet_quilted",
+            "count": 8
+        }
     }
-  }
 }

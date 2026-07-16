@@ -15,7 +15,7 @@
                         "minecraft:vertical_half"
                     ]
                 },
-            "minecraft:connection": {
+                "minecraft:connection": {
                     "enabled_states": [
                         "minecraft:cardinal_connections"
                     ]
@@ -47,7 +47,11 @@
                 "minecraft:wood_tier_destructible"
             ],
             // according to map item data on the mc wiki
-            "minecraft:map_color": [151, 109, 77],
+            "minecraft:map_color": [
+                151,
+                109,
+                77
+            ],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "stone_granite_mossy_smooth_bricks_small",

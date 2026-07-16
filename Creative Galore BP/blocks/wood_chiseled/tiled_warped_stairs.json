@@ -45,7 +45,11 @@
                 "minecraft:is_axe_item_destructible"
             ],
             // according to map item data on the mc wiki
-            "minecraft:map_color": [58, 142, 140],
+            "minecraft:map_color": [
+                58,
+                142,
+                140
+            ],
             "minecraft:material_instances": {
                 "*": {
                     "texture": "tiled_warped_planks",

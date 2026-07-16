@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:jungle_chair"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "FSF",
+            "FSF"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:jungle_slab"
+            },
+            "F": {
+                "item": "minecraft:fence:3"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:jungle_slab"
+            }
+        ],
+        "result": {
+            "item": "terra:jungle_chair",
+            "count": 2
+        }
+    }
+}

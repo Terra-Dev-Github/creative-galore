@@ -17,7 +17,10 @@
             },
             "states": {
                 "terra:intercardinal_direction": {
-                    "values": { "min": 0, "max": 15 }
+                    "values": {
+                        "min": 0,
+                        "max": 15
+                    }
                 }
             }
         },
@@ -35,25 +38,49 @@
             {
                 "condition": "q.block_state('minecraft:block_face') == 'up' && q.block_state('terra:intercardinal_direction') >= 0",
                 "components": {
-                    "minecraft:transformation": { "rotation": [0, 180, 0] }
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
                 }
             },
             {
                 "condition": "q.block_state('minecraft:block_face') == 'up' && q.block_state('terra:intercardinal_direction') >= 4",
                 "components": {
-                    "minecraft:transformation": { "rotation": [0, 90, 0] }
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
                 }
             },
             {
                 "condition": "q.block_state('minecraft:block_face') == 'up' && q.block_state('terra:intercardinal_direction') >= 8",
                 "components": {
-                    "minecraft:transformation": { "rotation": [0, 0, 0] }
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
                 }
             },
             {
                 "condition": "q.block_state('minecraft:block_face') == 'up' && q.block_state('terra:intercardinal_direction') >= 12",
                 "components": {
-                    "minecraft:transformation": { "rotation": [0, -90, 0] }
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
                 }
             },
             // side placement rotation
@@ -187,20 +214,20 @@
                 "*": {
                     "texture": "frame_colored_black",
                     "render_method": "alpha_test",
-                    "ambient_occlusion": false,
-                    "face_dimming": false
+                    "ambient_occlusion": true,
+                    "face_dimming": true
                 },
                 "south": {
                     "texture": "oak_table_top",
                     "render_method": "alpha_test",
-                    "ambient_occlusion": false,
-                    "face_dimming": false
+                    "ambient_occlusion": true,
+                    "face_dimming": true
                 },
                 "kickstand": {
                     "texture": "oak_table_top",
                     "render_method": "alpha_test",
-                    "ambient_occlusion": false,
-                    "face_dimming": false
+                    "ambient_occlusion": true,
+                    "face_dimming": true
                 }
             },
             "minecraft:collision_box": {

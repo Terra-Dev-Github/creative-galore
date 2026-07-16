@@ -1,0 +1,32 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:acacia_chair"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "FSF",
+            "FSF"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:acacia_slab"
+            },
+            "F": {
+                "item": "minecraft:fence:4"
+            }
+        },
+        "unlock": [
+            {
+                "item": "minecraft:acacia_slab"
+            }
+        ],
+        "result": {
+            "item": "terra:acacia_chair",
+            "count": 2
+        }
+    }
+}
