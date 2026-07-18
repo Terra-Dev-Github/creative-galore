@@ -109,11 +109,11 @@ export const doorHingePlacement = {
             leftBlock = east;
             rightBlock = west;
         } else if (cardinalDir === "east") {
-            leftBlock = south;
-            rightBlock = north;
-        } else if (cardinalDir === "west") {
             leftBlock = north;
             rightBlock = south;
+        } else if (cardinalDir === "west") {
+            leftBlock = south;
+            rightBlock = north;
         };
 
         const leftCD = leftBlock?.permutation.getState('minecraft:cardinal_direction');
@@ -185,11 +185,11 @@ export const horizontalCardinalConnecting = {
             leftBlock = east;
             rightBlock = west;
         } else if (cardinalDir === "east") {
-            leftBlock = south;
-            rightBlock = north;
-        } else if (cardinalDir === "west") {
             leftBlock = north;
             rightBlock = south;
+        } else if (cardinalDir === "west") {
+            leftBlock = south;
+            rightBlock = north;
         };
         const leftCD = leftBlock?.permutation.getState('minecraft:cardinal_direction');
         const rightCD = rightBlock?.permutation.getState('minecraft:cardinal_direction');

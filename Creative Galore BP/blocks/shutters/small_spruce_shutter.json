@@ -75,7 +75,28 @@
             {
                 "condition": "q.block_state('terra:open')",
                 "components": {
-                    "minecraft:collision_box": false,
+                    "minecraft:collision_box": [
+	                    {
+		                    "origin": [-8, 0, -4],
+		                    "size": [3, 16, 8]
+	                    },
+	                    {
+		                    "origin": [5, 0, -4],
+		                    "size": [3, 16, 8]
+	                    }
+                    ],
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -4
+                    ],
+                        "size": [
+                            16,
+                            16,
+                            8
+                        ]
+                    },
                     // just so fence-type blocks don't get funky with it
                     "minecraft:connection_rule": {
                         "accepts_connections_from": "none"

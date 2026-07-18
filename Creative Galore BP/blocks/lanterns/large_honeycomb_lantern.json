@@ -80,7 +80,7 @@
             },
             // placement
             {
-                "condition": "query.block_state('minecraft:block_face') == 'up'",
+                "condition": "query.block_state('minecraft:block_face') == 'down'",
                 "components": {
                     "minecraft:selection_box": {
                         "origin": [
@@ -109,7 +109,7 @@
                 }
             },
             {
-                "condition": "query.block_state('minecraft:block_face') == 'down'",
+                "condition": "query.block_state('minecraft:block_face') == 'up'",
                 "components": {
                     "minecraft:selection_box": {
                         "origin": [
@@ -194,7 +194,7 @@
                 "identifier": "geometry.lantern_large",
                 "bone_visibility": { // enables and disables bones according to the block states
                     "side": "q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south' || q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west'",
-                    "chain": "query.block_state('minecraft:block_face') == 'up'"
+                    "chain": "query.block_state('minecraft:block_face') == 'down'"
                 }
             },
             // hardness: 5
