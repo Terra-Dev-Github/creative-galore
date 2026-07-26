@@ -27,7 +27,7 @@
         "version": [
             1,
             2,
-            0
+            1
         ]
     },
     "modules": [
@@ -36,8 +36,8 @@
             "uuid": "fa4f8ab0-5662-4038-93f0-7f04625aaa50",
             "version": [
                 1,
-                0,
-                0
+                2,
+                1
             ]
         },
         {
@@ -45,8 +45,8 @@
             "uuid": "3218fb86-ed28-4e6d-b992-b02f418ad522",
             "version": [
                 1,
-                0,
-                0
+                2,
+                1
             ],
             "description": "ScriptAPI",
             "language": "javascript",
@@ -59,7 +59,7 @@
             "version": [
                 1,
                 2,
-                0
+                1
             ]
         },
         {

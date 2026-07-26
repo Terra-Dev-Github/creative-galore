@@ -1,0 +1,7 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:texture_set": {
+        "color": "large_soul_lantern_side_off",
+        "metalness_emissive_roughness_subsurface": "large_soul_lantern_side_off.mers"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:texture_set": {
+        "color": "banded_warped_crate",
+        "metalness_emissive_roughness_subsurface": "banded_warped_crate.mers"
+    }
+}

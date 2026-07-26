@@ -1,0 +1,7 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:texture_set": {
+        "color": "banded_cherry_crate",
+        "metalness_emissive_roughness_subsurface": "banded_cherry_crate.mers"
+    }
+}

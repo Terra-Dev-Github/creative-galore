@@ -1,0 +1,7 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:texture_set": {
+        "color": "cut_polished_diorite",
+        "metalness_emissive_roughness_subsurface": "cut_polished_diorite.mers"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:texture_set": {
+        "color": "bamboo_bench_side",
+        "metalness_emissive_roughness_subsurface": "bamboo_bench_side.mers"
+    }
+}

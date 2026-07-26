@@ -1,0 +1,7 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:texture_set": {
+        "color": "dripstone_brick_indent_top",
+        "metalness_emissive_roughness_subsurface": "dripstone_brick_indent_top.mers"
+    }
+}
