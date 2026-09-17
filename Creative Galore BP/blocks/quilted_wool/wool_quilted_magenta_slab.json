@@ -1,0 +1,143 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.20",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:magenta_wool_quilted_slab",
+            "menu_category": {
+                "category": "construction",
+                "group": "minecraft:itemGroup.name.slab"
+            },
+            "traits": {
+                "minecraft:placement_position": {
+                    "enabled_states": [
+                        "minecraft:vertical_half"
+                    ]
+                },
+                "states": {
+                "terra:double": [
+                    false,
+                    true
+                ],
+                "terra:waterlogged": [
+                    false,
+                    true
+                ]
+            }
+            }
+        },
+        "permutations": [
+            // bottom slab
+            {
+                "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && !q.block_state('terra:double')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -8
+                        ],
+                        "size": [
+                            16,
+                            8,
+                            16
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -8
+                        ],
+                        "size": [
+                            16,
+                            8,
+                            16
+                        ]
+                    }
+                }
+            },
+            // top slab
+            {
+                "condition": "q.block_state('minecraft:vertical_half') == 'top' && !q.block_state('terra:double')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            8,
+                            -8
+                        ],
+                        "size": [
+                            16,
+                            8,
+                            16
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            8,
+                            -8
+                        ],
+                        "size": [
+                            16,
+                            8,
+                            16
+                        ]
+                    }
+                }
+            },
+            // double slab
+            {
+                "condition": "q.block_state('terra:double')",
+                "components": {
+                    "minecraft:geometry": "minecraft:geometry.full_block",
+                    "minecraft:loot": "loot_tables/blocks/quilted_wool/magenta_wool_quilted_slab.json"
+                }
+            }
+        ],
+        "components": {
+            "tag:wool": {},
+            // hardness: 0.8
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 1.2
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 0.8
+            },
+            "minecraft:flammable": {
+                "catch_chance_modifier": 30,
+                "destroy_chance_modifier": 60
+            },
+            
+            // according to map item data on the mc wiki
+            "minecraft:map_color": [
+                178,
+                76,
+                216
+            ],
+            // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.slab",
+                "bone_visibility": {
+                    "bottom_slab": "q.block_state('minecraft:vertical_half') == 'bottom'",
+                    "top_slab": "q.block_state('minecraft:vertical_half') == 'top'"
+                }
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "wool_quilted_magenta",
+                    "render_method": "opaque"
+                }
+            },
+            // adds block functionality
+            "terra:on_slab_interact": { // custom component
+                "sound": "place.cloth"
+            }
+        }
+    }
+}

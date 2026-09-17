@@ -1,0 +1,28 @@
+{
+    "format_version": "1.20.30",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:tiled_poplar_plank_slab"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:tiled_poplar_planks"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:tiled_poplar_planks"
+            }
+        ],
+        "result": {
+            "item": "terra:tiled_poplar_plank_slab",
+            "count": 6
+        }
+    }
+}

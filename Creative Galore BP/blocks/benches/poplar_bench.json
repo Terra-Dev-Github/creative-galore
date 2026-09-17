@@ -1,0 +1,189 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:poplar_bench",
+            "menu_category": {
+                "category": "construction",
+                "group": "terra:itemGroup.name.benches"
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ]
+                }
+            },
+            "states": {
+                "terra:left_bit": [
+                    0,
+                    1
+                ],
+                "terra:right_bit": [
+                    0,
+                    1
+                ]
+            }
+        },
+        "components": {
+            "tag:wood": {},
+            "tag:minecraft:is_axe_item_destructible": {},
+            "minecraft:tick": {
+                "interval_range": [
+                    5,
+                    10
+                ]
+            },
+            // hardness: 2
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 3
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 3
+            },
+            "minecraft:flammable": {
+                "destroy_chance_modifier": 20,
+                "catch_chance_modifier": 30
+            },
+            "minecraft:light_dampening": 0,
+            "minecraft:selection_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -5
+                ],
+                "size": [
+                    16,
+                    12,
+                    10
+                ]
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -8,
+                    0,
+                    -5
+                ],
+                "size": [
+                    16,
+                    12,
+                    10
+                ]
+            },
+            // since they 'connect' through scripts, it's better to define this
+            // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.wood_bench",
+                "bone_visibility": {
+                    "leg1": "!q.block_state('terra:right_bit')",
+                    "leg2": "!q.block_state('terra:left_bit')",
+                    "bottom_east": "q.block_state('terra:right_bit')",
+                    "bottom_west": "q.block_state('terra:left_bit')"
+                }
+            },
+            // according to map item data on the mc wiki
+            "minecraft:map_color": [
+                255,
+                255,
+                255
+            ],
+            "minecraft:loot": "loot_tables/blocks/benches/poplar_bench.json",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "poplar_bench_side",
+                    "render_method": "alpha_test",
+                    "face_dimming": true,
+                    "ambient_occlusion": true
+                },
+                "up": {
+                    "texture": "poplar_bench_top",
+                    "render_method": "alpha_test",
+                    "face_dimming": true,
+                    "ambient_occlusion": true
+                },
+                "down": {
+                    "texture": "poplar_bench_top",
+                    "render_method": "alpha_test",
+                    "face_dimming": true,
+                    "ambient_occlusion": true
+                }
+            },
+            "terra:horizontal_cardinal_connections": { // custom component
+                "block_filter": [
+                    "terra:acacia_bench",
+                    "terra:bamboo_bench",
+                    "terra:birch_bench",
+                    "terra:cherry_bench",
+                    "terra:crimson_bench",
+                    "terra:dark_oak_bench",
+                    "terra:jungle_bench",
+                    "terra:mangrove_bench",
+                    "terra:oak_bench",
+                    "terra:pale_oak_bench",
+                    "terra:poplar_bench",
+                    "terra:spruce_bench",
+                    "terra:warped_bench"
+                ]
+            },
+            "terra:block_seat": { // custom component
+                "seat_height": 0.75
+            }
+        },
+        "permutations": [
+            // for rotation
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            -90,
+                            0
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+}

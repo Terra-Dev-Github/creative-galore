@@ -1,0 +1,222 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:block": {
+        "description": {
+            "identifier": "terra:poplar_shutter",
+            "menu_category": {
+                "category": "construction",
+                "group": "terra:itemGroup.name.shutters"
+            },
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ]
+                }
+            },
+            "states": {
+                "terra:open": [
+                    0,
+                    1
+                ],
+                "terra:hinge_bit": [
+                    0,
+                    1
+                ] // flipped
+            }
+        },
+        "permutations": [
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            270,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "query.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:open') && !q.block_state('terra:hinge_bit')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [
+                            5,
+                            0,
+                            -8
+                        ],
+                        "size": [
+                            3,
+                            16,
+                            16
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            5,
+                            0,
+                            -8
+                        ],
+                        "size": [
+                            3,
+                            16,
+                            16
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('terra:open') && q.block_state('terra:hinge_bit')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -8
+                        ],
+                        "size": [
+                            3,
+                            16,
+                            16
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -8
+                        ],
+                        "size": [
+                            3,
+                            16,
+                            16
+                        ]
+                    }
+                }
+            }
+        ],
+        "components": {
+            // according to map item data on the mc wiki
+            "minecraft:map_color": [
+                255,
+                255,
+                255
+            ],
+            "minecraft:loot": "loot_tables/blocks/shutters/poplar_shutter.json",
+            "terra:toggleable": [ // custom component
+                {
+                    "start_sound": "open.wooden_trapdoor",
+                    "end_sound": "close.wooden_trapdoor",
+                    "state": "terra:open"
+                }
+            ],
+            "terra:door_hinge_placement": { // custom component
+                "double_block_filter": [
+                    "terra:acacia_shutter",
+                    "terra:bamboo_shutter",
+                    "terra:birch_shutter",
+                    "terra:cherry_shutter",
+                    "terra:crimson_shutter",
+                    "terra:dark_oak_shutter",
+                    "terra:jungle_shutter",
+                    "terra:mangrove_shutter",
+                    "terra:oak_shutter",
+                    "terra:pale_oak_shutter",
+                    "terra:poplar_shutter",
+                    "terra:spruce_shutter",
+                    "terra:warped_shutter"
+                ]
+            },
+            "minecraft:collision_box": {
+                "origin": [
+                    -8,
+                    0,
+                    5
+                ],
+                "size": [
+                    16,
+                    16,
+                    3
+                ]
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "poplar_shutter",
+                    "render_method": "blend"
+                }
+            },
+            "minecraft:selection_box": {
+                "origin": [
+                    -8,
+                    0,
+                    5
+                ],
+                "size": [
+                    16,
+                    16,
+                    3
+                ]
+            },
+            
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 3
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 3
+            },
+            // just so fence-type blocks don't get funky with it
+            "minecraft:connection_rule": {
+                "accepts_connections_from": "none"
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.shutter",
+                "bone_visibility": {
+                    "shutter_open": "q.block_state('terra:open') && !q.block_state('terra:hinge_bit')",
+                    "shutter_closed": "!q.block_state('terra:open') && !q.block_state('terra:hinge_bit')",
+                    "shutter_open_flipped": "q.block_state('terra:open') && q.block_state('terra:hinge_bit')",
+                    "shutter_closed_flipped": "!q.block_state('terra:open') && q.block_state('terra:hinge_bit')"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "format_version": "1.20.30",
+    "mineraft:recipe_shaped": {
+        "description": {
+            "identifier": "terra:white_wool_quilted_stairs"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "#  ",
+            "## ",
+            "###"
+        ],
+        "key": {
+            "#": {
+                "item": "terra:white_wool_quilted"
+            }
+        },
+        "unlock": [
+            {
+                "item": "terra:white_wool_quilted"
+            }
+        ],
+        "result": {
+            "item": "terra:white_wool_quilted_stairs",
+            "count": 4
+        }
+    }
+}

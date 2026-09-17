@@ -1,0 +1,25 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:banded_poplar_crate",
+            "menu_category": {
+                "category": "construction"
+            }
+        },
+        "components": {
+            "minecraft:fuel": {
+                "duration": 15
+            },
+            "minecraft:block_placer": {
+                "block": "terra:banded_poplar_crate",
+                "replace_block_item": true
+            },
+            "minecraft:display_name": {
+                "value": "tile.terra:banded_poplar_crate.name"
+            }
+        }
+    }
+}

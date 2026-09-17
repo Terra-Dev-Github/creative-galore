@@ -1,0 +1,24 @@
+// This file was made, modified and compiled by Heavenly (@heavenly7493) for TERRA.
+// Do not distribute without permission.
+{
+    "format_version": "1.26.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "terra:green_concrete_stairs",
+            "menu_category": {
+                "category": "none",
+                "is_hidden_in_commands": true
+            }
+        },
+        "components": {
+            "minecraft:block_placer": {
+                "block": "terra:green_concrete_stairs",
+                "replace_block_item": true
+            },
+            "minecraft:hand_equipped": false,
+            "minecraft:display_name": {
+                "value": "§c%terra.green_concrete_stairs.recalled\n§7%terra.recalled_product\n§9%terra.recalled_product.block_placer.desc"
+            }
+        }
+    }
+}

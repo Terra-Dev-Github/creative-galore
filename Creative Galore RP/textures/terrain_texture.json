@@ -1072,6 +1072,11 @@
                 "textures/blocks/wood_chiseled/banded_pale_oak_crate"
             ]
         },
+        "banded_poplar_crate": {
+            "textures": [
+                "textures/blocks/wood_chiseled/banded_poplar_crate"
+            ]
+        },
         "banded_spruce_crate": {
             "textures": [
                 "textures/blocks/wood_chiseled/banded_spruce_crate"
@@ -1152,6 +1157,11 @@
                 "textures/blocks/wood_chiseled/carved_pale_oak_planks"
             ]
         },
+        "carved_poplar_planks": {
+            "textures": [
+                "textures/blocks/wood_chiseled/carved_poplar_planks"
+            ]
+        },
         "carved_spruce_planks": {
             "textures": [
                 "textures/blocks/wood_chiseled/carved_spruce_planks"
@@ -1220,6 +1230,11 @@
         "chiseled_pale_oak_planks": {
             "textures": [
                 "textures/blocks/wood_chiseled/chiseled_pale_oak_planks"
+            ]
+        },
+        "chiseled_poplar_planks": {
+            "textures": [
+                "textures/blocks/wood_chiseled/chiseled_poplar_planks"
             ]
         },
         "chiseled_spruce_planks": {
@@ -1327,6 +1342,11 @@
                 "textures/blocks/wood_chiseled/large_pale_oak_planks"
             ]
         },
+        "large_poplar_planks": {
+            "textures": [
+                "textures/blocks/wood_chiseled/large_poplar_planks"
+            ]
+        },
         "large_spruce_planks": {
             "textures": [
                 "textures/blocks/wood_chiseled/large_spruce_planks"
@@ -1402,6 +1422,11 @@
                 "textures/blocks/wood_chiseled/mossy_pale_oak_planks"
             ]
         },
+        "mossy_poplar_planks": {
+            "textures": [
+                "textures/blocks/wood_chiseled/mossy_poplar_planks"
+            ]
+        },
         "mossy_spruce_planks": {
             "textures": [
                 "textures/blocks/wood_chiseled/mossy_spruce_planks"
@@ -1440,6 +1465,21 @@
         "pale_oak_shutter": {
             "textures": [
                 "textures/blocks/wood_chiseled/pale_oak_shutter"
+            ]
+        },
+        "poplar_planks_crate": {
+            "textures": [
+                "textures/blocks/wood_chiseled/poplar_planks_crate"
+            ]
+        },
+        "poplar_shutter_small": {
+            "textures": [
+                "textures/blocks/wood_chiseled/poplar_shutter_small"
+            ]
+        },
+        "poplar_shutter": {
+            "textures": [
+                "textures/blocks/wood_chiseled/poplar_shutter"
             ]
         },
         "spruce_planks_crate": {
@@ -1500,6 +1540,11 @@
         "tiled_pale_oak_planks": {
             "textures": [
                 "textures/blocks/wood_chiseled/tiled_pale_oak_planks"
+            ]
+        },
+        "tiled_poplar_planks": {
+            "textures": [
+                "textures/blocks/wood_chiseled/tiled_poplar_planks"
             ]
         },
         "tiled_spruce_planks": {
@@ -1905,6 +1950,16 @@
                 "textures/blocks/tables/pale_oak_table_top"
             ]
         },
+        "poplar_table_side": {
+            "textures": [
+                "textures/blocks/tables/poplar_table_side"
+            ]
+        },
+        "poplar_table_top": {
+            "textures": [
+                "textures/blocks/tables/poplar_table_top"
+            ]
+        },
         "spruce_table_side": {
             "textures": [
                 "textures/blocks/tables/spruce_table_side"
@@ -2031,6 +2086,16 @@
                 "textures/blocks/benches/pale_oak_bench_top"
             ]
         },
+        "poplar_bench_side": {
+            "textures": [
+                "textures/blocks/benches/poplar_bench_side"
+            ]
+        },
+        "poplar_bench_top": {
+            "textures": [
+                "textures/blocks/benches/poplar_bench_top"
+            ]
+        },
         "spruce_bench_side": {
             "textures": [
                 "textures/blocks/benches/spruce_bench_side"
@@ -2100,6 +2165,11 @@
         "pale_oak_chair": {
             "textures": [
                 "textures/blocks/chairs/pale_oak_chair"
+            ]
+        },
+        "poplar_chair": {
+            "textures": [
+                "textures/blocks/chairs/poplar_chair"
             ]
         },
         "spruce_chair": {
