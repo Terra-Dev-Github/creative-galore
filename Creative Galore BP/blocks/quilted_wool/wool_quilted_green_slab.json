@@ -14,8 +14,9 @@
                     "enabled_states": [
                         "minecraft:vertical_half"
                     ]
-                },
-                "states": {
+                }
+            },
+            "states": {
                 "terra:double": [
                     false,
                     true
@@ -24,7 +25,6 @@
                     false,
                     true
                 ]
-            }
             }
         },
         "permutations": [
@@ -110,7 +110,6 @@
                 "catch_chance_modifier": 30,
                 "destroy_chance_modifier": 60
             },
-            
             // according to map item data on the mc wiki
             "minecraft:map_color": [
                 102,

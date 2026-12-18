@@ -1,7 +1,7 @@
 // This file was modified and compiled by Heavenly (@heavenly7493) for TERRA.
 // Do not distribute without permission.
 {
-    "format_version": "1.21.0",
+    "format_version": "1.26.10",
     "minecraft:entity": {
         "description": {
             "identifier": "terra:player_sit",
@@ -43,13 +43,15 @@
             },
             "minecraft:rideable": {
                 "seat_count": 1,
-                "seats": {
-                    "position": [
-                        0,
-                        0,
-                        0
-                    ]
-                }
+                "seats": [
+                    {
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                ]
             },
             // block list
             "minecraft:inside_block_notifier": {

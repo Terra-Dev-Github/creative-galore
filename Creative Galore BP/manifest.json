@@ -27,7 +27,7 @@
         "version": [
             1,
             3,
-            0
+            1
         ]
     },
     "modules": [
@@ -37,7 +37,7 @@
             "version": [
                 1,
                 3,
-                0
+                1
             ]
         },
         {
@@ -46,7 +46,7 @@
             "version": [
                 1,
                 3,
-                0
+                1
             ],
             "description": "ScriptAPI",
             "language": "javascript",
@@ -59,7 +59,7 @@
             "version": [
                 1,
                 3,
-                0
+                1
             ]
         },
         {
